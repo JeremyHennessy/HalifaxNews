@@ -185,6 +185,12 @@
     "precision": "approximate_geocode",
     "query": "BOUTILIERS COVE RD, HACKETTS COVE, Nova Scotia, Canada"
   },
+  "v2:BOUTILIERS GRV DARTMOUTH": {
+    "lat": 44.6963158,
+    "lon": -63.5494999,
+    "precision": "approximate_geocode",
+    "query": "BOUTILIERS GRV, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:BOUTILIERS POINT RD BOUTILIERS POINT": {
     "lat": 44.664792,
     "lon": -63.9554343,
@@ -215,6 +221,12 @@
     "precision": "approximate_geocode",
     "query": "BRIDGEVIEW AVE, LOWER SACKVILLE, Nova Scotia, Canada"
   },
+  "v2:BRIGADIER CRT HALIFAX": {
+    "lat": 44.6983046,
+    "lon": -63.6673201,
+    "precision": "approximate_geocode",
+    "query": "BRIGADIER CRT, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:BRUNELLO BLVD TIMBERLEA": {
     "lat": 44.6449011,
     "lon": -63.7259489,
@@ -226,6 +238,12 @@
     "lon": -63.5797895,
     "precision": "approximate_geocode",
     "query": "BRUNSWICK ST, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:CALDWELL RD COLE HARBOUR": {
+    "lat": 44.6481058,
+    "lon": -63.4827179,
+    "precision": "approximate_geocode",
+    "query": "CALDWELL RD, COLE HARBOUR, Nova Scotia, Canada"
   },
   "v2:CALEDONIA RD DARTMOUTH": {
     "lat": 44.6896525,
@@ -790,6 +808,12 @@
     "lon": -63.5074067,
     "precision": "approximate_geocode",
     "query": "HOWARD AVE, EASTERN PASSAGE, Nova Scotia, Canada"
+  },
+  "v2:HUNTER ST HALIFAX": {
+    "lat": 44.6512592,
+    "lon": -63.5949612,
+    "precision": "approximate_geocode",
+    "query": "HUNTER ST, HALIFAX, Nova Scotia, Canada"
   },
   "v2:INGLIS ST HALIFAX": {
     "lat": 44.6319161,
@@ -1576,6 +1600,12 @@
     "lon": -63.6819122,
     "precision": "approximate_geocode",
     "query": "SARATOGA DR, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
+  "v2:SCHOONER DR LAWRENCETOWN": {
+    "lat": 44.6900723,
+    "lon": -63.4289237,
+    "precision": "approximate_geocode",
+    "query": "SCHOONER DR, LAWRENCETOWN, Nova Scotia, Canada"
   },
   "v2:SECOND ST DARTMOUTH": {
     "lat": 44.6855539,
