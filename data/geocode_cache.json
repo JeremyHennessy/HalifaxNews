@@ -41,6 +41,12 @@
     "precision": "approximate_geocode",
     "query": "AMALAMEK WAY, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:AMETHYST CRES COLE HARBOUR": {
+    "lat": 44.6468704,
+    "lon": -63.4765043,
+    "precision": "approximate_geocode",
+    "query": "AMETHYST CRES, COLE HARBOUR, Nova Scotia, Canada"
+  },
   "v2:ANDREW ST HALIFAX": {
     "lat": 44.6568704,
     "lon": -63.6312799,
@@ -755,6 +761,12 @@
     "precision": "approximate_geocode",
     "query": "HIGHWAY 207, THREE FATHOM HARBOUR, Nova Scotia, Canada"
   },
+  "v2:HIGHWAY 277 CARROLLS CORNER": {
+    "lat": 45.0298241,
+    "lon": -63.3586619,
+    "precision": "approximate_geocode",
+    "query": "HIGHWAY 277, CARROLLS CORNER, Nova Scotia, Canada"
+  },
   "v2:HIGHWAY 357 MUSQUODOBOIT HARBOUR": {
     "lat": 44.8123958,
     "lon": -63.1793485,
@@ -1012,6 +1024,12 @@
     "lon": -63.4768592,
     "precision": "approximate_geocode",
     "query": "LAKESHIRE CRES, COLE HARBOUR, Nova Scotia, Canada"
+  },
+  "v2:LANCASTER DR HERRING COVE": {
+    "lat": 44.5682359,
+    "lon": -63.5626589,
+    "precision": "approximate_geocode",
+    "query": "LANCASTER DR, HERRING COVE, Nova Scotia, Canada"
   },
   "v2:LARCH ST HALIFAX": {
     "lat": 44.6389849,
@@ -1475,6 +1493,12 @@
     "precision": "approximate_geocode",
     "query": "PORTLAND HILLS DR, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:PORTLAND PL HALIFAX": {
+    "lat": 44.6519531,
+    "lon": -63.5810787,
+    "precision": "approximate_geocode",
+    "query": "PORTLAND PL, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:PORTLAND ST DARTMOUTH": {
     "lat": 44.6720405,
     "lon": -63.5229877,
@@ -1534,6 +1558,12 @@
     "lon": -63.6518593,
     "precision": "approximate_geocode",
     "query": "REDBANK RD, BEDFORD, Nova Scotia, Canada"
+  },
+  "v2:REGAL RD DARTMOUTH": {
+    "lat": 44.6764825,
+    "lon": -63.5141744,
+    "precision": "approximate_geocode",
+    "query": "REGAL RD, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:RHODORA DR MIDDLE SACKVILLE": {
     "lat": 44.8143015,
