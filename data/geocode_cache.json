@@ -1,4 +1,10 @@
 {
+  "v2:A MURRAY MACKAY BRDG DARTMOUTH": {
+    "lat": 44.678339,
+    "lon": -63.6114666,
+    "precision": "approximate_geocode",
+    "query": "A MURRAY MACKAY BRDG, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:ACADIA ST DARTMOUTH": {
     "lat": 44.6559396,
     "lon": -63.544911,
@@ -130,6 +136,12 @@
     "lon": -63.6227336,
     "precision": "approximate_geocode",
     "query": "BEDFORD HWY, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:BEDFORD ST BEDFORD": {
+    "lat": 44.7271748,
+    "lon": -63.6674935,
+    "precision": "approximate_geocode",
+    "query": "BEDFORD ST, BEDFORD, Nova Scotia, Canada"
   },
   "v2:BELL BLVD GOFFS": {
     "lat": 44.8775801,
@@ -575,6 +587,12 @@
     "precision": "approximate_geocode",
     "query": "FORD ST, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:FORESTGLEN DR TIMBERLEA": {
+    "lat": 44.6603096,
+    "lon": -63.7456456,
+    "precision": "approximate_geocode",
+    "query": "FORESTGLEN DR, TIMBERLEA, Nova Scotia, Canada"
+  },
   "v2:GASTON RD DARTMOUTH": {
     "lat": 44.665665,
     "lon": -63.5394795,
@@ -808,6 +826,12 @@
     "lon": -63.5074067,
     "precision": "approximate_geocode",
     "query": "HOWARD AVE, EASTERN PASSAGE, Nova Scotia, Canada"
+  },
+  "v2:HUGHES DR MIDDLE SACKVILLE": {
+    "lat": 44.7889761,
+    "lon": -63.6943349,
+    "precision": "approximate_geocode",
+    "query": "HUGHES DR, MIDDLE SACKVILLE, Nova Scotia, Canada"
   },
   "v2:HUNTER ST HALIFAX": {
     "lat": 44.6512592,
@@ -1198,6 +1222,12 @@
     "lon": -63.6721251,
     "precision": "approximate_geocode",
     "query": "MEADOWBROOK DR, BEDFORD, Nova Scotia, Canada"
+  },
+  "v2:MEADOWLANDS PARK DR LOWER SACKVILLE": {
+    "lat": 44.7726356,
+    "lon": -63.7026571,
+    "precision": "approximate_geocode",
+    "query": "MEADOWLANDS PARK DR, LOWER SACKVILLE, Nova Scotia, Canada"
   },
   "v2:MEDWAY CRT DARTMOUTH": {
     "lat": 44.6748309,
