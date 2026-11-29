@@ -23,6 +23,12 @@
     "precision": "approximate_geocode",
     "query": "AKERLEY BLVD, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:ALBEMARLE ST HALIFAX": {
+    "lat": 44.6498477,
+    "lon": -63.5775811,
+    "precision": "approximate_geocode",
+    "query": "ALBEMARLE ST, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:ALBRO LAKE RD DARTMOUTH": {
     "lat": 44.6778973,
     "lon": -63.5860313,
@@ -599,6 +605,12 @@
     "precision": "approximate_geocode",
     "query": "FORESTGLEN DR, TIMBERLEA, Nova Scotia, Canada"
   },
+  "v2:FREER LANE LOWER SACKVILLE": {
+    "lat": 44.7578871,
+    "lon": -63.6603335,
+    "precision": "approximate_geocode",
+    "query": "FREER LANE, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
   "v2:GASTON RD DARTMOUTH": {
     "lat": 44.665665,
     "lon": -63.5394795,
@@ -712,6 +724,12 @@
     "lon": -63.530664,
     "precision": "approximate_geocode",
     "query": "HIGHWAY 102, ENFIELD, Nova Scotia, Canada"
+  },
+  "v2:HIGHWAY 102 FALL RIVER": {
+    "lat": 44.8172372,
+    "lon": -63.5966806,
+    "precision": "approximate_geocode",
+    "query": "HIGHWAY 102, FALL RIVER, Nova Scotia, Canada"
   },
   "v2:HIGHWAY 102 GOFFS": {
     "lat": 44.8391097,
@@ -1313,6 +1331,12 @@
     "precision": "approximate_geocode",
     "query": "NANTUCKET AVE, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:NELSONS LANDING BLVD BEDFORD": {
+    "lat": 44.712403,
+    "lon": -63.6773083,
+    "precision": "approximate_geocode",
+    "query": "NELSONS LANDING BLVD, BEDFORD, Nova Scotia, Canada"
+  },
   "v2:NESTWELL LANE HAMMONDS PLAINS": {
     "lat": 44.7256134,
     "lon": -63.7417478,
@@ -1426,6 +1450,12 @@
     "lon": -63.9014597,
     "precision": "approximate_geocode",
     "query": "PEGGYS COVE RD, GLEN HAVEN, Nova Scotia, Canada"
+  },
+  "v2:PEGGYS COVE RD HACKETTS COVE": {
+    "lat": 44.5451258,
+    "lon": -63.9359725,
+    "precision": "approximate_geocode",
+    "query": "PEGGYS COVE RD, HACKETTS COVE, Nova Scotia, Canada"
   },
   "v2:PEGGYS COVE RD SEABRIGHT": {
     "lat": 44.6164088,
