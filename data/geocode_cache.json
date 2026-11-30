@@ -725,6 +725,12 @@
     "precision": "approximate_geocode",
     "query": "HESCOTT ST, ELMSDALE, Nova Scotia, Canada"
   },
+  "v2:HIGHFIELD PARK DR DARTMOUTH": {
+    "lat": 44.6917864,
+    "lon": -63.5809392,
+    "precision": "approximate_geocode",
+    "query": "HIGHFIELD PARK DR, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:HIGHWAY 101 UPPER SACKVILLE": {
     "lat": 44.8155601,
     "lon": -63.7745394,
@@ -1043,6 +1049,12 @@
     "precision": "approximate_geocode",
     "query": "LAKECREST DR, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:LAKELAND ST BEAVER BANK": {
+    "lat": 44.8206618,
+    "lon": -63.6954707,
+    "precision": "approximate_geocode",
+    "query": "LAKELAND ST, BEAVER BANK, Nova Scotia, Canada"
+  },
   "v2:LAKELANDS BLVD BEECHVILLE": {
     "lat": 44.6365165,
     "lon": -63.6691362,
@@ -1343,6 +1355,12 @@
     "precision": "approximate_geocode",
     "query": "MYRA RD, PORTERS LAKE, Nova Scotia, Canada"
   },
+  "v2:NADINE DR PORTERS LAKE": {
+    "lat": 44.7805112,
+    "lon": -63.3572333,
+    "precision": "approximate_geocode",
+    "query": "NADINE DR, PORTERS LAKE, Nova Scotia, Canada"
+  },
   "v2:NANTUCKET AVE DARTMOUTH": {
     "lat": 44.6702166,
     "lon": -63.5772653,
@@ -1372,6 +1390,12 @@
     "lon": -63.5852688,
     "precision": "approximate_geocode",
     "query": "NORA BERNARD ST, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:NORTH PARK ST HALIFAX": {
+    "lat": 44.6499201,
+    "lon": -63.5855138,
+    "precision": "approximate_geocode",
+    "query": "NORTH PARK ST, HALIFAX, Nova Scotia, Canada"
   },
   "v2:NORTH PRESTON RD NORTH PRESTON": {
     "lat": 44.7245168,
@@ -1643,6 +1667,12 @@
     "precision": "approximate_geocode",
     "query": "ROMA DR, HEAD OF CHEZZETCOOK, Nova Scotia, Canada"
   },
+  "v2:ROOKSVIEW LANE BEDFORD": {
+    "lat": 44.7116759,
+    "lon": -63.7151281,
+    "precision": "approximate_geocode",
+    "query": "ROOKSVIEW LANE, BEDFORD, Nova Scotia, Canada"
+  },
   "v2:ROSEHILL DR DARTMOUTH": {
     "lat": 44.6600475,
     "lon": -63.5143853,
@@ -1864,6 +1894,12 @@
     "lon": -63.6187875,
     "precision": "approximate_geocode",
     "query": "SUNNYLEA RD, WELLINGTON, Nova Scotia, Canada"
+  },
+  "v2:SUPREME CRT HALIFAX": {
+    "lat": 44.6577264,
+    "lon": -63.6338007,
+    "precision": "approximate_geocode",
+    "query": "SUPREME CRT, HALIFAX, Nova Scotia, Canada"
   },
   "v2:SWANTON DR DARTMOUTH": {
     "lat": 44.6764593,
