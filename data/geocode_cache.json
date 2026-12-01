@@ -65,6 +65,12 @@
     "precision": "approximate_geocode",
     "query": "ANDREW ST, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:ANGLER DR HERRING COVE": {
+    "lat": 44.5785734,
+    "lon": -63.5766404,
+    "precision": "approximate_geocode",
+    "query": "ANGLER DR, HERRING COVE, Nova Scotia, Canada"
+  },
   "v2:ARCHIBALD BROOK RD MIDDLE MUSQUODOBOIT": {
     "lat": 45.0286033,
     "lon": -63.1411954,
@@ -346,6 +352,12 @@
     "lon": -63.6213602,
     "precision": "approximate_geocode",
     "query": "CHISHOLM AVE, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:CHRISTOPHER AVE DARTMOUTH": {
+    "lat": 44.6801622,
+    "lon": -63.5214861,
+    "precision": "approximate_geocode",
+    "query": "CHRISTOPHER AVE, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:CHURCHILL TERR NORTH PRESTON": {
     "lat": 44.7438624,
@@ -743,6 +755,12 @@
     "precision": "approximate_geocode",
     "query": "HIGHWAY 101, UPPER SACKVILLE, Nova Scotia, Canada"
   },
+  "v2:HIGHWAY 102 BEDFORD": {
+    "lat": 44.747918,
+    "lon": -63.6534449,
+    "precision": "approximate_geocode",
+    "query": "HIGHWAY 102, BEDFORD, Nova Scotia, Canada"
+  },
   "v2:HIGHWAY 102 ENFIELD": {
     "lat": 44.9040531,
     "lon": -63.530664,
@@ -989,6 +1007,12 @@
     "precision": "approximate_geocode",
     "query": "KEIZER DR, PORTERS LAKE, Nova Scotia, Canada"
   },
+  "v2:KELLY ST HALIFAX": {
+    "lat": 44.6326954,
+    "lon": -63.6284312,
+    "precision": "approximate_geocode",
+    "query": "KELLY ST, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:KEMPT RD HALIFAX": {
     "lat": 44.6592866,
     "lon": -63.6031949,
@@ -1072,6 +1096,12 @@
     "lon": -63.4768592,
     "precision": "approximate_geocode",
     "query": "LAKESHIRE CRES, COLE HARBOUR, Nova Scotia, Canada"
+  },
+  "v2:LAKESHORE DR EAST LAWRENCETOWN": {
+    "lat": 44.665975,
+    "lon": -63.315125,
+    "precision": "approximate_geocode",
+    "query": "LAKESHORE DR, EAST LAWRENCETOWN, Nova Scotia, Canada"
   },
   "v2:LANCASTER DR HERRING COVE": {
     "lat": 44.5682359,
@@ -1372,6 +1402,12 @@
     "lon": -63.3262156,
     "precision": "approximate_geocode",
     "query": "MYRA RD, PORTERS LAKE, Nova Scotia, Canada"
+  },
+  "v2:NADIA DR DARTMOUTH": {
+    "lat": 44.6847986,
+    "lon": -63.5947968,
+    "precision": "approximate_geocode",
+    "query": "NADIA DR, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:NADINE DR PORTERS LAKE": {
     "lat": 44.7805112,
