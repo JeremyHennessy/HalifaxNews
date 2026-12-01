@@ -545,6 +545,12 @@
     "precision": "approximate_geocode",
     "query": "EAST CHEZZETCOOK RD, EAST CHEZZETCOOK, Nova Scotia, Canada"
   },
+  "v2:EISENER ST TIMBERLEA": {
+    "lat": 44.6513476,
+    "lon": -63.7355611,
+    "precision": "approximate_geocode",
+    "query": "EISENER ST, TIMBERLEA, Nova Scotia, Canada"
+  },
   "v2:ELIZABETH CRT WHITES LAKE": {
     "lat": 44.52883,
     "lon": -63.7633573,
@@ -1193,6 +1199,12 @@
     "precision": "approximate_geocode",
     "query": "LYONS AVE, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:MACARA ST HALIFAX": {
+    "lat": 44.6587633,
+    "lon": -63.5996039,
+    "precision": "approximate_geocode",
+    "query": "MACARA ST, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:MACLAUGHLIN RD WESTPHAL": {
     "lat": 44.7032733,
     "lon": -63.4880955,
@@ -1306,6 +1318,12 @@
     "lon": -63.5566321,
     "precision": "approximate_geocode",
     "query": "MICMAC BLVD, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:MILITARY RD HALIFAX": {
+    "lat": 44.607838,
+    "lon": -63.5679837,
+    "precision": "approximate_geocode",
+    "query": "MILITARY RD, HALIFAX, Nova Scotia, Canada"
   },
   "v2:MILLS DR GOODWOOD": {
     "lat": 44.6036369,
@@ -1486,6 +1504,12 @@
     "lon": -63.7020417,
     "precision": "approximate_geocode",
     "query": "PARKLANE DR, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
+  "v2:PAXTON DR COLE HARBOUR": {
+    "lat": 44.6825441,
+    "lon": -63.49291,
+    "precision": "approximate_geocode",
+    "query": "PAXTON DR, COLE HARBOUR, Nova Scotia, Canada"
   },
   "v2:PEGGYS COVE RD GLEN HAVEN": {
     "lat": 44.6606414,
@@ -1948,6 +1972,12 @@
     "lon": -63.6638777,
     "precision": "approximate_geocode",
     "query": "THOMAS RADDALL DR, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:THOMAS ST LAKE ECHO": {
+    "lat": 44.7324233,
+    "lon": -63.3968369,
+    "precision": "approximate_geocode",
+    "query": "THOMAS ST, LAKE ECHO, Nova Scotia, Canada"
   },
   "v2:TOWER RD HALIFAX": {
     "lat": 44.6313472,
