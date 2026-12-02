@@ -149,6 +149,12 @@
     "precision": "approximate_geocode",
     "query": "BEAVER BANK RD, BEAVER BANK, Nova Scotia, Canada"
   },
+  "v2:BEAVER BANK RD LOWER SACKVILLE": {
+    "lat": 44.7775129,
+    "lon": -63.6951863,
+    "precision": "approximate_geocode",
+    "query": "BEAVER BANK RD, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
   "v2:BEDFORD HWY BEDFORD": {
     "lat": 44.7332875,
     "lon": -63.6559228,
@@ -514,6 +520,12 @@
     "lon": -63.399252,
     "precision": "approximate_geocode",
     "query": "DENISE DR, LAKE ECHO, Nova Scotia, Canada"
+  },
+  "v2:DIGBY CRES DARTMOUTH": {
+    "lat": 44.6811063,
+    "lon": -63.5146161,
+    "precision": "approximate_geocode",
+    "query": "DIGBY CRES, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:DOROTHEA DR DARTMOUTH": {
     "lat": 44.6787997,
@@ -989,6 +1001,12 @@
     "precision": "approximate_geocode",
     "query": "JUBILEE RD, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:JUNIPER WAY HUBLEY": {
+    "lat": 44.6593762,
+    "lon": -63.7873038,
+    "precision": "approximate_geocode",
+    "query": "JUNIPER WAY, HUBLEY, Nova Scotia, Canada"
+  },
   "v2:KATA CRT HAMMONDS PLAINS": {
     "lat": 44.7231134,
     "lon": -63.838244,
@@ -1186,6 +1204,12 @@
     "lon": -63.6207249,
     "precision": "approximate_geocode",
     "query": "LINCOLNSHIRE DR, FALL RIVER, Nova Scotia, Canada"
+  },
+  "v2:LINDOLA PL HALIFAX": {
+    "lat": 44.6328864,
+    "lon": -63.5767575,
+    "precision": "approximate_geocode",
+    "query": "LINDOLA PL, HALIFAX, Nova Scotia, Canada"
   },
   "v2:LOCKS RD DARTMOUTH": {
     "lat": 44.6992786,
@@ -1888,6 +1912,12 @@
     "lon": -63.6852106,
     "precision": "approximate_geocode",
     "query": "SPRUCE AVE, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
+  "v2:SPRUCEVIEW DR WHITES LAKE": {
+    "lat": 44.5423907,
+    "lon": -63.7413909,
+    "precision": "approximate_geocode",
+    "query": "SPRUCEVIEW DR, WHITES LAKE, Nova Scotia, Canada"
   },
   "v2:ST ANDREWS AVE HALIFAX": {
     "lat": 44.6566857,
