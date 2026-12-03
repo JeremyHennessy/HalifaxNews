@@ -317,6 +317,12 @@
     "precision": "approximate_geocode",
     "query": "CHADWICK PL, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:CHAIN LAKE DR HALIFAX": {
+    "lat": 44.6476508,
+    "lon": -63.6747669,
+    "precision": "approximate_geocode",
+    "query": "CHAIN LAKE DR, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:CHAMEAU CRES COLE HARBOUR": {
     "lat": 44.6810562,
     "lon": -63.4902744,
@@ -923,6 +929,12 @@
     "precision": "approximate_geocode",
     "query": "HUNTER ST, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:IDA ST HALIFAX": {
+    "lat": 44.6197442,
+    "lon": -63.6152256,
+    "precision": "approximate_geocode",
+    "query": "IDA ST, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:INGLIS ST HALIFAX": {
     "lat": 44.6319161,
     "lon": -63.5861992,
@@ -1421,6 +1433,12 @@
     "precision": "approximate_geocode",
     "query": "MUMFORD RD, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:MYERS POINT RD MYERS POINT": {
+    "lat": 44.7716457,
+    "lon": -63.0506913,
+    "precision": "approximate_geocode",
+    "query": "MYERS POINT RD, MYERS POINT, Nova Scotia, Canada"
+  },
   "v2:MYRA RD PORTERS LAKE": {
     "lat": 44.7530159,
     "lon": -63.3262156,
@@ -1468,6 +1486,12 @@
     "lon": -63.5852688,
     "precision": "approximate_geocode",
     "query": "NORA BERNARD ST, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:NORMANS LANE EASTERN PASSAGE": {
+    "lat": 44.6068558,
+    "lon": -63.4878425,
+    "precision": "approximate_geocode",
+    "query": "NORMANS LANE, EASTERN PASSAGE, Nova Scotia, Canada"
   },
   "v2:NORTH PARK ST HALIFAX": {
     "lat": 44.6499201,
@@ -1570,6 +1594,12 @@
     "lon": -63.49291,
     "precision": "approximate_geocode",
     "query": "PAXTON DR, COLE HARBOUR, Nova Scotia, Canada"
+  },
+  "v2:PEGGYS COVE RD FRENCH VILLAGE": {
+    "lat": 44.6164088,
+    "lon": -63.9266908,
+    "precision": "approximate_geocode",
+    "query": "PEGGYS COVE RD, FRENCH VILLAGE, Nova Scotia, Canada"
   },
   "v2:PEGGYS COVE RD GLEN HAVEN": {
     "lat": 44.6606414,
@@ -2080,6 +2110,12 @@
     "lon": -63.55444,
     "precision": "approximate_geocode",
     "query": "TUPPER ST, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:UNIACKE ST HALIFAX": {
+    "lat": 44.6556713,
+    "lon": -63.5871817,
+    "precision": "approximate_geocode",
+    "query": "UNIACKE ST, HALIFAX, Nova Scotia, Canada"
   },
   "v2:UNIVERSITY AVE HALIFAX": {
     "lat": 44.639559,
