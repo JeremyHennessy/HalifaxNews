@@ -185,6 +185,12 @@
     "precision": "approximate_geocode",
     "query": "BELL ST, LAKE ECHO, Nova Scotia, Canada"
   },
+  "v2:BELLBROOK CRES DARTMOUTH": {
+    "lat": 44.6615617,
+    "lon": -63.5004434,
+    "precision": "approximate_geocode",
+    "query": "BELLBROOK CRES, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:BIANCA CRT MIDDLE SACKVILLE": {
     "lat": 44.7844404,
     "lon": -63.7103919,
@@ -563,6 +569,12 @@
     "precision": "approximate_geocode",
     "query": "DUFFIELD LANE, ELMSDALE, Nova Scotia, Canada"
   },
+  "v2:DUGGER MCNEIL DR BEECHVILLE": {
+    "lat": 44.652422,
+    "lon": -63.6808031,
+    "precision": "approximate_geocode",
+    "query": "DUGGER MCNEIL DR, BEECHVILLE, Nova Scotia, Canada"
+  },
   "v2:DUNCAN ST HALIFAX": {
     "lat": 44.648777,
     "lon": -63.5992297,
@@ -899,6 +911,12 @@
     "precision": "approximate_geocode",
     "query": "HIRANDALE CRES, WESTPHAL, Nova Scotia, Canada"
   },
+  "v2:HOBSONS LAKE DR BEECHVILLE": {
+    "lat": 44.6409431,
+    "lon": -63.6770604,
+    "precision": "approximate_geocode",
+    "query": "HOBSONS LAKE DR, BEECHVILLE, Nova Scotia, Canada"
+  },
   "v2:HOGAN CRT BEDFORD": {
     "lat": 44.6962208,
     "lon": -63.6913719,
@@ -934,6 +952,12 @@
     "lon": -63.6152256,
     "precision": "approximate_geocode",
     "query": "IDA ST, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:ILSLEY AVE DARTMOUTH": {
+    "lat": 44.7042521,
+    "lon": -63.5947048,
+    "precision": "approximate_geocode",
+    "query": "ILSLEY AVE, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:INGLIS ST HALIFAX": {
     "lat": 44.6319161,
@@ -1931,6 +1955,12 @@
     "precision": "approximate_geocode",
     "query": "SOUTH ST, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:SPENCE DR COLE HARBOUR": {
+    "lat": 44.6538616,
+    "lon": -63.4830767,
+    "precision": "approximate_geocode",
+    "query": "SPENCE DR, COLE HARBOUR, Nova Scotia, Canada"
+  },
   "v2:SPRING GARDEN RD HALIFAX": {
     "lat": 44.6408554,
     "lon": -63.5850833,
@@ -1966,6 +1996,12 @@
     "lon": -64.0490917,
     "precision": "approximate_geocode",
     "query": "ST MARGARETS BAY RD, HUBBARDS, Nova Scotia, Canada"
+  },
+  "v2:ST MARGARETS BAY RD LAKESIDE": {
+    "lat": 44.6373347,
+    "lon": -63.6995382,
+    "precision": "approximate_geocode",
+    "query": "ST MARGARETS BAY RD, LAKESIDE, Nova Scotia, Canada"
   },
   "v2:ST MARGARETS BAY RD QUEENSLAND": {
     "lat": 44.6403457,
