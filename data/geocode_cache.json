@@ -281,6 +281,12 @@
     "precision": "approximate_geocode",
     "query": "BRIGADIER CRT, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:BROOM RD WESTPHAL": {
+    "lat": 44.6975323,
+    "lon": -63.4862236,
+    "precision": "approximate_geocode",
+    "query": "BROOM RD, WESTPHAL, Nova Scotia, Canada"
+  },
   "v2:BRUNELLO BLVD TIMBERLEA": {
     "lat": 44.6449011,
     "lon": -63.7259489,
@@ -503,6 +509,12 @@
     "precision": "approximate_geocode",
     "query": "DAHLIA ST, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:DAMASCUS RD BEDFORD": {
+    "lat": 44.7502684,
+    "lon": -63.6416968,
+    "precision": "approximate_geocode",
+    "query": "DAMASCUS RD, BEDFORD, Nova Scotia, Canada"
+  },
   "v2:DARTMOUTH RD BEDFORD": {
     "lat": 44.7275131,
     "lon": -63.6448739,
@@ -623,6 +635,12 @@
     "precision": "approximate_geocode",
     "query": "FEDERAL AVE, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:FENERTY RD MIDDLE SACKVILLE": {
+    "lat": 44.8031866,
+    "lon": -63.7374242,
+    "precision": "approximate_geocode",
+    "query": "FENERTY RD, MIDDLE SACKVILLE, Nova Scotia, Canada"
+  },
   "v2:FENWICK ST DARTMOUTH": {
     "lat": 44.6647215,
     "lon": -63.5458271,
@@ -730,6 +748,12 @@
     "lon": -63.7224211,
     "precision": "approximate_geocode",
     "query": "HANWELL DR, MIDDLE SACKVILLE, Nova Scotia, Canada"
+  },
+  "v2:HARLINGTON CRES HALIFAX": {
+    "lat": 44.6602763,
+    "lon": -63.6533255,
+    "precision": "approximate_geocode",
+    "query": "HARLINGTON CRES, HALIFAX, Nova Scotia, Canada"
   },
   "v2:HAULING RD HACKETTS COVE": {
     "lat": 44.5678247,
@@ -1156,6 +1180,12 @@
     "lon": -63.315125,
     "precision": "approximate_geocode",
     "query": "LAKESHORE DR, EAST LAWRENCETOWN, Nova Scotia, Canada"
+  },
+  "v2:LAKEVIEW AVE MIDDLE SACKVILLE": {
+    "lat": 44.8089895,
+    "lon": -63.7454909,
+    "precision": "approximate_geocode",
+    "query": "LAKEVIEW AVE, MIDDLE SACKVILLE, Nova Scotia, Canada"
   },
   "v2:LANCASTER DR HERRING COVE": {
     "lat": 44.5682359,
@@ -1930,6 +1960,12 @@
     "lon": -63.4747528,
     "precision": "approximate_geocode",
     "query": "SHERWOOD ST, COLE HARBOUR, Nova Scotia, Canada"
+  },
+  "v2:SKEENA ST DARTMOUTH": {
+    "lat": 44.6779873,
+    "lon": -63.531036,
+    "precision": "approximate_geocode",
+    "query": "SKEENA ST, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:SKYLINE DR HARRIETSFIELD": {
     "lat": 44.5728774,
