@@ -857,6 +857,12 @@
     "precision": "approximate_geocode",
     "query": "HIGHWAY 107, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:HIGHWAY 118 DARTMOUTH": {
+    "lat": 44.6932131,
+    "lon": -63.5625677,
+    "precision": "approximate_geocode",
+    "query": "HIGHWAY 118, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:HIGHWAY 118 WAVERLEY": {
     "lat": 44.7449432,
     "lon": -63.5596601,
@@ -898,6 +904,12 @@
     "lon": -63.2157471,
     "precision": "approximate_geocode",
     "query": "HIGHWAY 7, GAETZ BROOK, Nova Scotia, Canada"
+  },
+  "v2:HIGHWAY 7 LAKE CHARLOTTE": {
+    "lat": 44.767604,
+    "lon": -62.9331195,
+    "precision": "approximate_geocode",
+    "query": "HIGHWAY 7, LAKE CHARLOTTE, Nova Scotia, Canada"
   },
   "v2:HIGHWAY 7 MUSQUODOBOIT HARBOUR": {
     "lat": 44.7905991,
@@ -958,6 +970,12 @@
     "lon": -63.5694124,
     "precision": "approximate_geocode",
     "query": "HOLLIS ST, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:HOLTWOOD CRT DARTMOUTH": {
+    "lat": 44.6534889,
+    "lon": -63.5318026,
+    "precision": "approximate_geocode",
+    "query": "HOLTWOOD CRT, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:HOWARD AVE EASTERN PASSAGE": {
     "lat": 44.6258009,
@@ -1883,6 +1901,12 @@
     "precision": "approximate_geocode",
     "query": "RUSSELL ST, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:SACKVILLE CROSS RD LOWER SACKVILLE": {
+    "lat": 44.7638613,
+    "lon": -63.6877862,
+    "precision": "approximate_geocode",
+    "query": "SACKVILLE CROSS RD, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
   "v2:SACKVILLE DR LOWER SACKVILLE": {
     "lat": 44.7751167,
     "lon": -63.6943846,
@@ -2026,6 +2050,12 @@
     "lon": -63.5850833,
     "precision": "approximate_geocode",
     "query": "SPRING GARDEN RD, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:SPRINGFIELD LAKE RD MIDDLE SACKVILLE": {
+    "lat": 44.805499,
+    "lon": -63.7413344,
+    "precision": "approximate_geocode",
+    "query": "SPRINGFIELD LAKE RD, MIDDLE SACKVILLE, Nova Scotia, Canada"
   },
   "v2:SPRUCE AVE LOWER SACKVILLE": {
     "lat": 44.7730373,
