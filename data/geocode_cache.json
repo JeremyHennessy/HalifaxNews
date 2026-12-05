@@ -737,6 +737,12 @@
     "precision": "approximate_geocode",
     "query": "GOVERNMENT WHARF RD, EASTERN PASSAGE, Nova Scotia, Canada"
   },
+  "v2:GURHOLT DR DARTMOUTH": {
+    "lat": 44.7099057,
+    "lon": -63.608844,
+    "precision": "approximate_geocode",
+    "query": "GURHOLT DR, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:GUYSBOROUGH AVE DARTMOUTH": {
     "lat": 44.6823385,
     "lon": -63.5306708,
@@ -1186,6 +1192,12 @@
     "lon": -63.7454909,
     "precision": "approximate_geocode",
     "query": "LAKEVIEW AVE, MIDDLE SACKVILLE, Nova Scotia, Canada"
+  },
+  "v2:LANCASTER DR DARTMOUTH": {
+    "lat": 44.6866414,
+    "lon": -63.5708853,
+    "precision": "approximate_geocode",
+    "query": "LANCASTER DR, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:LANCASTER DR HERRING COVE": {
     "lat": 44.5682359,
@@ -1823,6 +1835,12 @@
     "precision": "approximate_geocode",
     "query": "ROBERT ST, FALL RIVER, Nova Scotia, Canada"
   },
+  "v2:ROCKWELL DR CARROLLS CORNER": {
+    "lat": 45.0044822,
+    "lon": -63.4135639,
+    "precision": "approximate_geocode",
+    "query": "ROCKWELL DR, CARROLLS CORNER, Nova Scotia, Canada"
+  },
   "v2:ROCKY LAKE DR BEDFORD": {
     "lat": 44.7485349,
     "lon": -63.6283577,
@@ -1978,6 +1996,12 @@
     "lon": -63.6924039,
     "precision": "approximate_geocode",
     "query": "SMITHS RD, BEDFORD, Nova Scotia, Canada"
+  },
+  "v2:SOLUTIONS DR HALIFAX": {
+    "lat": 44.6560609,
+    "lon": -63.6699294,
+    "precision": "approximate_geocode",
+    "query": "SOLUTIONS DR, HALIFAX, Nova Scotia, Canada"
   },
   "v2:SOUTH PARK ST HALIFAX": {
     "lat": 44.643304,
@@ -2164,6 +2188,12 @@
     "lon": -63.5630885,
     "precision": "approximate_geocode",
     "query": "TRANQUIL LANE, HERRING COVE, Nova Scotia, Canada"
+  },
+  "v2:TREMONT DR HALIFAX": {
+    "lat": 44.6782349,
+    "lon": -63.6508972,
+    "precision": "approximate_geocode",
+    "query": "TREMONT DR, HALIFAX, Nova Scotia, Canada"
   },
   "v2:TROUT RUN HALIFAX": {
     "lat": 44.5913966,
