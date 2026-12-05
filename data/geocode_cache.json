@@ -689,6 +689,12 @@
     "precision": "approximate_geocode",
     "query": "FREER LANE, LOWER SACKVILLE, Nova Scotia, Canada"
   },
+  "v2:GARRARD DR MIDDLE SACKVILLE": {
+    "lat": 44.8258086,
+    "lon": -63.7312976,
+    "precision": "approximate_geocode",
+    "query": "GARRARD DR, MIDDLE SACKVILLE, Nova Scotia, Canada"
+  },
   "v2:GASTON RD DARTMOUTH": {
     "lat": 44.665665,
     "lon": -63.5394795,
@@ -736,6 +742,12 @@
     "lon": -63.4944057,
     "precision": "approximate_geocode",
     "query": "GOVERNMENT WHARF RD, EASTERN PASSAGE, Nova Scotia, Canada"
+  },
+  "v2:GRANDVIEW CRT HAMMONDS PLAINS": {
+    "lat": 44.7093114,
+    "lon": -63.7425357,
+    "precision": "approximate_geocode",
+    "query": "GRANDVIEW CRT, HAMMONDS PLAINS, Nova Scotia, Canada"
   },
   "v2:GURHOLT DR DARTMOUTH": {
     "lat": 44.7099057,
@@ -1144,6 +1156,12 @@
     "lon": -63.6739045,
     "precision": "approximate_geocode",
     "query": "KINGFISHER WAY, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
+  "v2:KINGS RD WELLINGTON": {
+    "lat": 44.8622646,
+    "lon": -63.6273876,
+    "precision": "approximate_geocode",
+    "query": "KINGS RD, WELLINGTON, Nova Scotia, Canada"
   },
   "v2:KINGSTON CRES DARTMOUTH": {
     "lat": 44.6842229,
@@ -1847,6 +1865,12 @@
     "precision": "approximate_geocode",
     "query": "RIDGE VALLEY RD, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:RIVERSIDE DR LOWER SACKVILLE": {
+    "lat": 44.770669,
+    "lon": -63.6886433,
+    "precision": "approximate_geocode",
+    "query": "RIVERSIDE DR, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
   "v2:ROBERT ST FALL RIVER": {
     "lat": 44.824998,
     "lon": -63.5989379,
@@ -1894,6 +1918,12 @@
     "lon": -63.4585758,
     "precision": "approximate_geocode",
     "query": "ROSS RD, WESTPHAL, Nova Scotia, Canada"
+  },
+  "v2:RUFUS AVE HALIFAX": {
+    "lat": 44.654741,
+    "lon": -63.6383562,
+    "precision": "approximate_geocode",
+    "query": "RUFUS AVE, HALIFAX, Nova Scotia, Canada"
   },
   "v2:RUSSELL ST HALIFAX": {
     "lat": 44.6601488,
