@@ -431,6 +431,12 @@
     "precision": "approximate_geocode",
     "query": "COLBY DR, COLE HARBOUR, Nova Scotia, Canada"
   },
+  "v2:COLDSTREAM RUN DARTMOUTH": {
+    "lat": 44.6661374,
+    "lon": -63.5294759,
+    "precision": "approximate_geocode",
+    "query": "COLDSTREAM RUN, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:COLE HARBOUR RD COLE HARBOUR": {
     "lat": 44.6715422,
     "lon": -63.4927238,
@@ -856,6 +862,12 @@
     "lon": -63.6298812,
     "precision": "approximate_geocode",
     "query": "HIGHWAY 102, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:HIGHWAY 103 HEAD OF ST MARGARETS BAY": {
+    "lat": 44.6951014,
+    "lon": -63.9437025,
+    "precision": "approximate_geocode",
+    "query": "HIGHWAY 103, HEAD OF ST MARGARETS BAY, Nova Scotia, Canada"
   },
   "v2:HIGHWAY 107 BEDFORD": {
     "lat": 44.7202227,
@@ -1865,6 +1877,12 @@
     "precision": "approximate_geocode",
     "query": "RIDGE VALLEY RD, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:RIVER LANE BEDFORD": {
+    "lat": 44.7386365,
+    "lon": -63.6572593,
+    "precision": "approximate_geocode",
+    "query": "RIVER LANE, BEDFORD, Nova Scotia, Canada"
+  },
   "v2:RIVERSIDE DR LOWER SACKVILLE": {
     "lat": 44.770669,
     "lon": -63.6886433,
@@ -2314,6 +2332,12 @@
     "lon": -63.5568923,
     "precision": "approximate_geocode",
     "query": "WAVERLEY RD, WAVERLEY, Nova Scotia, Canada"
+  },
+  "v2:WENTWORTH DR HALIFAX": {
+    "lat": 44.6748901,
+    "lon": -63.6603602,
+    "precision": "approximate_geocode",
+    "query": "WENTWORTH DR, HALIFAX, Nova Scotia, Canada"
   },
   "v2:WEST AVE BEAVER BANK": {
     "lat": 44.8771625,
