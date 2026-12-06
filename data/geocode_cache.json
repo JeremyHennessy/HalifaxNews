@@ -173,6 +173,12 @@
     "precision": "approximate_geocode",
     "query": "BEDFORD ST, BEDFORD, Nova Scotia, Canada"
   },
+  "v2:BEECH ST HALIFAX": {
+    "lat": 44.6442726,
+    "lon": -63.6023295,
+    "precision": "approximate_geocode",
+    "query": "BEECH ST, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:BELL BLVD GOFFS": {
     "lat": 44.8775801,
     "lon": -63.5303482,
@@ -700,6 +706,12 @@
     "lon": -63.7312976,
     "precision": "approximate_geocode",
     "query": "GARRARD DR, MIDDLE SACKVILLE, Nova Scotia, Canada"
+  },
+  "v2:GARY MARTIN DR BEDFORD": {
+    "lat": 44.7173608,
+    "lon": -63.7061215,
+    "precision": "approximate_geocode",
+    "query": "GARY MARTIN DR, BEDFORD, Nova Scotia, Canada"
   },
   "v2:GASTON RD DARTMOUTH": {
     "lat": 44.665665,
@@ -2248,6 +2260,12 @@
     "lon": -63.3968369,
     "precision": "approximate_geocode",
     "query": "THOMAS ST, LAKE ECHO, Nova Scotia, Canada"
+  },
+  "v2:TILBURY AVE BEDFORD": {
+    "lat": 44.7105011,
+    "lon": -63.6993842,
+    "precision": "approximate_geocode",
+    "query": "TILBURY AVE, BEDFORD, Nova Scotia, Canada"
   },
   "v2:TOWER RD HALIFAX": {
     "lat": 44.6313472,
