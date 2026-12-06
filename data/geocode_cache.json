@@ -317,6 +317,12 @@
     "precision": "approximate_geocode",
     "query": "CALEDONIA RD, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:CARRIE CRES BEAVER BANK": {
+    "lat": 44.8280112,
+    "lon": -63.6837276,
+    "precision": "approximate_geocode",
+    "query": "CARRIE CRES, BEAVER BANK, Nova Scotia, Canada"
+  },
   "v2:CASTLEWOOD DR COLE HARBOUR": {
     "lat": 44.6646014,
     "lon": -63.4870312,
@@ -370,6 +376,12 @@
     "lon": -63.4746486,
     "precision": "approximate_geocode",
     "query": "CHERRY BROOK RD, CHERRY BROOK, Nova Scotia, Canada"
+  },
+  "v2:CHERRY BROOK RD LAKE LOON": {
+    "lat": 44.7085939,
+    "lon": -63.4850018,
+    "precision": "approximate_geocode",
+    "query": "CHERRY BROOK RD, LAKE LOON, Nova Scotia, Canada"
   },
   "v2:CHERRYWOOD DR COLE HARBOUR": {
     "lat": 44.6602583,
@@ -737,6 +749,12 @@
     "precision": "approximate_geocode",
     "query": "GERRISH ST, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:GLEN ARBOUR WAY HAMMONDS PLAINS": {
+    "lat": 44.7496296,
+    "lon": -63.7815093,
+    "precision": "approximate_geocode",
+    "query": "GLEN ARBOUR WAY, HAMMONDS PLAINS, Nova Scotia, Canada"
+  },
   "v2:GLENDALE DR LOWER SACKVILLE": {
     "lat": 44.7816022,
     "lon": -63.6896434,
@@ -748,6 +766,12 @@
     "lon": -63.6436402,
     "precision": "approximate_geocode",
     "query": "GLENFOREST DR, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:GOLF CLUB RD WINDSOR JUNCTION": {
+    "lat": 44.8078705,
+    "lon": -63.6478202,
+    "precision": "approximate_geocode",
+    "query": "GOLF CLUB RD, WINDSOR JUNCTION, Nova Scotia, Canada"
   },
   "v2:GOTTINGEN ST HALIFAX": {
     "lat": 44.6514212,
@@ -1367,6 +1391,12 @@
     "precision": "approximate_geocode",
     "query": "LORIANN DR, PORTERS LAKE, Nova Scotia, Canada"
   },
+  "v2:LOWER PARTRIDGE RIVER RD EAST PRESTON": {
+    "lat": 44.7191528,
+    "lon": -63.4159259,
+    "precision": "approximate_geocode",
+    "query": "LOWER PARTRIDGE RIVER RD, EAST PRESTON, Nova Scotia, Canada"
+  },
   "v2:LUCIEN DR DARTMOUTH": {
     "lat": 44.6845281,
     "lon": -63.5123801,
@@ -1768,6 +1798,12 @@
     "lon": -63.6764161,
     "precision": "approximate_geocode",
     "query": "PINEHILL DR, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
+  "v2:PIPER ST DARTMOUTH": {
+    "lat": 44.6769249,
+    "lon": -63.5162034,
+    "precision": "approximate_geocode",
+    "query": "PIPER ST, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:PLATEAU CRES HALIFAX": {
     "lat": 44.6613669,
