@@ -125,6 +125,12 @@
     "precision": "approximate_geocode",
     "query": "BALD EAGLE PL, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:BARENG CRT DARTMOUTH": {
+    "lat": 44.683624,
+    "lon": -63.5442015,
+    "precision": "approximate_geocode",
+    "query": "BARENG CRT, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:BARRINGTON ST HALIFAX": {
     "lat": 44.6375712,
     "lon": -63.5697109,
@@ -286,6 +292,12 @@
     "lon": -63.6673201,
     "precision": "approximate_geocode",
     "query": "BRIGADIER CRT, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:BROAD ST BEDFORD": {
+    "lat": 44.7158179,
+    "lon": -63.7101627,
+    "precision": "approximate_geocode",
+    "query": "BROAD ST, BEDFORD, Nova Scotia, Canada"
   },
   "v2:BROOM RD WESTPHAL": {
     "lat": 44.6975323,
@@ -1031,6 +1043,12 @@
     "precision": "approximate_geocode",
     "query": "HOLLIS ST, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:HOLLYHOCK WAY BEDFORD": {
+    "lat": 44.7175231,
+    "lon": -63.7023607,
+    "precision": "approximate_geocode",
+    "query": "HOLLYHOCK WAY, BEDFORD, Nova Scotia, Canada"
+  },
   "v2:HOLTWOOD CRT DARTMOUTH": {
     "lat": 44.6534889,
     "lon": -63.5318026,
@@ -1325,6 +1343,12 @@
     "precision": "approximate_geocode",
     "query": "LEEDS ST, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:LEEWARD AVE HAMMONDS PLAINS": {
+    "lat": 44.7047064,
+    "lon": -63.8220977,
+    "precision": "approximate_geocode",
+    "query": "LEEWARD AVE, HAMMONDS PLAINS, Nova Scotia, Canada"
+  },
   "v2:LEGACY CRT LOWER SACKVILLE": {
     "lat": 44.7539291,
     "lon": -63.6633248,
@@ -1432,6 +1456,12 @@
     "lon": -63.4880955,
     "precision": "approximate_geocode",
     "query": "MACLAUGHLIN RD, WESTPHAL, Nova Scotia, Canada"
+  },
+  "v2:MADEIRA CRES WESTPHAL": {
+    "lat": 44.6893679,
+    "lon": -63.4866328,
+    "precision": "approximate_geocode",
+    "query": "MADEIRA CRES, WESTPHAL, Nova Scotia, Canada"
   },
   "v2:MAIN ST DARTMOUTH": {
     "lat": 44.6851201,
