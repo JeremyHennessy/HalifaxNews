@@ -731,6 +731,12 @@
     "precision": "approximate_geocode",
     "query": "FREER LANE, LOWER SACKVILLE, Nova Scotia, Canada"
   },
+  "v2:FYNE LANE DARTMOUTH": {
+    "lat": 44.7086094,
+    "lon": -63.5649614,
+    "precision": "approximate_geocode",
+    "query": "FYNE LANE, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:GARRARD DR MIDDLE SACKVILLE": {
     "lat": 44.8258086,
     "lon": -63.7312976,
@@ -809,6 +815,12 @@
     "precision": "approximate_geocode",
     "query": "GRANDVIEW CRT, HAMMONDS PLAINS, Nova Scotia, Canada"
   },
+  "v2:GREEN RD DARTMOUTH": {
+    "lat": 44.6721361,
+    "lon": -63.5800779,
+    "precision": "approximate_geocode",
+    "query": "GREEN RD, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:GURHOLT DR DARTMOUTH": {
     "lat": 44.7099057,
     "lon": -63.608844,
@@ -832,6 +844,12 @@
     "lon": -63.6533255,
     "precision": "approximate_geocode",
     "query": "HARLINGTON CRES, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:HARTLEN AVE HALIFAX": {
+    "lat": 44.6122747,
+    "lon": -63.6136814,
+    "precision": "approximate_geocode",
+    "query": "HARTLEN AVE, HALIFAX, Nova Scotia, Canada"
   },
   "v2:HAULING RD HACKETTS COVE": {
     "lat": 44.5678247,
@@ -1925,6 +1943,12 @@
     "precision": "approximate_geocode",
     "query": "PURCELLS COVE RD, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:RAFTING DR MIDDLE SACKVILLE": {
+    "lat": 44.7943069,
+    "lon": -63.7123152,
+    "precision": "approximate_geocode",
+    "query": "RAFTING DR, MIDDLE SACKVILLE, Nova Scotia, Canada"
+  },
   "v2:RALEIGH CRT HALIFAX": {
     "lat": 44.6641393,
     "lon": -63.6658717,
@@ -2104,6 +2128,12 @@
     "lon": -63.6819122,
     "precision": "approximate_geocode",
     "query": "SARATOGA DR, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
+  "v2:SASKATOON DR HALIFAX": {
+    "lat": 44.6888955,
+    "lon": -63.6881574,
+    "precision": "approximate_geocode",
+    "query": "SASKATOON DR, HALIFAX, Nova Scotia, Canada"
   },
   "v2:SCHOONER DR LAWRENCETOWN": {
     "lat": 44.6900723,
