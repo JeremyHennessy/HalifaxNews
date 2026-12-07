@@ -707,6 +707,12 @@
     "precision": "approximate_geocode",
     "query": "FLAGSTONE DR, COLE HARBOUR, Nova Scotia, Canada"
   },
+  "v2:FLAMINGO DR HALIFAX": {
+    "lat": 44.6705411,
+    "lon": -63.652931,
+    "precision": "approximate_geocode",
+    "query": "FLAMINGO DR, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:FORD ST HALIFAX": {
     "lat": 44.661329,
     "lon": -63.633025,
@@ -1511,6 +1517,12 @@
     "precision": "approximate_geocode",
     "query": "MATADOR CRT, LOWER SACKVILLE, Nova Scotia, Canada"
   },
+  "v2:MAYNARD ST HALIFAX": {
+    "lat": 44.6530973,
+    "lon": -63.588036,
+    "precision": "approximate_geocode",
+    "query": "MAYNARD ST, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:MCALPINE AVE HALIFAX": {
     "lat": 44.657253,
     "lon": -63.6211871,
@@ -1564,6 +1576,12 @@
     "lon": -63.4112269,
     "precision": "approximate_geocode",
     "query": "MEGAN DR, LAWRENCETOWN, Nova Scotia, Canada"
+  },
+  "v2:METROPOLITAN AVE LOWER SACKVILLE": {
+    "lat": 44.7794118,
+    "lon": -63.6735048,
+    "precision": "approximate_geocode",
+    "query": "METROPOLITAN AVE, LOWER SACKVILLE, Nova Scotia, Canada"
   },
   "v2:MICMAC BLVD DARTMOUTH": {
     "lat": 44.6847925,
@@ -1973,6 +1991,12 @@
     "precision": "approximate_geocode",
     "query": "ROBERT ST, FALL RIVER, Nova Scotia, Canada"
   },
+  "v2:ROBIE ST HALIFAX": {
+    "lat": 44.6684913,
+    "lon": -63.6152789,
+    "precision": "approximate_geocode",
+    "query": "ROBIE ST, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:ROCKWELL DR CARROLLS CORNER": {
     "lat": 45.0044822,
     "lon": -63.4135639,
@@ -2014,6 +2038,12 @@
     "lon": -63.4585758,
     "precision": "approximate_geocode",
     "query": "ROSS RD, WESTPHAL, Nova Scotia, Canada"
+  },
+  "v2:ROTHSAY CRT LOWER SACKVILLE": {
+    "lat": 44.781979,
+    "lon": -63.6862627,
+    "precision": "approximate_geocode",
+    "query": "ROTHSAY CRT, LOWER SACKVILLE, Nova Scotia, Canada"
   },
   "v2:RUFUS AVE HALIFAX": {
     "lat": 44.654741,
