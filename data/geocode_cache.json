@@ -737,6 +737,12 @@
     "precision": "approximate_geocode",
     "query": "FORD ST, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:FOREST HILLS PKY COLE HARBOUR": {
+    "lat": 44.6913612,
+    "lon": -63.4958921,
+    "precision": "approximate_geocode",
+    "query": "FOREST HILLS PKY, COLE HARBOUR, Nova Scotia, Canada"
+  },
   "v2:FORESTGLEN DR TIMBERLEA": {
     "lat": 44.6603096,
     "lon": -63.7456456,
@@ -838,6 +844,12 @@
     "lon": -63.5800779,
     "precision": "approximate_geocode",
     "query": "GREEN RD, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:GREENPARK CL HALIFAX": {
+    "lat": 44.6537474,
+    "lon": -63.6666148,
+    "precision": "approximate_geocode",
+    "query": "GREENPARK CL, HALIFAX, Nova Scotia, Canada"
   },
   "v2:GURHOLT DR DARTMOUTH": {
     "lat": 44.7099057,
@@ -1114,6 +1126,12 @@
     "lon": -63.5949612,
     "precision": "approximate_geocode",
     "query": "HUNTER ST, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:HURSHMAN RD DUTCH SETTLEMENT": {
+    "lat": 45.0024771,
+    "lon": -63.425264,
+    "precision": "approximate_geocode",
+    "query": "HURSHMAN RD, DUTCH SETTLEMENT, Nova Scotia, Canada"
   },
   "v2:IDA ST HALIFAX": {
     "lat": 44.6197442,
@@ -1462,6 +1480,12 @@
     "lon": -63.4159259,
     "precision": "approximate_geocode",
     "query": "LOWER PARTRIDGE RIVER RD, EAST PRESTON, Nova Scotia, Canada"
+  },
+  "v2:LOWER WATER ST HALIFAX": {
+    "lat": 44.6484333,
+    "lon": -63.5718817,
+    "precision": "approximate_geocode",
+    "query": "LOWER WATER ST, HALIFAX, Nova Scotia, Canada"
   },
   "v2:LUCIEN DR DARTMOUTH": {
     "lat": 44.6845281,
