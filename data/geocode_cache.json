@@ -497,6 +497,12 @@
     "precision": "approximate_geocode",
     "query": "CONNAUGHT AVE, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:CONRADS RD HUBBARDS": {
+    "lat": 44.6335809,
+    "lon": -64.0427313,
+    "precision": "approximate_geocode",
+    "query": "CONRADS RD, HUBBARDS, Nova Scotia, Canada"
+  },
   "v2:COVENTRY LANE COLE HARBOUR": {
     "lat": 44.6609651,
     "lon": -63.4846326,
@@ -587,6 +593,12 @@
     "precision": "approximate_geocode",
     "query": "DIGBY CRES, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:DONALD CRT DARTMOUTH": {
+    "lat": 44.6824351,
+    "lon": -63.5061085,
+    "precision": "approximate_geocode",
+    "query": "DONALD CRT, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:DOROTHEA DR DARTMOUTH": {
     "lat": 44.6787997,
     "lon": -63.5132469,
@@ -634,6 +646,12 @@
     "lon": -63.2356045,
     "precision": "approximate_geocode",
     "query": "EAST CHEZZETCOOK RD, EAST CHEZZETCOOK, Nova Scotia, Canada"
+  },
+  "v2:ECHO FOREST DR LAKE ECHO": {
+    "lat": 44.7257251,
+    "lon": -63.3928838,
+    "precision": "approximate_geocode",
+    "query": "ECHO FOREST DR, LAKE ECHO, Nova Scotia, Canada"
   },
   "v2:EISENER ST TIMBERLEA": {
     "lat": 44.6513476,
@@ -1523,6 +1541,12 @@
     "precision": "approximate_geocode",
     "query": "MARKETPLACE DR, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:MARKETWAY LANE TIMBERLEA": {
+    "lat": 44.6367345,
+    "lon": -63.7181783,
+    "precision": "approximate_geocode",
+    "query": "MARKETWAY LANE, TIMBERLEA, Nova Scotia, Canada"
+  },
   "v2:MARVIN LANE GLEN MARGARET": {
     "lat": 44.5879085,
     "lon": -63.9169916,
@@ -2266,6 +2290,12 @@
     "lon": -63.7543517,
     "precision": "approximate_geocode",
     "query": "ST GEORGE BLVD, HAMMONDS PLAINS, Nova Scotia, Canada"
+  },
+  "v2:ST MARGARETS BAY RD HALIFAX": {
+    "lat": 44.6368028,
+    "lon": -63.6388374,
+    "precision": "approximate_geocode",
+    "query": "ST MARGARETS BAY RD, HALIFAX, Nova Scotia, Canada"
   },
   "v2:ST MARGARETS BAY RD HUBBARDS": {
     "lat": 44.6441582,
