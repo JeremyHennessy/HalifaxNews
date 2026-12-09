@@ -629,6 +629,12 @@
     "precision": "approximate_geocode",
     "query": "DUFFIELD LANE, ELMSDALE, Nova Scotia, Canada"
   },
+  "v2:DUFFUS ST HALIFAX": {
+    "lat": 44.6688899,
+    "lon": -63.6042039,
+    "precision": "approximate_geocode",
+    "query": "DUFFUS ST, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:DUGGER MCNEIL DR BEECHVILLE": {
     "lat": 44.652422,
     "lon": -63.6808031,
@@ -1427,6 +1433,12 @@
     "precision": "approximate_geocode",
     "query": "LEPPERT ST, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:LESLIE RD EAST LAWRENCETOWN": {
+    "lat": 44.6550448,
+    "lon": -63.340962,
+    "precision": "approximate_geocode",
+    "query": "LESLIE RD, EAST LAWRENCETOWN, Nova Scotia, Canada"
+  },
   "v2:LILAC ST DARTMOUTH": {
     "lat": 44.648445,
     "lon": -63.5377658,
@@ -1841,6 +1853,12 @@
     "precision": "approximate_geocode",
     "query": "OUTRIGGER CRES, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:OWEN DR DARTMOUTH": {
+    "lat": 44.6835103,
+    "lon": -63.5090214,
+    "precision": "approximate_geocode",
+    "query": "OWEN DR, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:OXFORD ST HALIFAX": {
     "lat": 44.6519496,
     "lon": -63.606555,
@@ -2242,6 +2260,12 @@
     "lon": -63.531036,
     "precision": "approximate_geocode",
     "query": "SKEENA ST, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:SKY BLVD GOFFS": {
+    "lat": 44.8667892,
+    "lon": -63.5463109,
+    "precision": "approximate_geocode",
+    "query": "SKY BLVD, GOFFS, Nova Scotia, Canada"
   },
   "v2:SKYLINE DR HARRIETSFIELD": {
     "lat": 44.5728774,
