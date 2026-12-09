@@ -1115,6 +1115,12 @@
     "precision": "approximate_geocode",
     "query": "HOLTWOOD CRT, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:HONEYDALE CRES HALIFAX": {
+    "lat": 44.5968305,
+    "lon": -63.633268,
+    "precision": "approximate_geocode",
+    "query": "HONEYDALE CRES, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:HOWARD AVE EASTERN PASSAGE": {
     "lat": 44.6258009,
     "lon": -63.5074067,
@@ -1757,6 +1763,12 @@
     "precision": "approximate_geocode",
     "query": "NESTWELL LANE, HAMMONDS PLAINS, Nova Scotia, Canada"
   },
+  "v2:NINTH ST LUCASVILLE": {
+    "lat": 44.7483931,
+    "lon": -63.7450183,
+    "precision": "approximate_geocode",
+    "query": "NINTH ST, LUCASVILLE, Nova Scotia, Canada"
+  },
   "v2:NIVENS AVE DARTMOUTH": {
     "lat": 44.6756936,
     "lon": -63.5916108,
@@ -1828,6 +1840,12 @@
     "lon": -63.6416609,
     "precision": "approximate_geocode",
     "query": "OLD SAMBRO RD, WILLIAMSWOOD, Nova Scotia, Canada"
+  },
+  "v2:OLD TRUNK RD ELMSDALE": {
+    "lat": 44.9621541,
+    "lon": -63.4915684,
+    "precision": "approximate_geocode",
+    "query": "OLD TRUNK RD, ELMSDALE, Nova Scotia, Canada"
   },
   "v2:OLDHAM MINES RD OLDHAM": {
     "lat": 44.9184124,
@@ -2416,6 +2434,12 @@
     "lon": -63.5081499,
     "precision": "approximate_geocode",
     "query": "SWANTON DR, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:SYLVIA AVE HALIFAX": {
+    "lat": 44.6050913,
+    "lon": -63.6094155,
+    "precision": "approximate_geocode",
+    "query": "SYLVIA AVE, HALIFAX, Nova Scotia, Canada"
   },
   "v2:TACOMA DR DARTMOUTH": {
     "lat": 44.6832287,
