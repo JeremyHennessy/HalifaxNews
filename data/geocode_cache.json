@@ -347,6 +347,12 @@
     "precision": "approximate_geocode",
     "query": "CASTLEWOOD DR, COLE HARBOUR, Nova Scotia, Canada"
   },
+  "v2:CAXTON CL HALIFAX": {
+    "lat": 44.6617855,
+    "lon": -63.659507,
+    "precision": "approximate_geocode",
+    "query": "CAXTON CL, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:CELEBRATION DR FALL RIVER": {
     "lat": 44.8342121,
     "lon": -63.6450965,
@@ -406,6 +412,12 @@
     "lon": -63.4968356,
     "precision": "approximate_geocode",
     "query": "CHERRYWOOD DR, COLE HARBOUR, Nova Scotia, Canada"
+  },
+  "v2:CHIPSTONE CL HALIFAX": {
+    "lat": 44.6692582,
+    "lon": -63.6633464,
+    "precision": "approximate_geocode",
+    "query": "CHIPSTONE CL, HALIFAX, Nova Scotia, Canada"
   },
   "v2:CHISHOLM AVE HALIFAX": {
     "lat": 44.658048,
@@ -772,6 +784,12 @@
     "lon": -63.7456456,
     "precision": "approximate_geocode",
     "query": "FORESTGLEN DR, TIMBERLEA, Nova Scotia, Canada"
+  },
+  "v2:FRANKLYN CRT DARTMOUTH": {
+    "lat": 44.6870602,
+    "lon": -63.5834101,
+    "precision": "approximate_geocode",
+    "query": "FRANKLYN CRT, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:FREER LANE LOWER SACKVILLE": {
     "lat": 44.7578871,
@@ -1462,6 +1480,12 @@
     "lon": -63.617116,
     "precision": "approximate_geocode",
     "query": "LEPPERT ST, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:LES COLLINS AVE WEST CHEZZETCOOK": {
+    "lat": 44.7276436,
+    "lon": -63.2888942,
+    "precision": "approximate_geocode",
+    "query": "LES COLLINS AVE, WEST CHEZZETCOOK, Nova Scotia, Canada"
   },
   "v2:LESLIE RD EAST LAWRENCETOWN": {
     "lat": 44.6550448,
@@ -2644,6 +2668,12 @@
     "lon": -63.6564738,
     "precision": "approximate_geocode",
     "query": "WESTGROVE PL, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:WESTWOOD BLVD UPPER TANTALLON": {
+    "lat": 44.7052051,
+    "lon": -63.8570155,
+    "precision": "approximate_geocode",
+    "query": "WESTWOOD BLVD, UPPER TANTALLON, Nova Scotia, Canada"
   },
   "v2:WHITE HILLS RUN HAMMONDS PLAINS": {
     "lat": 44.7580062,
