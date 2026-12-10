@@ -317,6 +317,12 @@
     "precision": "approximate_geocode",
     "query": "BRUNSWICK ST, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:BUDDY DAYE ST HALIFAX": {
+    "lat": 44.6540648,
+    "lon": -63.5879123,
+    "precision": "approximate_geocode",
+    "query": "BUDDY DAYE ST, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:CALDWELL RD COLE HARBOUR": {
     "lat": 44.6481058,
     "lon": -63.4827179,
@@ -533,6 +539,12 @@
     "precision": "approximate_geocode",
     "query": "CRESTFIELD DR, HAMMONDS PLAINS, Nova Scotia, Canada"
   },
+  "v2:CROSSFIELD RG MIDDLE SACKVILLE": {
+    "lat": 44.7850524,
+    "lon": -63.7147674,
+    "precision": "approximate_geocode",
+    "query": "CROSSFIELD RG, MIDDLE SACKVILLE, Nova Scotia, Canada"
+  },
   "v2:CRYSTALWOOD DR EAST PENNANT": {
     "lat": 44.4634244,
     "lon": -63.6345311,
@@ -592,6 +604,12 @@
     "lon": -63.5146161,
     "precision": "approximate_geocode",
     "query": "DIGBY CRES, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:DINGLE RD HALIFAX": {
+    "lat": 44.6303296,
+    "lon": -63.6027651,
+    "precision": "approximate_geocode",
+    "query": "DINGLE RD, HALIFAX, Nova Scotia, Canada"
   },
   "v2:DONALD CRT DARTMOUTH": {
     "lat": 44.6824351,
@@ -874,6 +892,12 @@
     "lon": -63.7224211,
     "precision": "approximate_geocode",
     "query": "HANWELL DR, MIDDLE SACKVILLE, Nova Scotia, Canada"
+  },
+  "v2:HAPPY DR LAKE ECHO": {
+    "lat": 44.7443536,
+    "lon": -63.3833831,
+    "precision": "approximate_geocode",
+    "query": "HAPPY DR, LAKE ECHO, Nova Scotia, Canada"
   },
   "v2:HARLINGTON CRES HALIFAX": {
     "lat": 44.6602763,
@@ -1709,6 +1733,12 @@
     "precision": "approximate_geocode",
     "query": "MONIQUE AVE, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:MORRIS ST HALIFAX": {
+    "lat": 44.6403529,
+    "lon": -63.5766376,
+    "precision": "approximate_geocode",
+    "query": "MORRIS ST, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:MOUNTAIN RD HALIFAX": {
     "lat": 44.6310091,
     "lon": -63.6236468,
@@ -2494,6 +2524,12 @@
     "lon": -63.6993842,
     "precision": "approximate_geocode",
     "query": "TILBURY AVE, BEDFORD, Nova Scotia, Canada"
+  },
+  "v2:TITUS ST HALIFAX": {
+    "lat": 44.6591734,
+    "lon": -63.6336285,
+    "precision": "approximate_geocode",
+    "query": "TITUS ST, HALIFAX, Nova Scotia, Canada"
   },
   "v2:TOWER RD HALIFAX": {
     "lat": 44.6313472,
