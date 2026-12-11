@@ -59,6 +59,12 @@
     "precision": "approximate_geocode",
     "query": "AMETHYST CRES, COLE HARBOUR, Nova Scotia, Canada"
   },
+  "v2:ANCHOR DR HALIFAX": {
+    "lat": 44.6366541,
+    "lon": -63.6180196,
+    "precision": "approximate_geocode",
+    "query": "ANCHOR DR, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:ANDREW ST HALIFAX": {
     "lat": 44.6568704,
     "lon": -63.6312799,
@@ -202,6 +208,12 @@
     "lon": -63.5004434,
     "precision": "approximate_geocode",
     "query": "BELLBROOK CRES, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:BETH CRT MINEVILLE": {
+    "lat": 44.6977708,
+    "lon": -63.3844147,
+    "precision": "approximate_geocode",
+    "query": "BETH CRT, MINEVILLE, Nova Scotia, Canada"
   },
   "v2:BIANCA CRT MIDDLE SACKVILLE": {
     "lat": 44.7844404,
@@ -1433,6 +1445,12 @@
     "precision": "approximate_geocode",
     "query": "LARRY UTECK BLVD, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:LAWRENCE ST DARTMOUTH": {
+    "lat": 44.6790661,
+    "lon": -63.5493352,
+    "precision": "approximate_geocode",
+    "query": "LAWRENCE ST, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:LAWRENCETOWN RD LAWRENCETOWN": {
     "lat": 44.6684486,
     "lon": -63.3758466,
@@ -2081,6 +2099,12 @@
     "precision": "approximate_geocode",
     "query": "PURCELLS COVE RD, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:QUINPOOL RD HALIFAX": {
+    "lat": 44.6467659,
+    "lon": -63.5922931,
+    "precision": "approximate_geocode",
+    "query": "QUINPOOL RD, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:RAFTING DR MIDDLE SACKVILLE": {
     "lat": 44.7943069,
     "lon": -63.7123152,
@@ -2633,6 +2657,12 @@
     "precision": "approximate_geocode",
     "query": "WALKER AVE, LOWER SACKVILLE, Nova Scotia, Canada"
   },
+  "v2:WASHMILL LAKE DR HALIFAX": {
+    "lat": 44.6467,
+    "lon": -63.6731015,
+    "precision": "approximate_geocode",
+    "query": "WASHMILL LAKE DR, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:WAVERLEY RD WAVERLEY": {
     "lat": 44.7405466,
     "lon": -63.5568923,
@@ -2722,6 +2752,12 @@
     "lon": -63.606763,
     "precision": "approximate_geocode",
     "query": "WINDSOR ST, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:WINDWOOD DR MIDDLE SACKVILLE": {
+    "lat": 44.7792588,
+    "lon": -63.7084066,
+    "precision": "approximate_geocode",
+    "query": "WINDWOOD DR, MIDDLE SACKVILLE, Nova Scotia, Canada"
   },
   "v2:WOODWARD CRES HALIFAX": {
     "lat": 44.659769,
