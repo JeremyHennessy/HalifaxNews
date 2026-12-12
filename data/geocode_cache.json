@@ -101,6 +101,12 @@
     "precision": "approximate_geocode",
     "query": "ASHCROFT AVE, HARRIETSFIELD, Nova Scotia, Canada"
   },
+  "v2:ASHDALE CRES TIMBERLEA": {
+    "lat": 44.6607694,
+    "lon": -63.7517933,
+    "precision": "approximate_geocode",
+    "query": "ASHDALE CRES, TIMBERLEA, Nova Scotia, Canada"
+  },
   "v2:ASTRAL DR COLE HARBOUR": {
     "lat": 44.6504434,
     "lon": -63.4744468,
@@ -448,6 +454,12 @@
     "lon": -63.5214861,
     "precision": "approximate_geocode",
     "query": "CHRISTOPHER AVE, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:CHURCHILL CRT DARTMOUTH": {
+    "lat": 44.6880335,
+    "lon": -63.5279175,
+    "precision": "approximate_geocode",
+    "query": "CHURCHILL CRT, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:CHURCHILL TERR NORTH PRESTON": {
     "lat": 44.7438624,
@@ -2675,11 +2687,23 @@
     "precision": "approximate_geocode",
     "query": "UPPER GOVERNOR ST, EAST PRESTON, Nova Scotia, Canada"
   },
+  "v2:UPPER LAKEVILLE RD UPPER LAKEVILLE": {
+    "lat": 44.7830898,
+    "lon": -62.9563992,
+    "precision": "approximate_geocode",
+    "query": "UPPER LAKEVILLE RD, UPPER LAKEVILLE, Nova Scotia, Canada"
+  },
   "v2:VICTORIA RD HALIFAX": {
     "lat": 44.6363866,
     "lon": -63.5743931,
     "precision": "approximate_geocode",
     "query": "VICTORIA RD, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:VIMY AVE HALIFAX": {
+    "lat": 44.66202,
+    "lon": -63.6342445,
+    "precision": "approximate_geocode",
+    "query": "VIMY AVE, HALIFAX, Nova Scotia, Canada"
   },
   "v2:WAKEFIELD CRT MIDDLE SACKVILLE": {
     "lat": 44.7875708,
