@@ -341,6 +341,12 @@
     "precision": "approximate_geocode",
     "query": "CALDWELL RD, COLE HARBOUR, Nova Scotia, Canada"
   },
+  "v2:CALDWELL RD EASTERN PASSAGE": {
+    "lat": 44.6126016,
+    "lon": -63.474061,
+    "precision": "approximate_geocode",
+    "query": "CALDWELL RD, EASTERN PASSAGE, Nova Scotia, Canada"
+  },
   "v2:CALEDONIA RD DARTMOUTH": {
     "lat": 44.6896525,
     "lon": -63.5317614,
@@ -449,6 +455,12 @@
     "precision": "approximate_geocode",
     "query": "CHURCHILL TERR, NORTH PRESTON, Nova Scotia, Canada"
   },
+  "v2:CHURCHLAKE DR LAKE ECHO": {
+    "lat": 44.7405552,
+    "lon": -63.3784483,
+    "precision": "approximate_geocode",
+    "query": "CHURCHLAKE DR, LAKE ECHO, Nova Scotia, Canada"
+  },
   "v2:CIRCLE DR LAKE ECHO": {
     "lat": 44.7455989,
     "lon": -63.3829199,
@@ -556,6 +568,12 @@
     "lon": -63.4401765,
     "precision": "approximate_geocode",
     "query": "CRANE LANE, EAST PRESTON, Nova Scotia, Canada"
+  },
+  "v2:CRANEHILL RD EAST PRESTON": {
+    "lat": 44.7154332,
+    "lon": -63.4552114,
+    "precision": "approximate_geocode",
+    "query": "CRANEHILL RD, EAST PRESTON, Nova Scotia, Canada"
   },
   "v2:CRESTFIELD DR HAMMONDS PLAINS": {
     "lat": 44.7231379,
@@ -736,6 +754,12 @@
     "lon": -63.6200647,
     "precision": "approximate_geocode",
     "query": "FEDERAL AVE, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:FELLER CRT MIDDLE SACKVILLE": {
+    "lat": 44.7946613,
+    "lon": -63.7054317,
+    "precision": "approximate_geocode",
+    "query": "FELLER CRT, MIDDLE SACKVILLE, Nova Scotia, Canada"
   },
   "v2:FENERTY RD MIDDLE SACKVILLE": {
     "lat": 44.8031866,
@@ -1775,6 +1799,12 @@
     "precision": "approximate_geocode",
     "query": "MONIQUE AVE, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:MORRIS DR DARTMOUTH": {
+    "lat": 44.7061279,
+    "lon": -63.611963,
+    "precision": "approximate_geocode",
+    "query": "MORRIS DR, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:MORRIS ST HALIFAX": {
     "lat": 44.6403529,
     "lon": -63.5766376,
@@ -1882,6 +1912,12 @@
     "lon": -63.3773883,
     "precision": "approximate_geocode",
     "query": "NOTTING HILL RD, MINEVILLE, Nova Scotia, Canada"
+  },
+  "v2:OAKHILL DR LOWER SACKVILLE": {
+    "lat": 44.7871185,
+    "lon": -63.6858901,
+    "precision": "approximate_geocode",
+    "query": "OAKHILL DR, LOWER SACKVILLE, Nova Scotia, Canada"
   },
   "v2:OCHTERLONEY ST DARTMOUTH": {
     "lat": 44.6675452,
