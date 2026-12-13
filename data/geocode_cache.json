@@ -1895,6 +1895,18 @@
     "precision": "approximate_geocode",
     "query": "NESTWELL LANE, HAMMONDS PLAINS, Nova Scotia, Canada"
   },
+  "v2:NEWCASTLE ST DARTMOUTH": {
+    "lat": 44.6664702,
+    "lon": -63.5579778,
+    "precision": "approximate_geocode",
+    "query": "NEWCASTLE ST, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:NINE MILE DR BEDFORD": {
+    "lat": 44.7011426,
+    "lon": -63.6865564,
+    "precision": "approximate_geocode",
+    "query": "NINE MILE DR, BEDFORD, Nova Scotia, Canada"
+  },
   "v2:NINTH ST LUCASVILLE": {
     "lat": 44.7483931,
     "lon": -63.7450183,
@@ -1942,6 +1954,12 @@
     "lon": -63.3773883,
     "precision": "approximate_geocode",
     "query": "NOTTING HILL RD, MINEVILLE, Nova Scotia, Canada"
+  },
+  "v2:NOVA TERR COLE HARBOUR": {
+    "lat": 44.6598444,
+    "lon": -63.4844906,
+    "precision": "approximate_geocode",
+    "query": "NOVA TERR, COLE HARBOUR, Nova Scotia, Canada"
   },
   "v2:OAKHILL DR LOWER SACKVILLE": {
     "lat": 44.7871185,
@@ -2056,6 +2074,12 @@
     "lon": -63.9359725,
     "precision": "approximate_geocode",
     "query": "PEGGYS COVE RD, HACKETTS COVE, Nova Scotia, Canada"
+  },
+  "v2:PEGGYS COVE RD INDIAN HARBOUR": {
+    "lat": 44.5451258,
+    "lon": -63.9359725,
+    "precision": "approximate_geocode",
+    "query": "PEGGYS COVE RD, INDIAN HARBOUR, Nova Scotia, Canada"
   },
   "v2:PEGGYS COVE RD SEABRIGHT": {
     "lat": 44.6164088,
@@ -2417,6 +2441,12 @@
     "precision": "approximate_geocode",
     "query": "SHERWOOD ST, COLE HARBOUR, Nova Scotia, Canada"
   },
+  "v2:SILVER BIRCH DR HUBLEY": {
+    "lat": 44.6629197,
+    "lon": -63.7846676,
+    "precision": "approximate_geocode",
+    "query": "SILVER BIRCH DR, HUBLEY, Nova Scotia, Canada"
+  },
   "v2:SKEENA ST DARTMOUTH": {
     "lat": 44.6779873,
     "lon": -63.531036,
@@ -2770,6 +2800,12 @@
     "lon": -63.1684118,
     "precision": "approximate_geocode",
     "query": "WEST PETPESWICK RD, WEST PETPESWICK, Nova Scotia, Canada"
+  },
+  "v2:WEST ST HALIFAX": {
+    "lat": 44.6521818,
+    "lon": -63.5914552,
+    "precision": "approximate_geocode",
+    "query": "WEST ST, HALIFAX, Nova Scotia, Canada"
   },
   "v2:WESTGROVE PL HALIFAX": {
     "lat": 44.6569377,
