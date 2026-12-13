@@ -935,6 +935,12 @@
     "precision": "approximate_geocode",
     "query": "GREEN RD, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:GREENHEAD RD LAKESIDE": {
+    "lat": 44.6333225,
+    "lon": -63.7044958,
+    "precision": "approximate_geocode",
+    "query": "GREENHEAD RD, LAKESIDE, Nova Scotia, Canada"
+  },
   "v2:GREENPARK CL HALIFAX": {
     "lat": 44.6537474,
     "lon": -63.6666148,
@@ -1018,6 +1024,12 @@
     "lon": -63.4971508,
     "precision": "approximate_geocode",
     "query": "HESCOTT ST, ELMSDALE, Nova Scotia, Canada"
+  },
+  "v2:HICKORY LANE COLE HARBOUR": {
+    "lat": 44.6698357,
+    "lon": -63.4909438,
+    "precision": "approximate_geocode",
+    "query": "HICKORY LANE, COLE HARBOUR, Nova Scotia, Canada"
   },
   "v2:HIGHFIELD PARK DR DARTMOUTH": {
     "lat": 44.6917864,
@@ -1636,6 +1648,12 @@
     "lon": -63.5996039,
     "precision": "approximate_geocode",
     "query": "MACARA ST, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:MACDONALD POINT RD SEABRIGHT": {
+    "lat": 44.6197528,
+    "lon": -63.9319198,
+    "precision": "approximate_geocode",
+    "query": "MACDONALD POINT RD, SEABRIGHT, Nova Scotia, Canada"
   },
   "v2:MACLAUGHLIN RD WESTPHAL": {
     "lat": 44.7032733,
@@ -2758,6 +2776,12 @@
     "lon": -63.6564738,
     "precision": "approximate_geocode",
     "query": "WESTGROVE PL, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:WESTMOUNT DR WESTPHAL": {
+    "lat": 44.6877013,
+    "lon": -63.4559588,
+    "precision": "approximate_geocode",
+    "query": "WESTMOUNT DR, WESTPHAL, Nova Scotia, Canada"
   },
   "v2:WESTWOOD BLVD UPPER TANTALLON": {
     "lat": 44.7052051,
