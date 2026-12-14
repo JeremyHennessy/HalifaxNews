@@ -359,6 +359,12 @@
     "precision": "approximate_geocode",
     "query": "CALEDONIA RD, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:CANDY MOUNTAIN RD MINEVILLE": {
+    "lat": 44.6919207,
+    "lon": -63.3761853,
+    "precision": "approximate_geocode",
+    "query": "CANDY MOUNTAIN RD, MINEVILLE, Nova Scotia, Canada"
+  },
   "v2:CARRIE CRES BEAVER BANK": {
     "lat": 44.8280112,
     "lon": -63.6837276,
@@ -472,6 +478,12 @@
     "lon": -63.3784483,
     "precision": "approximate_geocode",
     "query": "CHURCHLAKE DR, LAKE ECHO, Nova Scotia, Canada"
+  },
+  "v2:CIRCASSION DR COLE HARBOUR": {
+    "lat": 44.6792692,
+    "lon": -63.494495,
+    "precision": "approximate_geocode",
+    "query": "CIRCASSION DR, COLE HARBOUR, Nova Scotia, Canada"
   },
   "v2:CIRCLE DR LAKE ECHO": {
     "lat": 44.7455989,
@@ -1301,6 +1313,12 @@
     "precision": "approximate_geocode",
     "query": "JAMIESON ST, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:JOAN DR BEAVER BANK": {
+    "lat": 44.8072401,
+    "lon": -63.6800171,
+    "precision": "approximate_geocode",
+    "query": "JOAN DR, BEAVER BANK, Nova Scotia, Canada"
+  },
   "v2:JOAN ELIZABETH WAY PORTERS LAKE": {
     "lat": 44.7297399,
     "lon": -63.2937555,
@@ -1619,6 +1637,12 @@
     "precision": "approximate_geocode",
     "query": "LOWER WATER ST, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:LUCASVILLE RD LUCASVILLE": {
+    "lat": 44.7670197,
+    "lon": -63.7203815,
+    "precision": "approximate_geocode",
+    "query": "LUCASVILLE RD, LUCASVILLE, Nova Scotia, Canada"
+  },
   "v2:LUCIEN DR DARTMOUTH": {
     "lat": 44.6845281,
     "lon": -63.5123801,
@@ -1780,6 +1804,12 @@
     "lon": -63.4112269,
     "precision": "approximate_geocode",
     "query": "MEGAN DR, LAWRENCETOWN, Nova Scotia, Canada"
+  },
+  "v2:MERRILL DR HALIFAX": {
+    "lat": 44.7041907,
+    "lon": -63.6655923,
+    "precision": "approximate_geocode",
+    "query": "MERRILL DR, HALIFAX, Nova Scotia, Canada"
   },
   "v2:METROPOLITAN AVE LOWER SACKVILLE": {
     "lat": 44.7794118,
@@ -2008,6 +2038,12 @@
     "lon": -63.4949682,
     "precision": "approximate_geocode",
     "query": "OLDHAM MINES RD, OLDHAM, Nova Scotia, Canada"
+  },
+  "v2:OLIVER ST BEECHVILLE": {
+    "lat": 44.637262,
+    "lon": -63.6908948,
+    "precision": "approximate_geocode",
+    "query": "OLIVER ST, BEECHVILLE, Nova Scotia, Canada"
   },
   "v2:OLIVET ST HALIFAX": {
     "lat": 44.6483749,
