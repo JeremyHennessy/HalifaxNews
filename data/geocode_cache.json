@@ -359,6 +359,12 @@
     "precision": "approximate_geocode",
     "query": "CALEDONIA RD, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:CAMBREN DR HUBLEY": {
+    "lat": 44.6575879,
+    "lon": -63.7897189,
+    "precision": "approximate_geocode",
+    "query": "CAMBREN DR, HUBLEY, Nova Scotia, Canada"
+  },
   "v2:CANDY MOUNTAIN RD MINEVILLE": {
     "lat": 44.6919207,
     "lon": -63.3761853,
@@ -508,6 +514,12 @@
     "lon": -63.6605255,
     "precision": "approximate_geocode",
     "query": "COBEQUID RD, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
+  "v2:COBEQUID RD WAVERLEY": {
+    "lat": 44.7834362,
+    "lon": -63.6164521,
+    "precision": "approximate_geocode",
+    "query": "COBEQUID RD, WAVERLEY, Nova Scotia, Canada"
   },
   "v2:COBURG RD HALIFAX": {
     "lat": 44.6384685,
@@ -971,6 +983,12 @@
     "precision": "approximate_geocode",
     "query": "GUYSBOROUGH AVE, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:HAMMONDS PLAINS RD HAMMONDS PLAINS": {
+    "lat": 44.7280436,
+    "lon": -63.7476471,
+    "precision": "approximate_geocode",
+    "query": "HAMMONDS PLAINS RD, HAMMONDS PLAINS, Nova Scotia, Canada"
+  },
   "v2:HANWELL DR MIDDLE SACKVILLE": {
     "lat": 44.7873996,
     "lon": -63.7224211,
@@ -1138,6 +1156,12 @@
     "lon": -63.3586619,
     "precision": "approximate_geocode",
     "query": "HIGHWAY 277, CARROLLS CORNER, Nova Scotia, Canada"
+  },
+  "v2:HIGHWAY 357 MIDDLE MUSQUODOBOIT": {
+    "lat": 45.0142385,
+    "lon": -63.1734203,
+    "precision": "approximate_geocode",
+    "query": "HIGHWAY 357, MIDDLE MUSQUODOBOIT, Nova Scotia, Canada"
   },
   "v2:HIGHWAY 357 MUSQUODOBOIT HARBOUR": {
     "lat": 44.8123958,
@@ -1432,6 +1456,12 @@
     "lon": -63.4989318,
     "precision": "approximate_geocode",
     "query": "KIRTLAND CRT, COLE HARBOUR, Nova Scotia, Canada"
+  },
+  "v2:KNIGHTSRIDGE DR HALIFAX": {
+    "lat": 44.6730619,
+    "lon": -63.6604823,
+    "precision": "approximate_geocode",
+    "query": "KNIGHTSRIDGE DR, HALIFAX, Nova Scotia, Canada"
   },
   "v2:KOHAR CRT EASTERN PASSAGE": {
     "lat": 44.6127534,
