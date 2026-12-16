@@ -95,6 +95,12 @@
     "precision": "approximate_geocode",
     "query": "ARKLOW DR, COLE HARBOUR, Nova Scotia, Canada"
   },
+  "v2:ARMSTRONG CRT HALIFAX": {
+    "lat": 44.685091,
+    "lon": -63.6725843,
+    "precision": "approximate_geocode",
+    "query": "ARMSTRONG CRT, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:ASHCROFT AVE HARRIETSFIELD": {
     "lat": 44.571549,
     "lon": -63.6376033,
@@ -370,6 +376,12 @@
     "lon": -63.3761853,
     "precision": "approximate_geocode",
     "query": "CANDY MOUNTAIN RD, MINEVILLE, Nova Scotia, Canada"
+  },
+  "v2:CARNOUSTIE DR HAMMONDS PLAINS": {
+    "lat": 44.7611376,
+    "lon": -63.772791,
+    "precision": "approximate_geocode",
+    "query": "CARNOUSTIE DR, HAMMONDS PLAINS, Nova Scotia, Canada"
   },
   "v2:CARRIE CRES BEAVER BANK": {
     "lat": 44.8280112,
@@ -1415,6 +1427,12 @@
     "precision": "approximate_geocode",
     "query": "KEMPT RD, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:KENORA DR WESTPHAL": {
+    "lat": 44.690804,
+    "lon": -63.457799,
+    "precision": "approximate_geocode",
+    "query": "KENORA DR, WESTPHAL, Nova Scotia, Canada"
+  },
   "v2:KETCH HARBOUR RD DUNCANS COVE": {
     "lat": 44.5124719,
     "lon": -63.5410916,
@@ -1654,6 +1672,12 @@
     "lon": -63.28952,
     "precision": "approximate_geocode",
     "query": "LORIANN DR, PORTERS LAKE, Nova Scotia, Canada"
+  },
+  "v2:LOWER LAKEVILLE RD LAKE CHARLOTTE": {
+    "lat": 44.7635917,
+    "lon": -62.9408989,
+    "precision": "approximate_geocode",
+    "query": "LOWER LAKEVILLE RD, LAKE CHARLOTTE, Nova Scotia, Canada"
   },
   "v2:LOWER PARTRIDGE RIVER RD EAST PRESTON": {
     "lat": 44.7191528,
@@ -2728,6 +2752,12 @@
     "lon": -63.3968369,
     "precision": "approximate_geocode",
     "query": "THOMAS ST, LAKE ECHO, Nova Scotia, Canada"
+  },
+  "v2:THORNHILL DR DARTMOUTH": {
+    "lat": 44.6947556,
+    "lon": -63.5930948,
+    "precision": "approximate_geocode",
+    "query": "THORNHILL DR, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:TILBURY AVE BEDFORD": {
     "lat": 44.7105011,
