@@ -77,6 +77,12 @@
     "precision": "approximate_geocode",
     "query": "ANGLER DR, HERRING COVE, Nova Scotia, Canada"
   },
+  "v2:APPIAN WAY DARTMOUTH": {
+    "lat": 44.6991956,
+    "lon": -63.5438081,
+    "precision": "approximate_geocode",
+    "query": "APPIAN WAY, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:ARCHIBALD BROOK RD MIDDLE MUSQUODOBOIT": {
     "lat": 45.0286033,
     "lon": -63.1411954,
@@ -688,6 +694,12 @@
     "lon": -63.399252,
     "precision": "approximate_geocode",
     "query": "DENISE DR, LAKE ECHO, Nova Scotia, Canada"
+  },
+  "v2:DIANA GRACE AVE DARTMOUTH": {
+    "lat": 44.6603158,
+    "lon": -63.5115264,
+    "precision": "approximate_geocode",
+    "query": "DIANA GRACE AVE, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:DIGBY CRES DARTMOUTH": {
     "lat": 44.6811063,
@@ -1349,6 +1361,12 @@
     "precision": "approximate_geocode",
     "query": "JAMIESON ST, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:JANDA CRES TANTALLON": {
+    "lat": 44.6515574,
+    "lon": -63.8997524,
+    "precision": "approximate_geocode",
+    "query": "JANDA CRES, TANTALLON, Nova Scotia, Canada"
+  },
   "v2:JOAN DR BEAVER BANK": {
     "lat": 44.8072401,
     "lon": -63.6800171,
@@ -1408,6 +1426,12 @@
     "lon": -63.6805153,
     "precision": "approximate_geocode",
     "query": "KAYE ST, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
+  "v2:KEARNEY LAKE RD BEDFORD": {
+    "lat": 44.6938335,
+    "lon": -63.6909241,
+    "precision": "approximate_geocode",
+    "query": "KEARNEY LAKE RD, BEDFORD, Nova Scotia, Canada"
   },
   "v2:KEIZER DR PORTERS LAKE": {
     "lat": 44.7400202,
@@ -2176,6 +2200,12 @@
     "lon": -63.9266908,
     "precision": "approximate_geocode",
     "query": "PEGGYS COVE RD, SEABRIGHT, Nova Scotia, Canada"
+  },
+  "v2:PEPPERBUSH CRT MIDDLE SACKVILLE": {
+    "lat": 44.8200517,
+    "lon": -63.7094876,
+    "precision": "approximate_geocode",
+    "query": "PEPPERBUSH CRT, MIDDLE SACKVILLE, Nova Scotia, Canada"
   },
   "v2:PERRON DR COLE HARBOUR": {
     "lat": 44.6730724,
