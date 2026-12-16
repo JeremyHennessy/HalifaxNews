@@ -839,6 +839,12 @@
     "precision": "approximate_geocode",
     "query": "FIDDLE PKY, HATCHET LAKE, Nova Scotia, Canada"
   },
+  "v2:FIRST LAKE DR LOWER SACKVILLE": {
+    "lat": 44.7691107,
+    "lon": -63.6507334,
+    "precision": "approximate_geocode",
+    "query": "FIRST LAKE DR, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
   "v2:FIRST ST DARTMOUTH": {
     "lat": 44.6842086,
     "lon": -63.540368,
@@ -1517,6 +1523,12 @@
     "precision": "approximate_geocode",
     "query": "LADY HAMMOND RD, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:LAKE DR BEDFORD": {
+    "lat": 44.7173162,
+    "lon": -63.6845616,
+    "precision": "approximate_geocode",
+    "query": "LAKE DR, BEDFORD, Nova Scotia, Canada"
+  },
   "v2:LAKE RD HATCHET LAKE": {
     "lat": 44.5682549,
     "lon": -63.7211158,
@@ -1576,6 +1588,12 @@
     "lon": -63.5960258,
     "precision": "approximate_geocode",
     "query": "LARCH ST, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:LARRY UTECK BLVD BEDFORD": {
+    "lat": 44.7127122,
+    "lon": -63.7133256,
+    "precision": "approximate_geocode",
+    "query": "LARRY UTECK BLVD, BEDFORD, Nova Scotia, Canada"
   },
   "v2:LARRY UTECK BLVD HALIFAX": {
     "lat": 44.7020231,
@@ -2543,6 +2561,12 @@
     "precision": "approximate_geocode",
     "query": "SETON RD, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:SEYMOUR ST HALIFAX": {
+    "lat": 44.6382721,
+    "lon": -63.5893476,
+    "precision": "approximate_geocode",
+    "query": "SEYMOUR ST, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:SHEA ST LOWER SACKVILLE": {
     "lat": 44.767254,
     "lon": -63.6644644,
@@ -2608,6 +2632,12 @@
     "lon": -63.5812747,
     "precision": "approximate_geocode",
     "query": "SOUTH ST, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:SOVEREIGN CRES WESTPHAL": {
+    "lat": 44.6853667,
+    "lon": -63.4817412,
+    "precision": "approximate_geocode",
+    "query": "SOVEREIGN CRES, WESTPHAL, Nova Scotia, Canada"
   },
   "v2:SPENCE DR COLE HARBOUR": {
     "lat": 44.6538616,
