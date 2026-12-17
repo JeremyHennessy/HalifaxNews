@@ -2201,6 +2201,12 @@
     "precision": "approximate_geocode",
     "query": "OLD BEAVER BANK RD, LOWER SACKVILLE, Nova Scotia, Canada"
   },
+  "v2:OLD MILLER RD COLE HARBOUR": {
+    "lat": 44.6825967,
+    "lon": -63.4642809,
+    "precision": "approximate_geocode",
+    "query": "OLD MILLER RD, COLE HARBOUR, Nova Scotia, Canada"
+  },
   "v2:OLD PRESTON RD EAST PRESTON": {
     "lat": 44.7110944,
     "lon": -63.438714,
@@ -2693,6 +2699,12 @@
     "precision": "approximate_geocode",
     "query": "SHERWOOD ST, COLE HARBOUR, Nova Scotia, Canada"
   },
+  "v2:SHORE DR BEDFORD": {
+    "lat": 44.7268157,
+    "lon": -63.6645443,
+    "precision": "approximate_geocode",
+    "query": "SHORE DR, BEDFORD, Nova Scotia, Canada"
+  },
   "v2:SILVER BIRCH DR HUBLEY": {
     "lat": 44.6629197,
     "lon": -63.7846676,
@@ -2879,6 +2891,12 @@
     "precision": "approximate_geocode",
     "query": "SYLVIA AVE, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:SYMONDS ST DARTMOUTH": {
+    "lat": 44.6799411,
+    "lon": -63.5795216,
+    "precision": "approximate_geocode",
+    "query": "SYMONDS ST, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:TACOMA DR DARTMOUTH": {
     "lat": 44.6832287,
     "lon": -63.5338492,
@@ -2950,6 +2968,12 @@
     "lon": -63.5778452,
     "precision": "approximate_geocode",
     "query": "TOWER RD, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:TOWER TERR HALIFAX": {
+    "lat": 44.6366831,
+    "lon": -63.5795095,
+    "precision": "approximate_geocode",
+    "query": "TOWER TERR, HALIFAX, Nova Scotia, Canada"
   },
   "v2:TOWERVIEW DR HALIFAX": {
     "lat": 44.6250755,
