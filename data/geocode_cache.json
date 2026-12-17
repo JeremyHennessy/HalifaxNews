@@ -383,6 +383,12 @@
     "precision": "approximate_geocode",
     "query": "CANDY MOUNTAIN RD, MINEVILLE, Nova Scotia, Canada"
   },
+  "v2:CARISBROOKE LANE COLE HARBOUR": {
+    "lat": 44.649566,
+    "lon": -63.4761854,
+    "precision": "approximate_geocode",
+    "query": "CARISBROOKE LANE, COLE HARBOUR, Nova Scotia, Canada"
+  },
   "v2:CARNOUSTIE DR HAMMONDS PLAINS": {
     "lat": 44.7611376,
     "lon": -63.772791,
@@ -436,6 +442,12 @@
     "lon": -63.5851194,
     "precision": "approximate_geocode",
     "query": "CHAPPELL ST, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:CHARLES MEADE DR WILLIAMSWOOD": {
+    "lat": 44.5409608,
+    "lon": -63.6387501,
+    "precision": "approximate_geocode",
+    "query": "CHARLES MEADE DR, WILLIAMSWOOD, Nova Scotia, Canada"
   },
   "v2:CHARLES RD TIMBERLEA": {
     "lat": 44.6568862,
@@ -1349,6 +1361,12 @@
     "precision": "approximate_geocode",
     "query": "ISLEVILLE ST, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:JACKLADDER DR MIDDLE SACKVILLE": {
+    "lat": 44.7959075,
+    "lon": -63.7093639,
+    "precision": "approximate_geocode",
+    "query": "JACKLADDER DR, MIDDLE SACKVILLE, Nova Scotia, Canada"
+  },
   "v2:JAMES AVE FALL RIVER": {
     "lat": 44.8253122,
     "lon": -63.6063071,
@@ -1955,6 +1973,12 @@
     "precision": "approximate_geocode",
     "query": "MONIQUE AVE, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:MONTEBELLO DR DARTMOUTH": {
+    "lat": 44.6976682,
+    "lon": -63.5432498,
+    "precision": "approximate_geocode",
+    "query": "MONTEBELLO DR, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:MORRIS DR DARTMOUTH": {
     "lat": 44.7061279,
     "lon": -63.611963,
@@ -2278,6 +2302,12 @@
     "lon": -63.8132459,
     "precision": "approximate_geocode",
     "query": "POCKWOCK RD, UPPER HAMMONDS PLAINS, Nova Scotia, Canada"
+  },
+  "v2:PONDICHERRY CRES DARTMOUTH": {
+    "lat": 44.6830377,
+    "lon": -63.4992429,
+    "precision": "approximate_geocode",
+    "query": "PONDICHERRY CRES, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:POPLAR DR COLE HARBOUR": {
     "lat": 44.6736685,
