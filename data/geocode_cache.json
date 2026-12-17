@@ -1235,6 +1235,12 @@
     "precision": "approximate_geocode",
     "query": "HIGHWAY 277, CARROLLS CORNER, Nova Scotia, Canada"
   },
+  "v2:HIGHWAY 357 MEAGHERS GRANT": {
+    "lat": 44.8826945,
+    "lon": -63.2425443,
+    "precision": "approximate_geocode",
+    "query": "HIGHWAY 357, MEAGHERS GRANT, Nova Scotia, Canada"
+  },
   "v2:HIGHWAY 357 MIDDLE MUSQUODOBOIT": {
     "lat": 45.0142385,
     "lon": -63.1734203,
@@ -2171,6 +2177,12 @@
     "precision": "approximate_geocode",
     "query": "NOVA TERR, COLE HARBOUR, Nova Scotia, Canada"
   },
+  "v2:NOVALEA DR HALIFAX": {
+    "lat": 44.6649787,
+    "lon": -63.6023707,
+    "precision": "approximate_geocode",
+    "query": "NOVALEA DR, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:OAKHILL DR LOWER SACKVILLE": {
     "lat": 44.7871185,
     "lon": -63.6858901,
@@ -2837,6 +2849,12 @@
     "precision": "approximate_geocode",
     "query": "STOKIL DR, LOWER SACKVILLE, Nova Scotia, Canada"
   },
+  "v2:SUMMER ST HALIFAX": {
+    "lat": 44.642409,
+    "lon": -63.5839641,
+    "precision": "approximate_geocode",
+    "query": "SUMMER ST, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:SUNNYLEA RD WELLINGTON": {
     "lat": 44.8621562,
     "lon": -63.6187875,
@@ -3106,6 +3124,12 @@
     "lon": -63.6852407,
     "precision": "approximate_geocode",
     "query": "WINDGATE DR, BEAVER BANK, Nova Scotia, Canada"
+  },
+  "v2:WINDGATE DR WINDSOR JUNCTION": {
+    "lat": 44.787051,
+    "lon": -63.6604934,
+    "precision": "approximate_geocode",
+    "query": "WINDGATE DR, WINDSOR JUNCTION, Nova Scotia, Canada"
   },
   "v2:WINDMILL RD BEDFORD": {
     "lat": 44.7161484,
