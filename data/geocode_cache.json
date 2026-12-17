@@ -95,6 +95,12 @@
     "precision": "approximate_geocode",
     "query": "ARGYLE ST, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:ARKLE LANE LOWER SACKVILLE": {
+    "lat": 44.7690161,
+    "lon": -63.6932511,
+    "precision": "approximate_geocode",
+    "query": "ARKLE LANE, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
   "v2:ARKLOW DR COLE HARBOUR": {
     "lat": 44.6785267,
     "lon": -63.4839807,
@@ -401,6 +407,12 @@
     "precision": "approximate_geocode",
     "query": "CARRIE CRES, BEAVER BANK, Nova Scotia, Canada"
   },
+  "v2:CARROLL LANE HALIFAX": {
+    "lat": 44.6783448,
+    "lon": -63.6517977,
+    "precision": "approximate_geocode",
+    "query": "CARROLL LANE, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:CASTLEWOOD DR COLE HARBOUR": {
     "lat": 44.6646014,
     "lon": -63.4870312,
@@ -526,6 +538,12 @@
     "lon": -63.3829199,
     "precision": "approximate_geocode",
     "query": "CIRCLE DR, LAKE ECHO, Nova Scotia, Canada"
+  },
+  "v2:CLARENCE ST NORTH PRESTON": {
+    "lat": 44.7433538,
+    "lon": -63.4675026,
+    "precision": "approximate_geocode",
+    "query": "CLARENCE ST, NORTH PRESTON, Nova Scotia, Canada"
   },
   "v2:CLAYTON PARK DR HALIFAX": {
     "lat": 44.6602828,
@@ -1859,6 +1877,12 @@
     "precision": "approximate_geocode",
     "query": "MATADOR CRT, LOWER SACKVILLE, Nova Scotia, Canada"
   },
+  "v2:MATCHPLAY CRT MIDDLE SACKVILLE": {
+    "lat": 44.7922311,
+    "lon": -63.711964,
+    "precision": "approximate_geocode",
+    "query": "MATCHPLAY CRT, MIDDLE SACKVILLE, Nova Scotia, Canada"
+  },
   "v2:MAYNARD ST HALIFAX": {
     "lat": 44.6530973,
     "lon": -63.588036,
@@ -1979,6 +2003,12 @@
     "precision": "approximate_geocode",
     "query": "MONTEBELLO DR, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:MORNINGSIDE DR HALIFAX": {
+    "lat": 44.6455244,
+    "lon": -63.6249296,
+    "precision": "approximate_geocode",
+    "query": "MORNINGSIDE DR, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:MORRIS DR DARTMOUTH": {
     "lat": 44.7061279,
     "lon": -63.611963,
@@ -2038,6 +2068,12 @@
     "lon": -63.6773083,
     "precision": "approximate_geocode",
     "query": "NELSONS LANDING BLVD, BEDFORD, Nova Scotia, Canada"
+  },
+  "v2:NESTOR CRES COLE HARBOUR": {
+    "lat": 44.6866666,
+    "lon": -63.4924216,
+    "precision": "approximate_geocode",
+    "query": "NESTOR CRES, COLE HARBOUR, Nova Scotia, Canada"
   },
   "v2:NESTWELL LANE HAMMONDS PLAINS": {
     "lat": 44.7256134,
