@@ -629,6 +629,12 @@
     "precision": "approximate_geocode",
     "query": "CONRADS RD, HUBBARDS, Nova Scotia, Canada"
   },
+  "v2:CONVOY RUN BEDFORD": {
+    "lat": 44.7171513,
+    "lon": -63.6721648,
+    "precision": "approximate_geocode",
+    "query": "CONVOY RUN, BEDFORD, Nova Scotia, Canada"
+  },
   "v2:COVENTRY LANE COLE HARBOUR": {
     "lat": 44.6609651,
     "lon": -63.4846326,
@@ -748,6 +754,12 @@
     "lon": -63.5061085,
     "precision": "approximate_geocode",
     "query": "DONALD CRT, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:DONEGAL DR COLE HARBOUR": {
+    "lat": 44.6691163,
+    "lon": -63.5038037,
+    "precision": "approximate_geocode",
+    "query": "DONEGAL DR, COLE HARBOUR, Nova Scotia, Canada"
   },
   "v2:DOROTHEA DR DARTMOUTH": {
     "lat": 44.6787997,
@@ -1030,6 +1042,12 @@
     "lon": -63.6666148,
     "precision": "approximate_geocode",
     "query": "GREENPARK CL, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:GROVE AVE BEAVER BANK": {
+    "lat": 44.8205449,
+    "lon": -63.6777612,
+    "precision": "approximate_geocode",
+    "query": "GROVE AVE, BEAVER BANK, Nova Scotia, Canada"
   },
   "v2:GURHOLT DR DARTMOUTH": {
     "lat": 44.7099057,
@@ -1648,6 +1666,12 @@
     "lon": -63.3758466,
     "precision": "approximate_geocode",
     "query": "LAWRENCETOWN RD, LAWRENCETOWN, Nova Scotia, Canada"
+  },
+  "v2:LAWSON AVE DARTMOUTH": {
+    "lat": 44.6754202,
+    "lon": -63.5338007,
+    "precision": "approximate_geocode",
+    "query": "LAWSON AVE, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:LEAMAN DR DARTMOUTH": {
     "lat": 44.6859327,
@@ -2344,6 +2368,12 @@
     "lon": -63.4992429,
     "precision": "approximate_geocode",
     "query": "PONDICHERRY CRES, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:POPE CRES LOWER SACKVILLE": {
+    "lat": 44.7632564,
+    "lon": -63.6615795,
+    "precision": "approximate_geocode",
+    "query": "POPE CRES, LOWER SACKVILLE, Nova Scotia, Canada"
   },
   "v2:POPLAR DR COLE HARBOUR": {
     "lat": 44.6736685,
