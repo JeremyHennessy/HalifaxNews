@@ -53,6 +53,12 @@
     "precision": "approximate_geocode",
     "query": "AMALAMEK WAY, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:AMESBURY GATE BEDFORD": {
+    "lat": 44.7040777,
+    "lon": -63.6977311,
+    "precision": "approximate_geocode",
+    "query": "AMESBURY GATE, BEDFORD, Nova Scotia, Canada"
+  },
   "v2:AMETHYST CRES COLE HARBOUR": {
     "lat": 44.6468704,
     "lon": -63.4765043,
@@ -214,6 +220,12 @@
     "lon": -63.6023295,
     "precision": "approximate_geocode",
     "query": "BEECH ST, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:BEECHCREST DR WAVERLEY": {
+    "lat": 44.7793003,
+    "lon": -63.5802695,
+    "precision": "approximate_geocode",
+    "query": "BEECHCREST DR, WAVERLEY, Nova Scotia, Canada"
   },
   "v2:BELL BLVD GOFFS": {
     "lat": 44.8775801,
@@ -1198,6 +1210,12 @@
     "lon": -63.9437025,
     "precision": "approximate_geocode",
     "query": "HIGHWAY 103, HEAD OF ST MARGARETS BAY, Nova Scotia, Canada"
+  },
+  "v2:HIGHWAY 103 TIMBERLEA": {
+    "lat": 44.6729192,
+    "lon": -63.7860094,
+    "precision": "approximate_geocode",
+    "query": "HIGHWAY 103, TIMBERLEA, Nova Scotia, Canada"
   },
   "v2:HIGHWAY 107 BEDFORD": {
     "lat": 44.7202227,
@@ -2296,6 +2314,12 @@
     "lon": -63.606555,
     "precision": "approximate_geocode",
     "query": "OXFORD ST, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:PANAVISTA DR WESTPHAL": {
+    "lat": 44.6938146,
+    "lon": -63.496216,
+    "precision": "approximate_geocode",
+    "query": "PANAVISTA DR, WESTPHAL, Nova Scotia, Canada"
   },
   "v2:PARKLAND DR HALIFAX": {
     "lat": 44.6662625,
