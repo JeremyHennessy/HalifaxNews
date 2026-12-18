@@ -833,6 +833,12 @@
     "precision": "approximate_geocode",
     "query": "ELIZABETH CRT, WHITES LAKE, Nova Scotia, Canada"
   },
+  "v2:ELIZABETH DOANE DR BEDFORD": {
+    "lat": 44.7051514,
+    "lon": -63.7132927,
+    "precision": "approximate_geocode",
+    "query": "ELIZABETH DOANE DR, BEDFORD, Nova Scotia, Canada"
+  },
   "v2:ELM ST HALIFAX": {
     "lat": 44.6458546,
     "lon": -63.6042031,
@@ -1000,6 +1006,12 @@
     "lon": -63.6436402,
     "precision": "approximate_geocode",
     "query": "GLENFOREST DR, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:GLENVIEW DR DARTMOUTH": {
+    "lat": 44.6608887,
+    "lon": -63.5453699,
+    "precision": "approximate_geocode",
+    "query": "GLENVIEW DR, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:GOLF CLUB RD WINDSOR JUNCTION": {
     "lat": 44.8078705,
@@ -1301,6 +1313,12 @@
     "precision": "approximate_geocode",
     "query": "HILLSIDE AVE, LOWER SACKVILLE, Nova Scotia, Canada"
   },
+  "v2:HINES RD EASTERN PASSAGE": {
+    "lat": 44.6278673,
+    "lon": -63.4968003,
+    "precision": "approximate_geocode",
+    "query": "HINES RD, EASTERN PASSAGE, Nova Scotia, Canada"
+  },
   "v2:HIRANDALE CRES WESTPHAL": {
     "lat": 44.6848192,
     "lon": -63.4824885,
@@ -1390,6 +1408,12 @@
     "lon": -63.7019091,
     "precision": "approximate_geocode",
     "query": "INNOVATION DR, BEDFORD, Nova Scotia, Canada"
+  },
+  "v2:INTREPID LANE FLETCHERS LAKE": {
+    "lat": 44.8364518,
+    "lon": -63.6083021,
+    "precision": "approximate_geocode",
+    "query": "INTREPID LANE, FLETCHERS LAKE, Nova Scotia, Canada"
   },
   "v2:IONEY HILL BEAVER BANK": {
     "lat": 44.8025805,
@@ -2627,6 +2651,12 @@
     "precision": "approximate_geocode",
     "query": "SAPPHIRE CRES, LOWER SACKVILLE, Nova Scotia, Canada"
   },
+  "v2:SARAH INGRAHAM DR WILLIAMSWOOD": {
+    "lat": 44.5326213,
+    "lon": -63.6485364,
+    "precision": "approximate_geocode",
+    "query": "SARAH INGRAHAM DR, WILLIAMSWOOD, Nova Scotia, Canada"
+  },
   "v2:SARATOGA DR LOWER SACKVILLE": {
     "lat": 44.7852646,
     "lon": -63.6819122,
@@ -2836,6 +2866,12 @@
     "lon": -63.8815729,
     "precision": "approximate_geocode",
     "query": "ST MARGARETS BAY RD, UPPER TANTALLON, Nova Scotia, Canada"
+  },
+  "v2:ST MATTHIAS ST HALIFAX": {
+    "lat": 44.6505667,
+    "lon": -63.597227,
+    "precision": "approximate_geocode",
+    "query": "ST MATTHIAS ST, HALIFAX, Nova Scotia, Canada"
   },
   "v2:STARBOARD DR HALIFAX": {
     "lat": 44.6961118,
