@@ -137,6 +137,12 @@
     "precision": "approximate_geocode",
     "query": "ASTRAL DR, COLE HARBOUR, Nova Scotia, Canada"
   },
+  "v2:ATIKIAN DR EASTERN PASSAGE": {
+    "lat": 44.6166444,
+    "lon": -63.4614922,
+    "precision": "approximate_geocode",
+    "query": "ATIKIAN DR, EASTERN PASSAGE, Nova Scotia, Canada"
+  },
   "v2:ATLANTIC ST DARTMOUTH": {
     "lat": 44.651155,
     "lon": -63.5429257,
@@ -1817,6 +1823,12 @@
     "precision": "approximate_geocode",
     "query": "LINDOLA PL, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:LINDSAY CRT LOWER SACKVILLE": {
+    "lat": 44.7713092,
+    "lon": -63.6980159,
+    "precision": "approximate_geocode",
+    "query": "LINDSAY CRT, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
   "v2:LOCKS RD DARTMOUTH": {
     "lat": 44.6992786,
     "lon": -63.5510004,
@@ -2351,6 +2363,12 @@
     "precision": "approximate_geocode",
     "query": "PAXTON DR, COLE HARBOUR, Nova Scotia, Canada"
   },
+  "v2:PEAKVIEW WAY HALIFAX": {
+    "lat": 44.6988308,
+    "lon": -63.6870921,
+    "precision": "approximate_geocode",
+    "query": "PEAKVIEW WAY, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:PEGGYS COVE RD FRENCH VILLAGE": {
     "lat": 44.6164088,
     "lon": -63.9266908,
@@ -2644,6 +2662,12 @@
     "lon": -63.6383562,
     "precision": "approximate_geocode",
     "query": "RUFUS AVE, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:RUSSELL ST DARTMOUTH": {
+    "lat": 44.6788294,
+    "lon": -63.5820411,
+    "precision": "approximate_geocode",
+    "query": "RUSSELL ST, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:RUSSELL ST HALIFAX": {
     "lat": 44.6601488,
@@ -3076,6 +3100,12 @@
     "lon": -63.599421,
     "precision": "approximate_geocode",
     "query": "TROUT RUN, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:TUCKER LAKE RD BEAVER BANK": {
+    "lat": 44.8383034,
+    "lon": -63.6867903,
+    "precision": "approximate_geocode",
+    "query": "TUCKER LAKE RD, BEAVER BANK, Nova Scotia, Canada"
   },
   "v2:TULLOCH WAY DARTMOUTH": {
     "lat": 44.6667244,
