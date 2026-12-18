@@ -659,6 +659,12 @@
     "precision": "approximate_geocode",
     "query": "COVINGTON WAY, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:COW BAY RD COW BAY": {
+    "lat": 44.6166794,
+    "lon": -63.4345583,
+    "precision": "approximate_geocode",
+    "query": "COW BAY RD, COW BAY, Nova Scotia, Canada"
+  },
   "v2:COW BAY RD EASTERN PASSAGE": {
     "lat": 44.6200493,
     "lon": -63.4613127,
@@ -850,6 +856,12 @@
     "lon": -63.7132927,
     "precision": "approximate_geocode",
     "query": "ELIZABETH DOANE DR, BEDFORD, Nova Scotia, Canada"
+  },
+  "v2:ELLENVALE AVE DARTMOUTH": {
+    "lat": 44.6769371,
+    "lon": -63.5220775,
+    "precision": "approximate_geocode",
+    "query": "ELLENVALE AVE, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:ELM ST HALIFAX": {
     "lat": 44.6458546,
@@ -2536,6 +2548,12 @@
     "lon": -63.5141744,
     "precision": "approximate_geocode",
     "query": "REGAL RD, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:REGENCY PARK DR HALIFAX": {
+    "lat": 44.6558928,
+    "lon": -63.6678557,
+    "precision": "approximate_geocode",
+    "query": "REGENCY PARK DR, HALIFAX, Nova Scotia, Canada"
   },
   "v2:RHODORA DR MIDDLE SACKVILLE": {
     "lat": 44.8143015,
