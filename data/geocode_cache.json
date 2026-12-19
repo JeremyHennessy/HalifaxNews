@@ -683,6 +683,12 @@
     "precision": "approximate_geocode",
     "query": "COW BAY RD, EASTERN PASSAGE, Nova Scotia, Canada"
   },
+  "v2:COWIE HILL RD HALIFAX": {
+    "lat": 44.6246834,
+    "lon": -63.6228198,
+    "precision": "approximate_geocode",
+    "query": "COWIE HILL RD, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:CRANE LANE EAST PRESTON": {
     "lat": 44.7211348,
     "lon": -63.4401765,
@@ -1234,6 +1240,12 @@
     "lon": -63.6298812,
     "precision": "approximate_geocode",
     "query": "HIGHWAY 102, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:HIGHWAY 102 LAKEVIEW": {
+    "lat": 44.7617411,
+    "lon": -63.6382144,
+    "precision": "approximate_geocode",
+    "query": "HIGHWAY 102, LAKEVIEW, Nova Scotia, Canada"
   },
   "v2:HIGHWAY 103 HEAD OF ST MARGARETS BAY": {
     "lat": 44.6951014,
@@ -2861,6 +2873,12 @@
     "precision": "approximate_geocode",
     "query": "SKYLINE DR, HARRIETSFIELD, Nova Scotia, Canada"
   },
+  "v2:SKYRIDGE AVE LOWER SACKVILLE": {
+    "lat": 44.7616262,
+    "lon": -63.6716581,
+    "precision": "approximate_geocode",
+    "query": "SKYRIDGE AVE, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
   "v2:SMITHS RD BEDFORD": {
     "lat": 44.7276669,
     "lon": -63.6924039,
@@ -3202,6 +3220,12 @@
     "lon": -63.6342445,
     "precision": "approximate_geocode",
     "query": "VIMY AVE, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:VREGE CRT HAMMONDS PLAINS": {
+    "lat": 44.7200763,
+    "lon": -63.7423622,
+    "precision": "approximate_geocode",
+    "query": "VREGE CRT, HAMMONDS PLAINS, Nova Scotia, Canada"
   },
   "v2:WAKEFIELD CRT MIDDLE SACKVILLE": {
     "lat": 44.7875708,
