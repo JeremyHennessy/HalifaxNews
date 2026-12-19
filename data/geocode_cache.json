@@ -569,6 +569,12 @@
     "precision": "approximate_geocode",
     "query": "CLAYTON PARK DR, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:CLOVER LANE HARRIETSFIELD": {
+    "lat": 44.5724585,
+    "lon": -63.6360956,
+    "precision": "approximate_geocode",
+    "query": "CLOVER LANE, HARRIETSFIELD, Nova Scotia, Canada"
+  },
   "v2:CLUB HOUSE LANE HAMMONDS PLAINS": {
     "lat": 44.7509704,
     "lon": -63.7687369,
@@ -1084,6 +1090,12 @@
     "lon": -63.6666148,
     "precision": "approximate_geocode",
     "query": "GREENPARK CL, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:GREYSTONE DR HALIFAX": {
+    "lat": 44.6026774,
+    "lon": -63.6116265,
+    "precision": "approximate_geocode",
+    "query": "GREYSTONE DR, HALIFAX, Nova Scotia, Canada"
   },
   "v2:GROVE AVE BEAVER BANK": {
     "lat": 44.8205449,
@@ -1660,6 +1672,12 @@
     "lon": -63.5357274,
     "precision": "approximate_geocode",
     "query": "LAKECREST DR, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:LAKEFRONT RD DARTMOUTH": {
+    "lat": 44.67046,
+    "lon": -63.5507928,
+    "precision": "approximate_geocode",
+    "query": "LAKEFRONT RD, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:LAKEHILL DR LAKE LOON": {
     "lat": 44.7072755,
@@ -2326,6 +2344,12 @@
     "lon": -63.6242988,
     "precision": "approximate_geocode",
     "query": "OLIVET ST, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:ORKNEY DR DARTMOUTH": {
+    "lat": 44.6962884,
+    "lon": -63.5370638,
+    "precision": "approximate_geocode",
+    "query": "ORKNEY DR, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:OSTREA LAKE RD OSTREA LAKE": {
     "lat": 44.7078752,
