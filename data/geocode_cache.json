@@ -53,6 +53,12 @@
     "precision": "approximate_geocode",
     "query": "AMALAMEK WAY, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:AMBERCREST PL DARTMOUTH": {
+    "lat": 44.6869126,
+    "lon": -63.5796636,
+    "precision": "approximate_geocode",
+    "query": "AMBERCREST PL, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:AMESBURY GATE BEDFORD": {
     "lat": 44.7040777,
     "lon": -63.6977311,
@@ -226,6 +232,12 @@
     "lon": -63.6023295,
     "precision": "approximate_geocode",
     "query": "BEECH ST, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:BEECH TREE RUN BEECHVILLE": {
+    "lat": 44.6335518,
+    "lon": -63.6823721,
+    "precision": "approximate_geocode",
+    "query": "BEECH TREE RUN, BEECHVILLE, Nova Scotia, Canada"
   },
   "v2:BEECHCREST DR WAVERLEY": {
     "lat": 44.7793003,
@@ -1276,6 +1288,12 @@
     "lon": -63.499808,
     "precision": "approximate_geocode",
     "query": "HIGHWAY 107, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:HIGHWAY 107 LAKE ECHO": {
+    "lat": 44.7136581,
+    "lon": -63.3910404,
+    "precision": "approximate_geocode",
+    "query": "HIGHWAY 107, LAKE ECHO, Nova Scotia, Canada"
   },
   "v2:HIGHWAY 118 DARTMOUTH": {
     "lat": 44.6932131,
