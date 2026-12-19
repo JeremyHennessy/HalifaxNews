@@ -1661,6 +1661,12 @@
     "precision": "approximate_geocode",
     "query": "LAKECREST DR, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:LAKEHILL DR LAKE LOON": {
+    "lat": 44.7072755,
+    "lon": -63.5076039,
+    "precision": "approximate_geocode",
+    "query": "LAKEHILL DR, LAKE LOON, Nova Scotia, Canada"
+  },
   "v2:LAKELAND ST BEAVER BANK": {
     "lat": 44.8206618,
     "lon": -63.6954707,
@@ -1924,6 +1930,12 @@
     "lon": -63.5256664,
     "precision": "approximate_geocode",
     "query": "MAIN ST, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:MAPLE LANE EASTERN PASSAGE": {
+    "lat": 44.6211468,
+    "lon": -63.4783482,
+    "precision": "approximate_geocode",
+    "query": "MAPLE LANE, EASTERN PASSAGE, Nova Scotia, Canada"
   },
   "v2:MAPLEWOOD DR COLE HARBOUR": {
     "lat": 44.6531212,
@@ -2963,6 +2975,12 @@
     "precision": "approximate_geocode",
     "query": "STOKIL DR, LOWER SACKVILLE, Nova Scotia, Canada"
   },
+  "v2:STRAWBERRY HILL ST HALIFAX": {
+    "lat": 44.6619578,
+    "lon": -63.6200777,
+    "precision": "approximate_geocode",
+    "query": "STRAWBERRY HILL ST, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:SUMMER ST HALIFAX": {
     "lat": 44.642409,
     "lon": -63.5839641,
@@ -3142,6 +3160,12 @@
     "lon": -62.9563992,
     "precision": "approximate_geocode",
     "query": "UPPER LAKEVILLE RD, UPPER LAKEVILLE, Nova Scotia, Canada"
+  },
+  "v2:VICTORIA RD DARTMOUTH": {
+    "lat": 44.6727945,
+    "lon": -63.5732796,
+    "precision": "approximate_geocode",
+    "query": "VICTORIA RD, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:VICTORIA RD HALIFAX": {
     "lat": 44.6363866,
