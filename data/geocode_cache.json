@@ -683,6 +683,12 @@
     "precision": "approximate_geocode",
     "query": "CONRADS RD, HUBBARDS, Nova Scotia, Canada"
   },
+  "v2:CONROD RD GRAND DESERT": {
+    "lat": 44.6919736,
+    "lon": -63.2576232,
+    "precision": "approximate_geocode",
+    "query": "CONROD RD, GRAND DESERT, Nova Scotia, Canada"
+  },
   "v2:CONVOY RUN BEDFORD": {
     "lat": 44.7171513,
     "lon": -63.6721648,
@@ -988,6 +994,12 @@
     "lon": -63.6072677,
     "precision": "approximate_geocode",
     "query": "FIRST ST, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:FISHER DR HAMMONDS PLAINS": {
+    "lat": 44.6966036,
+    "lon": -63.7731117,
+    "precision": "approximate_geocode",
+    "query": "FISHER DR, HAMMONDS PLAINS, Nova Scotia, Canada"
   },
   "v2:FLAGSTONE DR COLE HARBOUR": {
     "lat": 44.6619244,
@@ -1966,6 +1978,12 @@
     "lon": -63.7122462,
     "precision": "approximate_geocode",
     "query": "LUMBERMAN DR, MIDDLE SACKVILLE, Nova Scotia, Canada"
+  },
+  "v2:LYDGATE DR LOWER SACKVILLE": {
+    "lat": 44.7773244,
+    "lon": -63.6758458,
+    "precision": "approximate_geocode",
+    "query": "LYDGATE DR, LOWER SACKVILLE, Nova Scotia, Canada"
   },
   "v2:LYNWOOD DR BROOKSIDE": {
     "lat": 44.5576369,
