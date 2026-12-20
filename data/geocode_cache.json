@@ -509,6 +509,12 @@
     "precision": "approximate_geocode",
     "query": "CHARLESWOOD DR, WINDSOR JUNCTION, Nova Scotia, Canada"
   },
+  "v2:CHEBUCTO RD HALIFAX": {
+    "lat": 44.6461242,
+    "lon": -63.6110454,
+    "precision": "approximate_geocode",
+    "query": "CHEBUCTO RD, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:CHERRY BROOK RD CHERRY BROOK": {
     "lat": 44.7069344,
     "lon": -63.4746486,
@@ -2680,6 +2686,12 @@
     "lon": -63.6152789,
     "precision": "approximate_geocode",
     "query": "ROBIE ST, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:ROBINSON DR FALL RIVER": {
+    "lat": 44.7986329,
+    "lon": -63.6324917,
+    "precision": "approximate_geocode",
+    "query": "ROBINSON DR, FALL RIVER, Nova Scotia, Canada"
   },
   "v2:ROCKWELL DR CARROLLS CORNER": {
     "lat": 45.0044822,
