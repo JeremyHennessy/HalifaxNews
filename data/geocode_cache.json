@@ -29,6 +29,12 @@
     "precision": "approximate_geocode",
     "query": "AKERLEY BLVD, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:ALAN ST MIDDLE SACKVILLE": {
+    "lat": 44.7827643,
+    "lon": -63.7010016,
+    "precision": "approximate_geocode",
+    "query": "ALAN ST, MIDDLE SACKVILLE, Nova Scotia, Canada"
+  },
   "v2:ALBEMARLE ST HALIFAX": {
     "lat": 44.6498477,
     "lon": -63.5775811,
@@ -334,6 +340,12 @@
     "lon": -63.6897865,
     "precision": "approximate_geocode",
     "query": "BOXWOOD CRES, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
+  "v2:BRANDON DR SHAD BAY": {
+    "lat": 44.5250115,
+    "lon": -63.7763181,
+    "precision": "approximate_geocode",
+    "query": "BRANDON DR, SHAD BAY, Nova Scotia, Canada"
   },
   "v2:BRENTON ST HALIFAX": {
     "lat": 44.6407424,
@@ -1115,6 +1127,12 @@
     "precision": "approximate_geocode",
     "query": "GOLF CLUB RD, WINDSOR JUNCTION, Nova Scotia, Canada"
   },
+  "v2:GORSEBROOK AVE HALIFAX": {
+    "lat": 44.629887,
+    "lon": -63.5788881,
+    "precision": "approximate_geocode",
+    "query": "GORSEBROOK AVE, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:GOTTINGEN ST HALIFAX": {
     "lat": 44.6514212,
     "lon": -63.5825277,
@@ -1744,6 +1762,12 @@
     "lon": -63.5357274,
     "precision": "approximate_geocode",
     "query": "LAKECREST DR, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:LAKEFIELD COVE RD THREE FATHOM HARBOUR": {
+    "lat": 44.6570792,
+    "lon": -63.2927446,
+    "precision": "approximate_geocode",
+    "query": "LAKEFIELD COVE RD, THREE FATHOM HARBOUR, Nova Scotia, Canada"
   },
   "v2:LAKEFRONT RD DARTMOUTH": {
     "lat": 44.67046,
@@ -2530,6 +2554,12 @@
     "lon": -63.6716953,
     "precision": "approximate_geocode",
     "query": "PHOENIX CRES, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
+  "v2:PINE ST EASTERN PASSAGE": {
+    "lat": 44.6208208,
+    "lon": -63.4797345,
+    "precision": "approximate_geocode",
+    "query": "PINE ST, EASTERN PASSAGE, Nova Scotia, Canada"
   },
   "v2:PINECREST DR DARTMOUTH": {
     "lat": 44.6845658,
@@ -3328,6 +3358,12 @@
     "lon": -63.6712063,
     "precision": "approximate_geocode",
     "query": "WATERFRONT DR, BEDFORD, Nova Scotia, Canada"
+  },
+  "v2:WAVERLEY RD DARTMOUTH": {
+    "lat": 44.6919694,
+    "lon": -63.5460428,
+    "precision": "approximate_geocode",
+    "query": "WAVERLEY RD, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:WAVERLEY RD WAVERLEY": {
     "lat": 44.7405466,
