@@ -911,6 +911,12 @@
     "precision": "approximate_geocode",
     "query": "EAST CHEZZETCOOK RD, EAST CHEZZETCOOK, Nova Scotia, Canada"
   },
+  "v2:EAST JEDDORE RD OYSTER POND": {
+    "lat": 44.7751447,
+    "lon": -63.0058016,
+    "precision": "approximate_geocode",
+    "query": "EAST JEDDORE RD, OYSTER POND, Nova Scotia, Canada"
+  },
   "v2:ECHO FOREST DR LAKE ECHO": {
     "lat": 44.7257251,
     "lon": -63.3928838,
@@ -1277,6 +1283,12 @@
     "precision": "approximate_geocode",
     "query": "HIGHFIELD PARK DR, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:HIGHWAY 101 MIDDLE SACKVILLE": {
+    "lat": 44.7730946,
+    "lon": -63.7075219,
+    "precision": "approximate_geocode",
+    "query": "HIGHWAY 101, MIDDLE SACKVILLE, Nova Scotia, Canada"
+  },
   "v2:HIGHWAY 101 UPPER SACKVILLE": {
     "lat": 44.8155601,
     "lon": -63.7745394,
@@ -1372,6 +1384,12 @@
     "lon": -63.6059865,
     "precision": "approximate_geocode",
     "query": "HIGHWAY 2, FALL RIVER, Nova Scotia, Canada"
+  },
+  "v2:HIGHWAY 2 OAKFIELD": {
+    "lat": 44.9061109,
+    "lon": -63.5685108,
+    "precision": "approximate_geocode",
+    "query": "HIGHWAY 2, OAKFIELD, Nova Scotia, Canada"
   },
   "v2:HIGHWAY 207 THREE FATHOM HARBOUR": {
     "lat": 44.6513709,
@@ -1690,6 +1708,12 @@
     "lon": -63.5410916,
     "precision": "approximate_geocode",
     "query": "KETCH HARBOUR RD, DUNCANS COVE, Nova Scotia, Canada"
+  },
+  "v2:KEYPORT AVE EASTERN PASSAGE": {
+    "lat": 44.61664,
+    "lon": -63.4697017,
+    "precision": "approximate_geocode",
+    "query": "KEYPORT AVE, EASTERN PASSAGE, Nova Scotia, Canada"
   },
   "v2:KINDLING CRES MIDDLE SACKVILLE": {
     "lat": 44.7833546,
@@ -2603,6 +2627,12 @@
     "precision": "approximate_geocode",
     "query": "POCKWOCK RD, UPPER HAMMONDS PLAINS, Nova Scotia, Canada"
   },
+  "v2:POINT PLEASANT DR HALIFAX": {
+    "lat": 44.6268004,
+    "lon": -63.572297,
+    "precision": "approximate_geocode",
+    "query": "POINT PLEASANT DR, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:PONDICHERRY CRES DARTMOUTH": {
     "lat": 44.6830377,
     "lon": -63.4992429,
@@ -3016,6 +3046,12 @@
     "lon": -63.4817412,
     "precision": "approximate_geocode",
     "query": "SOVEREIGN CRES, WESTPHAL, Nova Scotia, Canada"
+  },
+  "v2:SPARKS RD LAKE LOON": {
+    "lat": 44.7112953,
+    "lon": -63.4968207,
+    "precision": "approximate_geocode",
+    "query": "SPARKS RD, LAKE LOON, Nova Scotia, Canada"
   },
   "v2:SPENCE DR COLE HARBOUR": {
     "lat": 44.6538616,
