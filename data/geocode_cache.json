@@ -737,6 +737,12 @@
     "precision": "approximate_geocode",
     "query": "CRESTFIELD DR, HAMMONDS PLAINS, Nova Scotia, Canada"
   },
+  "v2:CRICHTON AVE DARTMOUTH": {
+    "lat": 44.6727784,
+    "lon": -63.5646088,
+    "precision": "approximate_geocode",
+    "query": "CRICHTON AVE, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:CROSSFIELD RG MIDDLE SACKVILLE": {
     "lat": 44.7850524,
     "lon": -63.7147674,
@@ -2590,6 +2596,12 @@
     "lon": -63.542093,
     "precision": "approximate_geocode",
     "query": "PRATT AND WHITNEY DR, GOFFS, Nova Scotia, Canada"
+  },
+  "v2:PRIMROSE ST DARTMOUTH": {
+    "lat": 44.684797,
+    "lon": -63.5830135,
+    "precision": "approximate_geocode",
+    "query": "PRIMROSE ST, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:PROSPECT RD GOODWOOD": {
     "lat": 44.5993398,
