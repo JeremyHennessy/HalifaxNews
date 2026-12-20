@@ -479,6 +479,12 @@
     "precision": "approximate_geocode",
     "query": "CHAMEAU CRES, COLE HARBOUR, Nova Scotia, Canada"
   },
+  "v2:CHANDLER DR LOWER SACKVILLE": {
+    "lat": 44.7670036,
+    "lon": -63.6618072,
+    "precision": "approximate_geocode",
+    "query": "CHANDLER DR, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
   "v2:CHAPPELL ST DARTMOUTH": {
     "lat": 44.6774744,
     "lon": -63.5851194,
@@ -838,6 +844,12 @@
     "lon": -63.6782,
     "precision": "approximate_geocode",
     "query": "DOYLE CRT, BEDFORD, Nova Scotia, Canada"
+  },
+  "v2:DRONACHY LANE HALIFAX": {
+    "lat": 44.6203614,
+    "lon": -63.6123913,
+    "precision": "approximate_geocode",
+    "query": "DRONACHY LANE, HALIFAX, Nova Scotia, Canada"
   },
   "v2:DRYSDALE RD HALIFAX": {
     "lat": 44.6082792,
@@ -3280,6 +3292,12 @@
     "lon": -63.6731015,
     "precision": "approximate_geocode",
     "query": "WASHMILL LAKE DR, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:WATERFRONT DR BEDFORD": {
+    "lat": 44.7173317,
+    "lon": -63.6712063,
+    "precision": "approximate_geocode",
+    "query": "WATERFRONT DR, BEDFORD, Nova Scotia, Canada"
   },
   "v2:WAVERLEY RD WAVERLEY": {
     "lat": 44.7405466,
