@@ -1781,6 +1781,12 @@
     "precision": "approximate_geocode",
     "query": "KINGSTON CRES, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:KINGSWOOD DR HAMMONDS PLAINS": {
+    "lat": 44.7018345,
+    "lon": -63.7552621,
+    "precision": "approximate_geocode",
+    "query": "KINGSWOOD DR, HAMMONDS PLAINS, Nova Scotia, Canada"
+  },
   "v2:KIRTLAND CRT COLE HARBOUR": {
     "lat": 44.6803709,
     "lon": -63.4989318,
@@ -2950,6 +2956,12 @@
     "lon": -63.5891037,
     "precision": "approximate_geocode",
     "query": "SANCTUARY CRT, FALL RIVER, Nova Scotia, Canada"
+  },
+  "v2:SANDWICK DR HAMMONDS PLAINS": {
+    "lat": 44.7705066,
+    "lon": -63.7586574,
+    "precision": "approximate_geocode",
+    "query": "SANDWICK DR, HAMMONDS PLAINS, Nova Scotia, Canada"
   },
   "v2:SAPPHIRE CRES LOWER SACKVILLE": {
     "lat": 44.7860823,
