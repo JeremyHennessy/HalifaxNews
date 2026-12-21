@@ -377,6 +377,12 @@
     "precision": "approximate_geocode",
     "query": "BROAD ST, BEDFORD, Nova Scotia, Canada"
   },
+  "v2:BROOK ST FLETCHERS LAKE": {
+    "lat": 44.8516926,
+    "lon": -63.6033989,
+    "precision": "approximate_geocode",
+    "query": "BROOK ST, FLETCHERS LAKE, Nova Scotia, Canada"
+  },
   "v2:BROOM RD WESTPHAL": {
     "lat": 44.6975323,
     "lon": -63.4862236,
@@ -400,6 +406,12 @@
     "lon": -63.5879123,
     "precision": "approximate_geocode",
     "query": "BUDDY DAYE ST, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:BURLEY CRT DARTMOUTH": {
+    "lat": 44.7024892,
+    "lon": -63.5978958,
+    "precision": "approximate_geocode",
+    "query": "BURLEY CRT, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:CALDWELL RD COLE HARBOUR": {
     "lat": 44.6481058,
@@ -1385,6 +1397,12 @@
     "precision": "approximate_geocode",
     "query": "HIGHWAY 2, FALL RIVER, Nova Scotia, Canada"
   },
+  "v2:HIGHWAY 2 GRAND LAKE": {
+    "lat": 44.8809637,
+    "lon": -63.6003479,
+    "precision": "approximate_geocode",
+    "query": "HIGHWAY 2, GRAND LAKE, Nova Scotia, Canada"
+  },
   "v2:HIGHWAY 2 OAKFIELD": {
     "lat": 44.9061109,
     "lon": -63.5685108,
@@ -1973,6 +1991,12 @@
     "precision": "approximate_geocode",
     "query": "LINDSAY CRT, LOWER SACKVILLE, Nova Scotia, Canada"
   },
+  "v2:LITTLES RD TERENCE BAY": {
+    "lat": 44.4675544,
+    "lon": -63.7236541,
+    "precision": "approximate_geocode",
+    "query": "LITTLES RD, TERENCE BAY, Nova Scotia, Canada"
+  },
   "v2:LOCKS RD DARTMOUTH": {
     "lat": 44.6992786,
     "lon": -63.5510004,
@@ -2416,6 +2440,12 @@
     "lon": -63.5673233,
     "precision": "approximate_geocode",
     "query": "OCHTERLONEY ST, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:OGILVIE ST HALIFAX": {
+    "lat": 44.6275297,
+    "lon": -63.5739035,
+    "precision": "approximate_geocode",
+    "query": "OGILVIE ST, HALIFAX, Nova Scotia, Canada"
   },
   "v2:OLD BEAVER BANK RD LOWER SACKVILLE": {
     "lat": 44.7717126,
