@@ -1919,6 +1919,12 @@
     "precision": "approximate_geocode",
     "query": "LAKESHORE DR, EAST LAWRENCETOWN, Nova Scotia, Canada"
   },
+  "v2:LAKESIDE DR LAKESIDE": {
+    "lat": 44.6381193,
+    "lon": -63.7020875,
+    "precision": "approximate_geocode",
+    "query": "LAKESIDE DR, LAKESIDE, Nova Scotia, Canada"
+  },
   "v2:LAKEVIEW AVE MIDDLE SACKVILLE": {
     "lat": 44.8089895,
     "lon": -63.7454909,
@@ -2410,6 +2416,12 @@
     "lon": -63.3262156,
     "precision": "approximate_geocode",
     "query": "MYRA RD, PORTERS LAKE, Nova Scotia, Canada"
+  },
+  "v2:MYRA RD TIMBERLEA": {
+    "lat": 44.6401108,
+    "lon": -63.7070326,
+    "precision": "approximate_geocode",
+    "query": "MYRA RD, TIMBERLEA, Nova Scotia, Canada"
   },
   "v2:NADIA DR DARTMOUTH": {
     "lat": 44.6847986,
@@ -3173,6 +3185,12 @@
     "precision": "approximate_geocode",
     "query": "SOLUTIONS DR, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:SOUTH BLAND ST HALIFAX": {
+    "lat": 44.6342725,
+    "lon": -63.5720873,
+    "precision": "approximate_geocode",
+    "query": "SOUTH BLAND ST, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:SOUTH PARK ST HALIFAX": {
     "lat": 44.643304,
     "lon": -63.5802615,
@@ -3514,6 +3532,12 @@
     "lon": -63.6342445,
     "precision": "approximate_geocode",
     "query": "VIMY AVE, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:VISTA DR MIDDLE SACKVILLE": {
+    "lat": 44.7876417,
+    "lon": -63.700193,
+    "precision": "approximate_geocode",
+    "query": "VISTA DR, MIDDLE SACKVILLE, Nova Scotia, Canada"
   },
   "v2:VREGE CRT HAMMONDS PLAINS": {
     "lat": 44.7200763,
