@@ -209,6 +209,12 @@
     "precision": "approximate_geocode",
     "query": "BAYVIEW DR, HACKETTS COVE, Nova Scotia, Canada"
   },
+  "v2:BEAUFORT AVE HALIFAX": {
+    "lat": 44.6324319,
+    "lon": -63.5921581,
+    "precision": "approximate_geocode",
+    "query": "BEAUFORT AVE, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:BEAVER BANK RD BEAVER BANK": {
     "lat": 44.8757625,
     "lon": -63.6989598,
@@ -1456,6 +1462,12 @@
     "lon": -63.1793485,
     "precision": "approximate_geocode",
     "query": "HIGHWAY 357, MUSQUODOBOIT HARBOUR, Nova Scotia, Canada"
+  },
+  "v2:HIGHWAY 7 EAST PRESTON": {
+    "lat": 44.7089302,
+    "lon": -63.4395104,
+    "precision": "approximate_geocode",
+    "query": "HIGHWAY 7, EAST PRESTON, Nova Scotia, Canada"
   },
   "v2:HIGHWAY 7 GAETZ BROOK": {
     "lat": 44.7656437,
@@ -2909,6 +2921,12 @@
     "precision": "approximate_geocode",
     "query": "RUFUS AVE, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:RUSSELL LAKE DR DARTMOUTH": {
+    "lat": 44.6633718,
+    "lon": -63.5204736,
+    "precision": "approximate_geocode",
+    "query": "RUSSELL LAKE DR, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:RUSSELL ST DARTMOUTH": {
     "lat": 44.6788294,
     "lon": -63.5820411,
@@ -3586,6 +3604,12 @@
     "lon": -63.7084066,
     "precision": "approximate_geocode",
     "query": "WINDWOOD DR, MIDDLE SACKVILLE, Nova Scotia, Canada"
+  },
+  "v2:WOODLAWN RD DARTMOUTH": {
+    "lat": 44.6819491,
+    "lon": -63.5279059,
+    "precision": "approximate_geocode",
+    "query": "WOODLAWN RD, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:WOODWARD CRES HALIFAX": {
     "lat": 44.659769,
