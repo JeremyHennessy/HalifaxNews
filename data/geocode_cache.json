@@ -95,6 +95,12 @@
     "precision": "approximate_geocode",
     "query": "ANGLER DR, HERRING COVE, Nova Scotia, Canada"
   },
+  "v2:ANNANDALE ST HALIFAX": {
+    "lat": 44.644155,
+    "lon": -63.5791761,
+    "precision": "approximate_geocode",
+    "query": "ANNANDALE ST, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:APPIAN WAY DARTMOUTH": {
     "lat": 44.6991956,
     "lon": -63.5438081,
@@ -412,6 +418,12 @@
     "lon": -63.4862236,
     "precision": "approximate_geocode",
     "query": "BROOM RD, WESTPHAL, Nova Scotia, Canada"
+  },
+  "v2:BROWN AVE DARTMOUTH": {
+    "lat": 44.6956641,
+    "lon": -63.595158,
+    "precision": "approximate_geocode",
+    "query": "BROWN AVE, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:BRUNELLO BLVD TIMBERLEA": {
     "lat": 44.6449011,
@@ -1102,6 +1114,12 @@
     "lon": -63.7456456,
     "precision": "approximate_geocode",
     "query": "FORESTGLEN DR, TIMBERLEA, Nova Scotia, Canada"
+  },
+  "v2:FRANCIS GRAY DR SAMBRO": {
+    "lat": 44.4764203,
+    "lon": -63.6070388,
+    "precision": "approximate_geocode",
+    "query": "FRANCIS GRAY DR, SAMBRO, Nova Scotia, Canada"
   },
   "v2:FRANKLYN CRT DARTMOUTH": {
     "lat": 44.6870602,
@@ -2375,6 +2393,12 @@
     "precision": "approximate_geocode",
     "query": "MUMFORD RD, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:MYERS LANE EASTERN PASSAGE": {
+    "lat": 44.6150394,
+    "lon": -63.4965983,
+    "precision": "approximate_geocode",
+    "query": "MYERS LANE, EASTERN PASSAGE, Nova Scotia, Canada"
+  },
   "v2:MYERS POINT RD MYERS POINT": {
     "lat": 44.7716457,
     "lon": -63.0506913,
@@ -2776,6 +2800,12 @@
     "lon": -63.5830135,
     "precision": "approximate_geocode",
     "query": "PRIMROSE ST, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:PRINCE ALBERT RD DARTMOUTH": {
+    "lat": 44.6805581,
+    "lon": -63.5476925,
+    "precision": "approximate_geocode",
+    "query": "PRINCE ALBERT RD, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:PROSPECT RD GOODWOOD": {
     "lat": 44.5993398,
