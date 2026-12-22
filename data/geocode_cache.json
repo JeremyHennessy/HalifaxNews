@@ -191,6 +191,12 @@
     "precision": "approximate_geocode",
     "query": "BARENG CRT, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:BARRETT RD BEAVER BANK": {
+    "lat": 44.8362168,
+    "lon": -63.6857564,
+    "precision": "approximate_geocode",
+    "query": "BARRETT RD, BEAVER BANK, Nova Scotia, Canada"
+  },
   "v2:BARRINGTON ST HALIFAX": {
     "lat": 44.6375712,
     "lon": -63.5697109,
@@ -923,6 +929,12 @@
     "precision": "approximate_geocode",
     "query": "DUFFUS ST, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:DUGGAN DR BEAVER BANK": {
+    "lat": 44.8001285,
+    "lon": -63.6837742,
+    "precision": "approximate_geocode",
+    "query": "DUGGAN DR, BEAVER BANK, Nova Scotia, Canada"
+  },
   "v2:DUGGER MCNEIL DR BEECHVILLE": {
     "lat": 44.652422,
     "lon": -63.6808031,
@@ -1012,6 +1024,12 @@
     "lon": -63.7054317,
     "precision": "approximate_geocode",
     "query": "FELLER CRT, MIDDLE SACKVILLE, Nova Scotia, Canada"
+  },
+  "v2:FENERTY RD HALIFAX": {
+    "lat": 44.6375905,
+    "lon": -63.6310311,
+    "precision": "approximate_geocode",
+    "query": "FENERTY RD, HALIFAX, Nova Scotia, Canada"
   },
   "v2:FENERTY RD MIDDLE SACKVILLE": {
     "lat": 44.8031866,
@@ -2189,6 +2207,12 @@
     "precision": "approximate_geocode",
     "query": "MARVIN LANE, GLEN MARGARET, Nova Scotia, Canada"
   },
+  "v2:MASON ST DARTMOUTH": {
+    "lat": 44.6498695,
+    "lon": -63.5402446,
+    "precision": "approximate_geocode",
+    "query": "MASON ST, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:MATADOR CRT LOWER SACKVILLE": {
     "lat": 44.7799063,
     "lon": -63.6829396,
@@ -3028,6 +3052,12 @@
     "lon": -63.4665252,
     "precision": "approximate_geocode",
     "query": "SEROP CRES, EASTERN PASSAGE, Nova Scotia, Canada"
+  },
+  "v2:SEROTINA LANE BEDFORD": {
+    "lat": 44.7100843,
+    "lon": -63.7056196,
+    "precision": "approximate_geocode",
+    "query": "SEROTINA LANE, BEDFORD, Nova Scotia, Canada"
   },
   "v2:SERPENTINE AVE LAKE LOON": {
     "lat": 44.7060319,
