@@ -881,6 +881,12 @@
     "precision": "approximate_geocode",
     "query": "DIANA GRACE AVE, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:DICKEY DR LOWER SACKVILLE": {
+    "lat": 44.7613632,
+    "lon": -63.6619762,
+    "precision": "approximate_geocode",
+    "query": "DICKEY DR, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
   "v2:DIGBY CRES DARTMOUTH": {
     "lat": 44.6811063,
     "lon": -63.5146161,
@@ -1294,6 +1300,12 @@
     "lon": -63.7476471,
     "precision": "approximate_geocode",
     "query": "HAMMONDS PLAINS RD, HAMMONDS PLAINS, Nova Scotia, Canada"
+  },
+  "v2:HAMMONDS PLAINS RD UPPER TANTALLON": {
+    "lat": 44.7037324,
+    "lon": -63.8563979,
+    "precision": "approximate_geocode",
+    "query": "HAMMONDS PLAINS RD, UPPER TANTALLON, Nova Scotia, Canada"
   },
   "v2:HANWELL DR MIDDLE SACKVILLE": {
     "lat": 44.7873996,
@@ -2885,6 +2897,12 @@
     "precision": "approximate_geocode",
     "query": "RAFTING DR, MIDDLE SACKVILLE, Nova Scotia, Canada"
   },
+  "v2:RAGGED LAKE BLVD BEECHVILLE": {
+    "lat": 44.6276415,
+    "lon": -63.6672242,
+    "precision": "approximate_geocode",
+    "query": "RAGGED LAKE BLVD, BEECHVILLE, Nova Scotia, Canada"
+  },
   "v2:RALEIGH CRT HALIFAX": {
     "lat": 44.6641393,
     "lon": -63.6658717,
@@ -3760,6 +3778,12 @@
     "lon": -63.3299739,
     "precision": "approximate_geocode",
     "query": "WYNDENFOG LANE, EAST LAWRENCETOWN, Nova Scotia, Canada"
+  },
+  "v2:WYNN CASTLE DR LOWER SACKVILLE": {
+    "lat": 44.7734684,
+    "lon": -63.6980077,
+    "precision": "approximate_geocode",
+    "query": "WYNN CASTLE DR, LOWER SACKVILLE, Nova Scotia, Canada"
   },
   "v2:WYSE RD DARTMOUTH": {
     "lat": 44.6720313,
