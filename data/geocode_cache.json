@@ -239,6 +239,12 @@
     "precision": "approximate_geocode",
     "query": "BEAVER BANK RD, LOWER SACKVILLE, Nova Scotia, Canada"
   },
+  "v2:BEAVER LAKE DR HAMMONDS PLAINS": {
+    "lat": 44.7526746,
+    "lon": -63.7857336,
+    "precision": "approximate_geocode",
+    "query": "BEAVER LAKE DR, HAMMONDS PLAINS, Nova Scotia, Canada"
+  },
   "v2:BEDFORD HWY BEDFORD": {
     "lat": 44.7332875,
     "lon": -63.6559228,
@@ -1253,6 +1259,12 @@
     "precision": "approximate_geocode",
     "query": "GREYSTONE DR, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:GRISTMILL CRT HALIFAX": {
+    "lat": 44.6592375,
+    "lon": -63.6584091,
+    "precision": "approximate_geocode",
+    "query": "GRISTMILL CRT, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:GROVE AVE BEAVER BANK": {
     "lat": 44.8205449,
     "lon": -63.6777612,
@@ -1853,6 +1865,12 @@
     "precision": "approximate_geocode",
     "query": "KOHAR CRT, EASTERN PASSAGE, Nova Scotia, Canada"
   },
+  "v2:LACEWOOD DR HALIFAX": {
+    "lat": 44.6583055,
+    "lon": -63.6741844,
+    "precision": "approximate_geocode",
+    "query": "LACEWOOD DR, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:LADY HAMMOND RD HALIFAX": {
     "lat": 44.6645574,
     "lon": -63.6179386,
@@ -2068,6 +2086,12 @@
     "lon": -63.6980159,
     "precision": "approximate_geocode",
     "query": "LINDSAY CRT, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
+  "v2:LISA ANN DR LAWRENCETOWN": {
+    "lat": 44.6981442,
+    "lon": -63.4083507,
+    "precision": "approximate_geocode",
+    "query": "LISA ANN DR, LAWRENCETOWN, Nova Scotia, Canada"
   },
   "v2:LITTLES RD TERENCE BAY": {
     "lat": 44.4675544,
