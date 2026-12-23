@@ -185,6 +185,12 @@
     "precision": "approximate_geocode",
     "query": "BAKER DR, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:BAKER RD MYERS POINT": {
+    "lat": 44.7638315,
+    "lon": -63.0460662,
+    "precision": "approximate_geocode",
+    "query": "BAKER RD, MYERS POINT, Nova Scotia, Canada"
+  },
   "v2:BALD EAGLE PL HALIFAX": {
     "lat": 44.6310205,
     "lon": -63.6301867,
@@ -431,6 +437,12 @@
     "precision": "approximate_geocode",
     "query": "BROWN AVE, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:BROWNSTONE WAY BEDFORD": {
+    "lat": 44.7070321,
+    "lon": -63.7101051,
+    "precision": "approximate_geocode",
+    "query": "BROWNSTONE WAY, BEDFORD, Nova Scotia, Canada"
+  },
   "v2:BRUNELLO BLVD TIMBERLEA": {
     "lat": 44.6449011,
     "lon": -63.7259489,
@@ -520,6 +532,12 @@
     "lon": -63.659507,
     "precision": "approximate_geocode",
     "query": "CAXTON CL, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:CEDAR ST HALIFAX": {
+    "lat": 44.6432364,
+    "lon": -63.593746,
+    "precision": "approximate_geocode",
+    "query": "CEDAR ST, HALIFAX, Nova Scotia, Canada"
   },
   "v2:CELEBRATION DR FALL RIVER": {
     "lat": 44.8342121,
@@ -1294,6 +1312,12 @@
     "lon": -63.5306708,
     "precision": "approximate_geocode",
     "query": "GUYSBOROUGH AVE, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:HAGES LANE PROSPECT": {
+    "lat": 44.4937359,
+    "lon": -63.8092687,
+    "precision": "approximate_geocode",
+    "query": "HAGES LANE, PROSPECT, Nova Scotia, Canada"
   },
   "v2:HAMMONDS PLAINS RD HAMMONDS PLAINS": {
     "lat": 44.7280436,
@@ -2392,6 +2416,12 @@
     "lon": -63.3978457,
     "precision": "approximate_geocode",
     "query": "MINEVILLE RD, LAKE ECHO, Nova Scotia, Canada"
+  },
+  "v2:MOHAWK ST HAMMONDS PLAINS": {
+    "lat": 44.7395197,
+    "lon": -63.7951019,
+    "precision": "approximate_geocode",
+    "query": "MOHAWK ST, HAMMONDS PLAINS, Nova Scotia, Canada"
   },
   "v2:MOIRA ST DARTMOUTH": {
     "lat": 44.6798498,
