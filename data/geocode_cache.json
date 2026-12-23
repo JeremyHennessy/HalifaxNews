@@ -935,6 +935,12 @@
     "precision": "approximate_geocode",
     "query": "DRYSDALE RD, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:DUBLIN ST HALIFAX": {
+    "lat": 44.6527365,
+    "lon": -63.6041312,
+    "precision": "approximate_geocode",
+    "query": "DUBLIN ST, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:DUFFIELD LANE ELMSDALE": {
     "lat": 44.9687633,
     "lon": -63.4834213,
@@ -2489,6 +2495,12 @@
     "precision": "approximate_geocode",
     "query": "NEWCASTLE ST, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:NICTAUX DR LOWER SACKVILLE": {
+    "lat": 44.7835836,
+    "lon": -63.673881,
+    "precision": "approximate_geocode",
+    "query": "NICTAUX DR, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
   "v2:NINE MILE DR BEDFORD": {
     "lat": 44.7011426,
     "lon": -63.6865564,
@@ -3101,6 +3113,12 @@
     "precision": "approximate_geocode",
     "query": "SCHOONER DR, LAWRENCETOWN, Nova Scotia, Canada"
   },
+  "v2:SEA KING DR DARTMOUTH": {
+    "lat": 44.6861058,
+    "lon": -63.5740167,
+    "precision": "approximate_geocode",
+    "query": "SEA KING DR, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:SECOND ST DARTMOUTH": {
     "lat": 44.6855539,
     "lon": -63.542703,
@@ -3448,6 +3466,12 @@
     "lon": -63.6993842,
     "precision": "approximate_geocode",
     "query": "TILBURY AVE, BEDFORD, Nova Scotia, Canada"
+  },
+  "v2:TILLOCK CRT LOWER SACKVILLE": {
+    "lat": 44.7700705,
+    "lon": -63.674187,
+    "precision": "approximate_geocode",
+    "query": "TILLOCK CRT, LOWER SACKVILLE, Nova Scotia, Canada"
   },
   "v2:TITUS ST HALIFAX": {
     "lat": 44.6591734,
