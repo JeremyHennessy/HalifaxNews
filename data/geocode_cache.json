@@ -311,6 +311,12 @@
     "precision": "approximate_geocode",
     "query": "BELLBROOK CRES, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:BELMONT AVE DARTMOUTH": {
+    "lat": 44.6370516,
+    "lon": -63.5246749,
+    "precision": "approximate_geocode",
+    "query": "BELMONT AVE, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:BETH CRT MINEVILLE": {
     "lat": 44.6977708,
     "lon": -63.3844147,
@@ -1727,6 +1733,12 @@
     "precision": "approximate_geocode",
     "query": "ILSLEY AVE, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:INGLEWOOD DR HALIFAX": {
+    "lat": 44.6235469,
+    "lon": -63.5756303,
+    "precision": "approximate_geocode",
+    "query": "INGLEWOOD DR, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:INGLIS ST HALIFAX": {
     "lat": 44.6319161,
     "lon": -63.5861992,
@@ -2302,6 +2314,12 @@
     "lon": -63.4866328,
     "precision": "approximate_geocode",
     "query": "MADEIRA CRES, WESTPHAL, Nova Scotia, Canada"
+  },
+  "v2:MAIN RD EASTERN PASSAGE": {
+    "lat": 44.614272,
+    "lon": -63.497377,
+    "precision": "approximate_geocode",
+    "query": "MAIN RD, EASTERN PASSAGE, Nova Scotia, Canada"
   },
   "v2:MAIN ST DARTMOUTH": {
     "lat": 44.6851201,
@@ -2980,6 +2998,12 @@
     "lon": -63.7140736,
     "precision": "approximate_geocode",
     "query": "PROSPECT RD, HATCHET LAKE, Nova Scotia, Canada"
+  },
+  "v2:PROSPECT RD WHITES LAKE": {
+    "lat": 44.5252927,
+    "lon": -63.7702659,
+    "precision": "approximate_geocode",
+    "query": "PROSPECT RD, WHITES LAKE, Nova Scotia, Canada"
   },
   "v2:PURCELLS COVE RD HALIFAX": {
     "lat": 44.6013846,
