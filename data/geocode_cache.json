@@ -1397,6 +1397,12 @@
     "precision": "approximate_geocode",
     "query": "HAVILAND ST, LOWER SACKVILLE, Nova Scotia, Canada"
   },
+  "v2:HEMLOCK DR UPPER TANTALLON": {
+    "lat": 44.7087925,
+    "lon": -63.8678941,
+    "precision": "approximate_geocode",
+    "query": "HEMLOCK DR, UPPER TANTALLON, Nova Scotia, Canada"
+  },
   "v2:HENRY ST DARTMOUTH": {
     "lat": 44.6721198,
     "lon": -63.5868288,
@@ -2039,6 +2045,12 @@
     "precision": "approximate_geocode",
     "query": "LANCASTER DR, HERRING COVE, Nova Scotia, Canada"
   },
+  "v2:LANGBRAE DR HALIFAX": {
+    "lat": 44.6700879,
+    "lon": -63.6655789,
+    "precision": "approximate_geocode",
+    "query": "LANGBRAE DR, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:LARCH ST HALIFAX": {
     "lat": 44.6389849,
     "lon": -63.5960258,
@@ -2278,6 +2290,12 @@
     "lon": -63.4880955,
     "precision": "approximate_geocode",
     "query": "MACLAUGHLIN RD, WESTPHAL, Nova Scotia, Canada"
+  },
+  "v2:MACPHEE CRES BEAVER BANK": {
+    "lat": 44.8350972,
+    "lon": -63.6877086,
+    "precision": "approximate_geocode",
+    "query": "MACPHEE CRES, BEAVER BANK, Nova Scotia, Canada"
   },
   "v2:MADEIRA CRES WESTPHAL": {
     "lat": 44.6893679,
@@ -3101,6 +3119,12 @@
     "precision": "approximate_geocode",
     "query": "ROSEHILL DR, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:ROSEWOOD LANE EASTERN PASSAGE": {
+    "lat": 44.6170278,
+    "lon": -63.4802228,
+    "precision": "approximate_geocode",
+    "query": "ROSEWOOD LANE, EASTERN PASSAGE, Nova Scotia, Canada"
+  },
   "v2:ROSLEY RD BEAVER BANK": {
     "lat": 44.845807,
     "lon": -63.68837,
@@ -3562,6 +3586,12 @@
     "lon": -63.3968369,
     "precision": "approximate_geocode",
     "query": "THOMAS ST, LAKE ECHO, Nova Scotia, Canada"
+  },
+  "v2:THORNDALE TERR BEDFORD": {
+    "lat": 44.7050162,
+    "lon": -63.6771992,
+    "precision": "approximate_geocode",
+    "query": "THORNDALE TERR, BEDFORD, Nova Scotia, Canada"
   },
   "v2:THORNHILL DR DARTMOUTH": {
     "lat": 44.6947556,
