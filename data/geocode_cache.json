@@ -1061,6 +1061,18 @@
     "precision": "approximate_geocode",
     "query": "ELM ST, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:ESSEX DR HERRING COVE": {
+    "lat": 44.5655659,
+    "lon": -63.5646068,
+    "precision": "approximate_geocode",
+    "query": "ESSEX DR, HERRING COVE, Nova Scotia, Canada"
+  },
+  "v2:FADERS RD BAYSIDE": {
+    "lat": 44.5235693,
+    "lon": -63.8086902,
+    "precision": "approximate_geocode",
+    "query": "FADERS RD, BAYSIDE, Nova Scotia, Canada"
+  },
   "v2:FARNHAM GATE RD HALIFAX": {
     "lat": 44.6717642,
     "lon": -63.6717337,
@@ -1144,6 +1156,12 @@
     "lon": -63.652931,
     "precision": "approximate_geocode",
     "query": "FLAMINGO DR, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:FLEMING DR HALIFAX": {
+    "lat": 44.6300033,
+    "lon": -63.6049181,
+    "precision": "approximate_geocode",
+    "query": "FLEMING DR, HALIFAX, Nova Scotia, Canada"
   },
   "v2:FORD ST HALIFAX": {
     "lat": 44.661329,
@@ -2159,6 +2177,12 @@
     "precision": "approximate_geocode",
     "query": "LITTLES RD, TERENCE BAY, Nova Scotia, Canada"
   },
+  "v2:LIVELY RD MIDDLE SACKVILLE": {
+    "lat": 44.8012623,
+    "lon": -63.7228213,
+    "precision": "approximate_geocode",
+    "query": "LIVELY RD, MIDDLE SACKVILLE, Nova Scotia, Canada"
+  },
   "v2:LOCKS RD DARTMOUTH": {
     "lat": 44.6992786,
     "lon": -63.5510004,
@@ -2920,6 +2944,12 @@
     "lon": -63.5476925,
     "precision": "approximate_geocode",
     "query": "PRINCE ALBERT RD, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:PRINCE ST HALIFAX": {
+    "lat": 44.6468163,
+    "lon": -63.5757544,
+    "precision": "approximate_geocode",
+    "query": "PRINCE ST, HALIFAX, Nova Scotia, Canada"
   },
   "v2:PROSPECT RD GOODWOOD": {
     "lat": 44.5993398,
