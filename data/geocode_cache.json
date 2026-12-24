@@ -11,6 +11,12 @@
     "precision": "approximate_geocode",
     "query": "A MURRAY MACKAY BRDG, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:ABBEY RD HALIFAX": {
+    "lat": 44.6272548,
+    "lon": -63.6213688,
+    "precision": "approximate_geocode",
+    "query": "ABBEY RD, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:ACADIA ST DARTMOUTH": {
     "lat": 44.6559396,
     "lon": -63.544911,
@@ -694,6 +700,12 @@
     "lon": -63.7687369,
     "precision": "approximate_geocode",
     "query": "CLUB HOUSE LANE, HAMMONDS PLAINS, Nova Scotia, Canada"
+  },
+  "v2:CLYDE ST HALIFAX": {
+    "lat": 44.6412128,
+    "lon": -63.5786504,
+    "precision": "approximate_geocode",
+    "query": "CLYDE ST, HALIFAX, Nova Scotia, Canada"
   },
   "v2:COBEQUID RD LOWER SACKVILLE": {
     "lat": 44.7589243,
@@ -1751,6 +1763,12 @@
     "precision": "approximate_geocode",
     "query": "JANDA CRES, TANTALLON, Nova Scotia, Canada"
   },
+  "v2:JENNA LANE HAMMONDS PLAINS": {
+    "lat": 44.7306558,
+    "lon": -63.8094777,
+    "precision": "approximate_geocode",
+    "query": "JENNA LANE, HAMMONDS PLAINS, Nova Scotia, Canada"
+  },
   "v2:JOAN DR BEAVER BANK": {
     "lat": 44.8072401,
     "lon": -63.6800171,
@@ -2200,6 +2218,12 @@
     "lon": -63.6758458,
     "precision": "approximate_geocode",
     "query": "LYDGATE DR, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
+  "v2:LYNNETT RD HALIFAX": {
+    "lat": 44.6035666,
+    "lon": -63.6073039,
+    "precision": "approximate_geocode",
+    "query": "LYNNETT RD, HALIFAX, Nova Scotia, Canada"
   },
   "v2:LYNWOOD DR BROOKSIDE": {
     "lat": 44.5576369,
@@ -3389,6 +3413,12 @@
     "precision": "approximate_geocode",
     "query": "ST MATTHIAS ST, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:ST MICHAELS AVE HALIFAX": {
+    "lat": 44.6147434,
+    "lon": -63.613718,
+    "precision": "approximate_geocode",
+    "query": "ST MICHAELS AVE, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:STARBOARD DR HALIFAX": {
     "lat": 44.6961118,
     "lon": -63.6698414,
@@ -3508,6 +3538,12 @@
     "lon": -63.5930948,
     "precision": "approximate_geocode",
     "query": "THORNHILL DR, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:THREE ADMIRALS DR BEDFORD": {
+    "lat": 44.7167307,
+    "lon": -63.701551,
+    "precision": "approximate_geocode",
+    "query": "THREE ADMIRALS DR, BEDFORD, Nova Scotia, Canada"
   },
   "v2:TILBURY AVE BEDFORD": {
     "lat": 44.7105011,
