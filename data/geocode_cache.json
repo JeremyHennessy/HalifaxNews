@@ -221,6 +221,12 @@
     "precision": "approximate_geocode",
     "query": "BARRINGTON ST, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:BARRY CRES HERRING COVE": {
+    "lat": 44.584378,
+    "lon": -63.5863385,
+    "precision": "approximate_geocode",
+    "query": "BARRY CRES, HERRING COVE, Nova Scotia, Canada"
+  },
   "v2:BAYERS RD HALIFAX": {
     "lat": 44.6556831,
     "lon": -63.6092353,
@@ -946,6 +952,12 @@
     "lon": -63.5061085,
     "precision": "approximate_geocode",
     "query": "DONALD CRT, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:DONALDSON AVE HALIFAX": {
+    "lat": 44.6785395,
+    "lon": -63.6667076,
+    "precision": "approximate_geocode",
+    "query": "DONALDSON AVE, HALIFAX, Nova Scotia, Canada"
   },
   "v2:DONEGAL DR COLE HARBOUR": {
     "lat": 44.6691163,
@@ -2099,6 +2111,12 @@
     "precision": "approximate_geocode",
     "query": "LARRY UTECK BLVD, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:LATTER POND LANE HERRING COVE": {
+    "lat": 44.5654834,
+    "lon": -63.5691922,
+    "precision": "approximate_geocode",
+    "query": "LATTER POND LANE, HERRING COVE, Nova Scotia, Canada"
+  },
   "v2:LAWRENCE ST DARTMOUTH": {
     "lat": 44.6790661,
     "lon": -63.5493352,
@@ -2440,6 +2458,12 @@
     "lon": -63.3410625,
     "precision": "approximate_geocode",
     "query": "MCMULLIN RD, ANTRIM, Nova Scotia, Canada"
+  },
+  "v2:MCMULLIN RD WYSES CORNER": {
+    "lat": 44.9617278,
+    "lon": -63.3108758,
+    "precision": "approximate_geocode",
+    "query": "MCMULLIN RD, WYSES CORNER, Nova Scotia, Canada"
   },
   "v2:MCQUADE LAKE CRES BEECHVILLE": {
     "lat": 44.6391335,
@@ -3358,6 +3382,12 @@
     "lon": -63.6645443,
     "precision": "approximate_geocode",
     "query": "SHORE DR, BEDFORD, Nova Scotia, Canada"
+  },
+  "v2:SHORE RD EASTERN PASSAGE": {
+    "lat": 44.6053677,
+    "lon": -63.4804155,
+    "precision": "approximate_geocode",
+    "query": "SHORE RD, EASTERN PASSAGE, Nova Scotia, Canada"
   },
   "v2:SILVER BIRCH DR HUBLEY": {
     "lat": 44.6629197,
