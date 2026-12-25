@@ -317,6 +317,12 @@
     "precision": "approximate_geocode",
     "query": "BELMONT AVE, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:BENTLY DR HALIFAX": {
+    "lat": 44.6482431,
+    "lon": -63.6504298,
+    "precision": "approximate_geocode",
+    "query": "BENTLY DR, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:BETH CRT MINEVILLE": {
     "lat": 44.6977708,
     "lon": -63.3844147,
@@ -1037,6 +1043,12 @@
     "precision": "approximate_geocode",
     "query": "ECHO FOREST DR, LAKE ECHO, Nova Scotia, Canada"
   },
+  "v2:EDGEWATER CL DARTMOUTH": {
+    "lat": 44.6607603,
+    "lon": -63.5041741,
+    "precision": "approximate_geocode",
+    "query": "EDGEWATER CL, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:EISENER ST TIMBERLEA": {
     "lat": 44.6513476,
     "lon": -63.7355611,
@@ -1402,6 +1414,12 @@
     "lon": -63.6595783,
     "precision": "approximate_geocode",
     "query": "HAVILAND ST, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
+  "v2:HEATHERWOOD CRT HALIFAX": {
+    "lat": 44.6705441,
+    "lon": -63.6123279,
+    "precision": "approximate_geocode",
+    "query": "HEATHERWOOD CRT, HALIFAX, Nova Scotia, Canada"
   },
   "v2:HEMLOCK DR UPPER TANTALLON": {
     "lat": 44.7087925,
@@ -2764,6 +2782,12 @@
     "lon": -63.6242988,
     "precision": "approximate_geocode",
     "query": "OLIVET ST, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:ORCHARD DR MIDDLE SACKVILLE": {
+    "lat": 44.7926482,
+    "lon": -63.7328499,
+    "precision": "approximate_geocode",
+    "query": "ORCHARD DR, MIDDLE SACKVILLE, Nova Scotia, Canada"
   },
   "v2:ORKNEY DR DARTMOUTH": {
     "lat": 44.6962884,
