@@ -29,6 +29,12 @@
     "precision": "approximate_geocode",
     "query": "ACRES RD, WILLIAMSWOOD, Nova Scotia, Canada"
   },
+  "v2:AEROTECH DR GOFFS": {
+    "lat": 44.8546767,
+    "lon": -63.5565673,
+    "precision": "approximate_geocode",
+    "query": "AEROTECH DR, GOFFS, Nova Scotia, Canada"
+  },
   "v2:AKERLEY BLVD DARTMOUTH": {
     "lat": 44.7242814,
     "lon": -63.5826365,
@@ -784,6 +790,12 @@
     "lon": -63.4927238,
     "precision": "approximate_geocode",
     "query": "COLE HARBOUR RD, COLE HARBOUR, Nova Scotia, Canada"
+  },
+  "v2:COLES RD LOWER SACKVILLE": {
+    "lat": 44.7657632,
+    "lon": -63.666763,
+    "precision": "approximate_geocode",
+    "query": "COLES RD, LOWER SACKVILLE, Nova Scotia, Canada"
   },
   "v2:COLLEGE ST HALIFAX": {
     "lat": 44.640608,
@@ -1762,6 +1774,12 @@
     "lon": -63.633268,
     "precision": "approximate_geocode",
     "query": "HONEYDALE CRES, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:HORSESHOE LAKE DR BEECHVILLE": {
+    "lat": 44.6445274,
+    "lon": -63.6751417,
+    "precision": "approximate_geocode",
+    "query": "HORSESHOE LAKE DR, BEECHVILLE, Nova Scotia, Canada"
   },
   "v2:HOWARD AVE EASTERN PASSAGE": {
     "lat": 44.6258009,
@@ -2963,6 +2981,12 @@
     "precision": "approximate_geocode",
     "query": "PINE ST, EASTERN PASSAGE, Nova Scotia, Canada"
   },
+  "v2:PINEBROOK DR BEAVER BANK": {
+    "lat": 44.8723872,
+    "lon": -63.6858236,
+    "precision": "approximate_geocode",
+    "query": "PINEBROOK DR, BEAVER BANK, Nova Scotia, Canada"
+  },
   "v2:PINECREST DR DARTMOUTH": {
     "lat": 44.6845658,
     "lon": -63.5820435,
@@ -3172,6 +3196,12 @@
     "lon": -63.6572593,
     "precision": "approximate_geocode",
     "query": "RIVER LANE, BEDFORD, Nova Scotia, Canada"
+  },
+  "v2:RIVERBEND RD ENFIELD": {
+    "lat": 44.9378343,
+    "lon": -63.5470134,
+    "precision": "approximate_geocode",
+    "query": "RIVERBEND RD, ENFIELD, Nova Scotia, Canada"
   },
   "v2:RIVERSIDE DR LOWER SACKVILLE": {
     "lat": 44.770669,
