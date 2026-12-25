@@ -35,6 +35,12 @@
     "precision": "approximate_geocode",
     "query": "AKERLEY BLVD, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:ALABASTER WAY HALIFAX": {
+    "lat": 44.6039785,
+    "lon": -63.601314,
+    "precision": "approximate_geocode",
+    "query": "ALABASTER WAY, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:ALAN ST MIDDLE SACKVILLE": {
     "lat": 44.7827643,
     "lon": -63.7010016,
@@ -406,6 +412,12 @@
     "lon": -63.6897865,
     "precision": "approximate_geocode",
     "query": "BOXWOOD CRES, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
+  "v2:BRAMBLEWOOD CRT MIDDLE SACKVILLE": {
+    "lat": 44.8239311,
+    "lon": -63.7214529,
+    "precision": "approximate_geocode",
+    "query": "BRAMBLEWOOD CRT, MIDDLE SACKVILLE, Nova Scotia, Canada"
   },
   "v2:BRANDON DR SHAD BAY": {
     "lat": 44.5250115,
@@ -1103,6 +1115,12 @@
     "precision": "approximate_geocode",
     "query": "FADERS RD, BAYSIDE, Nova Scotia, Canada"
   },
+  "v2:FALL RIVER RD FALL RIVER": {
+    "lat": 44.8133533,
+    "lon": -63.6167077,
+    "precision": "approximate_geocode",
+    "query": "FALL RIVER RD, FALL RIVER, Nova Scotia, Canada"
+  },
   "v2:FARNHAM GATE RD HALIFAX": {
     "lat": 44.6717642,
     "lon": -63.6717337,
@@ -1450,6 +1468,12 @@
     "lon": -63.5899791,
     "precision": "approximate_geocode",
     "query": "HENRY ST, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:HERITAGE HILLS DR EASTERN PASSAGE": {
+    "lat": 44.6132887,
+    "lon": -63.4700609,
+    "precision": "approximate_geocode",
+    "query": "HERITAGE HILLS DR, EASTERN PASSAGE, Nova Scotia, Canada"
   },
   "v2:HERRING COVE RD HALIFAX": {
     "lat": 44.6199921,
