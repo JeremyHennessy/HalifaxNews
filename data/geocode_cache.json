@@ -371,6 +371,12 @@
     "precision": "approximate_geocode",
     "query": "BIRMINGHAM ST, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:BISSETT RD COLE HARBOUR": {
+    "lat": 44.670556,
+    "lon": -63.4762025,
+    "precision": "approximate_geocode",
+    "query": "BISSETT RD, COLE HARBOUR, Nova Scotia, Canada"
+  },
   "v2:BLAKE AVE COW BAY": {
     "lat": 44.6268948,
     "lon": -63.4324248,
@@ -1102,6 +1108,12 @@
     "lon": -63.6042031,
     "precision": "approximate_geocode",
     "query": "ELM ST, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:ESDAILE AVE DARTMOUTH": {
+    "lat": 44.662666,
+    "lon": -63.5550785,
+    "precision": "approximate_geocode",
+    "query": "ESDAILE AVE, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:ESSEX DR HERRING COVE": {
     "lat": 44.5655659,
@@ -3766,6 +3778,12 @@
     "lon": -63.599421,
     "precision": "approximate_geocode",
     "query": "TROUT RUN, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:TRUE NORTH CRES DARTMOUTH": {
+    "lat": 44.6890688,
+    "lon": -63.5836706,
+    "precision": "approximate_geocode",
+    "query": "TRUE NORTH CRES, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:TUCKER LAKE RD BEAVER BANK": {
     "lat": 44.8383034,
