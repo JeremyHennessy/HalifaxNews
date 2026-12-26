@@ -443,6 +443,12 @@
     "precision": "approximate_geocode",
     "query": "BRANDON DR, SHAD BAY, Nova Scotia, Canada"
   },
+  "v2:BRENDA DR HAMMONDS PLAINS": {
+    "lat": 44.7181076,
+    "lon": -63.7404743,
+    "precision": "approximate_geocode",
+    "query": "BRENDA DR, HAMMONDS PLAINS, Nova Scotia, Canada"
+  },
   "v2:BRENTON ST HALIFAX": {
     "lat": 44.6407424,
     "lon": -63.5778289,
@@ -520,6 +526,12 @@
     "lon": -63.5978958,
     "precision": "approximate_geocode",
     "query": "BURLEY CRT, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:BYBLOS RD UPPER HAMMONDS PLAINS": {
+    "lat": 44.7455935,
+    "lon": -63.8315297,
+    "precision": "approximate_geocode",
+    "query": "BYBLOS RD, UPPER HAMMONDS PLAINS, Nova Scotia, Canada"
   },
   "v2:CALDWELL RD COLE HARBOUR": {
     "lat": 44.6481058,
@@ -2057,6 +2069,12 @@
     "precision": "approximate_geocode",
     "query": "KINGS RD, WELLINGTON, Nova Scotia, Canada"
   },
+  "v2:KINGSMERE PL HAMMONDS PLAINS": {
+    "lat": 44.7218383,
+    "lon": -63.821771,
+    "precision": "approximate_geocode",
+    "query": "KINGSMERE PL, HAMMONDS PLAINS, Nova Scotia, Canada"
+  },
   "v2:KINGSTON CRES DARTMOUTH": {
     "lat": 44.6842229,
     "lon": -63.5699757,
@@ -3244,6 +3262,12 @@
     "lon": -63.7133778,
     "precision": "approximate_geocode",
     "query": "RHODORA DR, MIDDLE SACKVILLE, Nova Scotia, Canada"
+  },
+  "v2:RICHARDSON DR FALL RIVER": {
+    "lat": 44.8043035,
+    "lon": -63.6326794,
+    "precision": "approximate_geocode",
+    "query": "RICHARDSON DR, FALL RIVER, Nova Scotia, Canada"
   },
   "v2:RIDGE VALLEY RD HALIFAX": {
     "lat": 44.6294492,
