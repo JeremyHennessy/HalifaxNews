@@ -611,6 +611,12 @@
     "precision": "approximate_geocode",
     "query": "CHAIN LAKE DR, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:CHAIN ROCK DR HALIFAX": {
+    "lat": 44.6233878,
+    "lon": -63.5729173,
+    "precision": "approximate_geocode",
+    "query": "CHAIN ROCK DR, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:CHAMEAU CRES COLE HARBOUR": {
     "lat": 44.6810562,
     "lon": -63.4902744,
@@ -838,6 +844,12 @@
     "lon": -63.2576232,
     "precision": "approximate_geocode",
     "query": "CONROD RD, GRAND DESERT, Nova Scotia, Canada"
+  },
+  "v2:CONTESSA CRT LOWER SACKVILLE": {
+    "lat": 44.7591587,
+    "lon": -63.6752265,
+    "precision": "approximate_geocode",
+    "query": "CONTESSA CRT, LOWER SACKVILLE, Nova Scotia, Canada"
   },
   "v2:CONVOY RUN BEDFORD": {
     "lat": 44.7171513,
@@ -1739,6 +1751,12 @@
     "precision": "approximate_geocode",
     "query": "HILLSIDE AVE, LOWER SACKVILLE, Nova Scotia, Canada"
   },
+  "v2:HILLSIDE DR BOUTILIERS POINT": {
+    "lat": 44.6714071,
+    "lon": -63.9259583,
+    "precision": "approximate_geocode",
+    "query": "HILLSIDE DR, BOUTILIERS POINT, Nova Scotia, Canada"
+  },
   "v2:HINES RD EASTERN PASSAGE": {
     "lat": 44.6278673,
     "lon": -63.4968003,
@@ -2290,6 +2308,12 @@
     "lon": -63.6207249,
     "precision": "approximate_geocode",
     "query": "LINCOLNSHIRE DR, FALL RIVER, Nova Scotia, Canada"
+  },
+  "v2:LINDENWOOD TERR DARTMOUTH": {
+    "lat": 44.6605302,
+    "lon": -63.5286403,
+    "precision": "approximate_geocode",
+    "query": "LINDENWOOD TERR, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:LINDOLA PL HALIFAX": {
     "lat": 44.6328864,
@@ -3124,6 +3148,12 @@
     "lon": -63.5757544,
     "precision": "approximate_geocode",
     "query": "PRINCE ST, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:PRINCE ST LOWER SACKVILLE": {
+    "lat": 44.7675278,
+    "lon": -63.6754715,
+    "precision": "approximate_geocode",
+    "query": "PRINCE ST, LOWER SACKVILLE, Nova Scotia, Canada"
   },
   "v2:PROSPECT RD GOODWOOD": {
     "lat": 44.5993398,
