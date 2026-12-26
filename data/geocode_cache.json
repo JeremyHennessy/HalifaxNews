@@ -71,6 +71,12 @@
     "precision": "approximate_geocode",
     "query": "ALMON ST, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:ALPINE CRT BEDFORD": {
+    "lat": 44.7309186,
+    "lon": -63.6789207,
+    "precision": "approximate_geocode",
+    "query": "ALPINE CRT, BEDFORD, Nova Scotia, Canada"
+  },
   "v2:AMALAMEK WAY HALIFAX": {
     "lat": 44.6533077,
     "lon": -63.5805485,
@@ -946,6 +952,12 @@
     "lon": -63.30566,
     "precision": "approximate_geocode",
     "query": "DEERMIST DR, PORTERS LAKE, Nova Scotia, Canada"
+  },
+  "v2:DEMPSEY LANE HERRING COVE": {
+    "lat": 44.573022,
+    "lon": -63.5582629,
+    "precision": "approximate_geocode",
+    "query": "DEMPSEY LANE, HERRING COVE, Nova Scotia, Canada"
   },
   "v2:DENISE DR LAKE ECHO": {
     "lat": 44.7337251,
@@ -1913,6 +1925,12 @@
     "precision": "approximate_geocode",
     "query": "JOHN SAVAGE AVE, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:JOHNSON CRES LOWER SACKVILLE": {
+    "lat": 44.7719258,
+    "lon": -63.6670771,
+    "precision": "approximate_geocode",
+    "query": "JOHNSON CRES, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
   "v2:JOSEPH HOWE DR HALIFAX": {
     "lat": 44.6540971,
     "lon": -63.6300876,
@@ -1936,6 +1954,12 @@
     "lon": -63.7873038,
     "precision": "approximate_geocode",
     "query": "JUNIPER WAY, HUBLEY, Nova Scotia, Canada"
+  },
+  "v2:KAROLINE DR LOWER SACKVILLE": {
+    "lat": 44.7883472,
+    "lon": -63.6830493,
+    "precision": "approximate_geocode",
+    "query": "KAROLINE DR, LOWER SACKVILLE, Nova Scotia, Canada"
   },
   "v2:KATA CRT HAMMONDS PLAINS": {
     "lat": 44.7231134,
@@ -2752,6 +2776,12 @@
     "lon": -63.4878425,
     "precision": "approximate_geocode",
     "query": "NORMANS LANE, EASTERN PASSAGE, Nova Scotia, Canada"
+  },
+  "v2:NORTH GREEN RD LAKESIDE": {
+    "lat": 44.6402369,
+    "lon": -63.7005332,
+    "precision": "approximate_geocode",
+    "query": "NORTH GREEN RD, LAKESIDE, Nova Scotia, Canada"
   },
   "v2:NORTH PARK ST HALIFAX": {
     "lat": 44.6499201,
