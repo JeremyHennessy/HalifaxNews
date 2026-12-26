@@ -431,6 +431,12 @@
     "precision": "approximate_geocode",
     "query": "BOXWOOD CRES, LOWER SACKVILLE, Nova Scotia, Canada"
   },
+  "v2:BRADFORD PL BEDFORD": {
+    "lat": 44.7021111,
+    "lon": -63.7006755,
+    "precision": "approximate_geocode",
+    "query": "BRADFORD PL, BEDFORD, Nova Scotia, Canada"
+  },
   "v2:BRAMBLEWOOD CRT MIDDLE SACKVILLE": {
     "lat": 44.8239311,
     "lon": -63.7214529,
@@ -496,6 +502,12 @@
     "lon": -63.595158,
     "precision": "approximate_geocode",
     "query": "BROWN AVE, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:BROWNLOW AVE DARTMOUTH": {
+    "lat": 44.6956432,
+    "lon": -63.5789756,
+    "precision": "approximate_geocode",
+    "query": "BROWNLOW AVE, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:BROWNSTONE WAY BEDFORD": {
     "lat": 44.7070321,
@@ -2938,6 +2950,12 @@
     "lon": -63.7328499,
     "precision": "approximate_geocode",
     "query": "ORCHARD DR, MIDDLE SACKVILLE, Nova Scotia, Canada"
+  },
+  "v2:ORDNANCE RD DARTMOUTH": {
+    "lat": 44.6674816,
+    "lon": -63.583451,
+    "precision": "approximate_geocode",
+    "query": "ORDNANCE RD, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:ORKNEY DR DARTMOUTH": {
     "lat": 44.6962884,
