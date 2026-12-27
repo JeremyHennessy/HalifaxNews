@@ -257,6 +257,12 @@
     "precision": "approximate_geocode",
     "query": "BAYVIEW DR, HACKETTS COVE, Nova Scotia, Canada"
   },
+  "v2:BEARPAW DR BEAVER BANK": {
+    "lat": 44.834113,
+    "lon": -63.6611487,
+    "precision": "approximate_geocode",
+    "query": "BEARPAW DR, BEAVER BANK, Nova Scotia, Canada"
+  },
   "v2:BEAUFORT AVE HALIFAX": {
     "lat": 44.6324319,
     "lon": -63.5921581,
@@ -1534,6 +1540,12 @@
     "lon": -63.6123279,
     "precision": "approximate_geocode",
     "query": "HEATHERWOOD CRT, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:HEATHSIDE CRES HALIFAX": {
+    "lat": 44.6743916,
+    "lon": -63.6737604,
+    "precision": "approximate_geocode",
+    "query": "HEATHSIDE CRES, HALIFAX, Nova Scotia, Canada"
   },
   "v2:HEMLOCK DR UPPER TANTALLON": {
     "lat": 44.7087925,
@@ -3221,6 +3233,12 @@
     "precision": "approximate_geocode",
     "query": "PROSPECT RD, HATCHET LAKE, Nova Scotia, Canada"
   },
+  "v2:PROSPECT RD SHAD BAY": {
+    "lat": 44.5220861,
+    "lon": -63.787126,
+    "precision": "approximate_geocode",
+    "query": "PROSPECT RD, SHAD BAY, Nova Scotia, Canada"
+  },
   "v2:PROSPECT RD WHITES LAKE": {
     "lat": 44.5252927,
     "lon": -63.7702659,
@@ -3689,6 +3707,12 @@
     "precision": "approximate_geocode",
     "query": "ST GEORGE BLVD, HAMMONDS PLAINS, Nova Scotia, Canada"
   },
+  "v2:ST MARGARETS BAY RD BEECHVILLE": {
+    "lat": 44.6355187,
+    "lon": -63.65074,
+    "precision": "approximate_geocode",
+    "query": "ST MARGARETS BAY RD, BEECHVILLE, Nova Scotia, Canada"
+  },
   "v2:ST MARGARETS BAY RD HALIFAX": {
     "lat": 44.6368028,
     "lon": -63.6388374,
@@ -3982,6 +4006,12 @@
     "lon": -62.9563992,
     "precision": "approximate_geocode",
     "query": "UPPER LAKEVILLE RD, UPPER LAKEVILLE, Nova Scotia, Canada"
+  },
+  "v2:UPPER WATER ST HALIFAX": {
+    "lat": 44.6526654,
+    "lon": -63.5773141,
+    "precision": "approximate_geocode",
+    "query": "UPPER WATER ST, HALIFAX, Nova Scotia, Canada"
   },
   "v2:VICTORIA RD DARTMOUTH": {
     "lat": 44.6727945,
