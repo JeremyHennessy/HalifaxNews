@@ -797,6 +797,12 @@
     "precision": "approximate_geocode",
     "query": "CLUB HOUSE LANE, HAMMONDS PLAINS, Nova Scotia, Canada"
   },
+  "v2:CLUB RD HATCHET LAKE": {
+    "lat": 44.5627566,
+    "lon": -63.7134401,
+    "precision": "approximate_geocode",
+    "query": "CLUB RD, HATCHET LAKE, Nova Scotia, Canada"
+  },
   "v2:CLYDE ST HALIFAX": {
     "lat": 44.6412128,
     "lon": -63.5786504,
@@ -3479,6 +3485,12 @@
     "precision": "approximate_geocode",
     "query": "SANCTUARY CRT, FALL RIVER, Nova Scotia, Canada"
   },
+  "v2:SANDSTONE AVE FALL RIVER": {
+    "lat": 44.8295606,
+    "lon": -63.6191875,
+    "precision": "approximate_geocode",
+    "query": "SANDSTONE AVE, FALL RIVER, Nova Scotia, Canada"
+  },
   "v2:SANDWICK DR HAMMONDS PLAINS": {
     "lat": 44.7705066,
     "lon": -63.7586574,
@@ -3953,6 +3965,12 @@
     "precision": "approximate_geocode",
     "query": "TREMONT DR, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:TRILLIUM CRT DARTMOUTH": {
+    "lat": 44.6839362,
+    "lon": -63.5016656,
+    "precision": "approximate_geocode",
+    "query": "TRILLIUM CRT, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:TROUT RUN HALIFAX": {
     "lat": 44.5913966,
     "lon": -63.599421,
@@ -4078,6 +4096,12 @@
     "lon": -63.5568923,
     "precision": "approximate_geocode",
     "query": "WAVERLEY RD, WAVERLEY, Nova Scotia, Canada"
+  },
+  "v2:WAXWING LANE MIDDLE SACKVILLE": {
+    "lat": 44.7937699,
+    "lon": -63.7466131,
+    "precision": "approximate_geocode",
+    "query": "WAXWING LANE, MIDDLE SACKVILLE, Nova Scotia, Canada"
   },
   "v2:WENTWORTH DR HALIFAX": {
     "lat": 44.6748901,
