@@ -491,6 +491,12 @@
     "precision": "approximate_geocode",
     "query": "BROOK ST, FLETCHERS LAKE, Nova Scotia, Canada"
   },
+  "v2:BROOKSIDE RD BROOKSIDE": {
+    "lat": 44.5528893,
+    "lon": -63.7277119,
+    "precision": "approximate_geocode",
+    "query": "BROOKSIDE RD, BROOKSIDE, Nova Scotia, Canada"
+  },
   "v2:BROOM RD WESTPHAL": {
     "lat": 44.6975323,
     "lon": -63.4862236,
@@ -604,6 +610,12 @@
     "lon": -63.4870312,
     "precision": "approximate_geocode",
     "query": "CASTLEWOOD DR, COLE HARBOUR, Nova Scotia, Canada"
+  },
+  "v2:CAVENDISH DR LOWER SACKVILLE": {
+    "lat": 44.7760526,
+    "lon": -63.6615118,
+    "precision": "approximate_geocode",
+    "query": "CAVENDISH DR, LOWER SACKVILLE, Nova Scotia, Canada"
   },
   "v2:CAXTON CL HALIFAX": {
     "lat": 44.6617855,
@@ -2519,6 +2531,12 @@
     "precision": "approximate_geocode",
     "query": "MARBLE CRT, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:MARIE AVE LAKE ECHO": {
+    "lat": 44.7377983,
+    "lon": -63.3961197,
+    "precision": "approximate_geocode",
+    "query": "MARIE AVE, LAKE ECHO, Nova Scotia, Canada"
+  },
   "v2:MARILYN DR DARTMOUTH": {
     "lat": 44.6660995,
     "lon": -63.5371334,
@@ -3760,6 +3778,12 @@
     "lon": -63.6187875,
     "precision": "approximate_geocode",
     "query": "SUNNYLEA RD, WELLINGTON, Nova Scotia, Canada"
+  },
+  "v2:SUNRISE WALK HALIFAX": {
+    "lat": 44.6560148,
+    "lon": -63.5885186,
+    "precision": "approximate_geocode",
+    "query": "SUNRISE WALK, HALIFAX, Nova Scotia, Canada"
   },
   "v2:SUPREME CRT HALIFAX": {
     "lat": 44.6577264,
