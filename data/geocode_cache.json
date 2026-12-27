@@ -1493,6 +1493,12 @@
     "precision": "approximate_geocode",
     "query": "HAGES LANE, PROSPECT, Nova Scotia, Canada"
   },
+  "v2:HALFMILE LANE TIMBERLEA": {
+    "lat": 44.6589718,
+    "lon": -63.7398951,
+    "precision": "approximate_geocode",
+    "query": "HALFMILE LANE, TIMBERLEA, Nova Scotia, Canada"
+  },
   "v2:HAMMONDS PLAINS RD HAMMONDS PLAINS": {
     "lat": 44.7280436,
     "lon": -63.7476471,
@@ -3383,6 +3389,12 @@
     "precision": "approximate_geocode",
     "query": "ROCKY LAKE DR, BEDFORD, Nova Scotia, Canada"
   },
+  "v2:ROGERS DR LOWER SACKVILLE": {
+    "lat": 44.7807754,
+    "lon": -63.6855725,
+    "precision": "approximate_geocode",
+    "query": "ROGERS DR, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
   "v2:ROMA DR HEAD OF CHEZZETCOOK": {
     "lat": 44.7432644,
     "lon": -63.2673948,
@@ -4096,6 +4108,12 @@
     "lon": -63.5568923,
     "precision": "approximate_geocode",
     "query": "WAVERLEY RD, WAVERLEY, Nova Scotia, Canada"
+  },
+  "v2:WAVERLY TERR HALIFAX": {
+    "lat": 44.6352953,
+    "lon": -63.5706857,
+    "precision": "approximate_geocode",
+    "query": "WAVERLY TERR, HALIFAX, Nova Scotia, Canada"
   },
   "v2:WAXWING LANE MIDDLE SACKVILLE": {
     "lat": 44.7937699,
