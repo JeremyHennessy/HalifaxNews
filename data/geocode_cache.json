@@ -833,6 +833,12 @@
     "precision": "approximate_geocode",
     "query": "COBURG RD, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:COCOA ST WESTPHAL": {
+    "lat": 44.7032457,
+    "lon": -63.4781373,
+    "precision": "approximate_geocode",
+    "query": "COCOA ST, WESTPHAL, Nova Scotia, Canada"
+  },
   "v2:CODROY AVE LAKE LOON": {
     "lat": 44.704309,
     "lon": -63.496257,
@@ -2099,6 +2105,12 @@
     "precision": "approximate_geocode",
     "query": "KETCH HARBOUR RD, DUNCANS COVE, Nova Scotia, Canada"
   },
+  "v2:KETCH HARBOUR RD HERRING COVE": {
+    "lat": 44.5569177,
+    "lon": -63.562663,
+    "precision": "approximate_geocode",
+    "query": "KETCH HARBOUR RD, HERRING COVE, Nova Scotia, Canada"
+  },
   "v2:KEYPORT AVE EASTERN PASSAGE": {
     "lat": 44.61664,
     "lon": -63.4697017,
@@ -3119,6 +3131,12 @@
     "precision": "approximate_geocode",
     "query": "PERRON DR, COLE HARBOUR, Nova Scotia, Canada"
   },
+  "v2:PETER BUCKLEY DR LOWER SACKVILLE": {
+    "lat": 44.7692286,
+    "lon": -63.7008581,
+    "precision": "approximate_geocode",
+    "query": "PETER BUCKLEY DR, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
   "v2:PHOENIX CRES LOWER SACKVILLE": {
     "lat": 44.7820851,
     "lon": -63.6716953,
@@ -3328,6 +3346,12 @@
     "lon": -63.6518593,
     "precision": "approximate_geocode",
     "query": "REDBANK RD, BEDFORD, Nova Scotia, Canada"
+  },
+  "v2:REDMONDS RD SEABRIGHT": {
+    "lat": 44.5977804,
+    "lon": -63.9266629,
+    "precision": "approximate_geocode",
+    "query": "REDMONDS RD, SEABRIGHT, Nova Scotia, Canada"
   },
   "v2:REGAL RD DARTMOUTH": {
     "lat": 44.6764825,
@@ -3802,6 +3826,12 @@
     "lon": -63.613718,
     "precision": "approximate_geocode",
     "query": "ST MICHAELS AVE, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:STAGE RD ENFIELD": {
+    "lat": 44.9171749,
+    "lon": -63.5478888,
+    "precision": "approximate_geocode",
+    "query": "STAGE RD, ENFIELD, Nova Scotia, Canada"
   },
   "v2:STARBOARD DR HALIFAX": {
     "lat": 44.6961118,
