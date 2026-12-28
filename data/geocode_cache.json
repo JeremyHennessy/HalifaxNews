@@ -2561,6 +2561,12 @@
     "precision": "approximate_geocode",
     "query": "MAIN ST, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:MAITLAND ST HALIFAX": {
+    "lat": 44.6534738,
+    "lon": -63.584106,
+    "precision": "approximate_geocode",
+    "query": "MAITLAND ST, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:MAPLE LANE EASTERN PASSAGE": {
     "lat": 44.6211468,
     "lon": -63.4783482,
@@ -3203,6 +3209,12 @@
     "precision": "approximate_geocode",
     "query": "POINT PLEASANT DR, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:PONDEROSA DR LAKE ECHO": {
+    "lat": 44.7277494,
+    "lon": -63.3864191,
+    "precision": "approximate_geocode",
+    "query": "PONDEROSA DR, LAKE ECHO, Nova Scotia, Canada"
+  },
   "v2:PONDICHERRY CRES DARTMOUTH": {
     "lat": 44.6830377,
     "lon": -63.4992429,
@@ -3364,6 +3376,12 @@
     "lon": -63.6678557,
     "precision": "approximate_geocode",
     "query": "REGENCY PARK DR, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:RENFREW ST DARTMOUTH": {
+    "lat": 44.6584492,
+    "lon": -63.5475485,
+    "precision": "approximate_geocode",
+    "query": "RENFREW ST, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:RHODORA DR MIDDLE SACKVILLE": {
     "lat": 44.8143015,
