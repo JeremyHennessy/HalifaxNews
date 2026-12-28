@@ -233,6 +233,12 @@
     "precision": "approximate_geocode",
     "query": "BARENG CRT, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:BARNES DR GOFFS": {
+    "lat": 44.8821079,
+    "lon": -63.5188891,
+    "precision": "approximate_geocode",
+    "query": "BARNES DR, GOFFS, Nova Scotia, Canada"
+  },
   "v2:BARRETT RD BEAVER BANK": {
     "lat": 44.8362168,
     "lon": -63.6857564,
@@ -586,6 +592,12 @@
     "lon": -63.7897189,
     "precision": "approximate_geocode",
     "query": "CAMBREN DR, HUBLEY, Nova Scotia, Canada"
+  },
+  "v2:CANDLEWOOD CRT LOWER SACKVILLE": {
+    "lat": 44.7767869,
+    "lon": -63.6825421,
+    "precision": "approximate_geocode",
+    "query": "CANDLEWOOD CRT, LOWER SACKVILLE, Nova Scotia, Canada"
   },
   "v2:CANDY MOUNTAIN RD MINEVILLE": {
     "lat": 44.6919207,
@@ -1048,6 +1060,12 @@
     "lon": -63.6619762,
     "precision": "approximate_geocode",
     "query": "DICKEY DR, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
+  "v2:DICKSON AVE HALIFAX": {
+    "lat": 44.6803959,
+    "lon": -63.6601709,
+    "precision": "approximate_geocode",
+    "query": "DICKSON AVE, HALIFAX, Nova Scotia, Canada"
   },
   "v2:DIGBY CRES DARTMOUTH": {
     "lat": 44.6811063,
