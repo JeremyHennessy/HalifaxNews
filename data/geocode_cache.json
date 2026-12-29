@@ -1241,6 +1241,12 @@
     "precision": "approximate_geocode",
     "query": "ELIZABETH DOANE DR, BEDFORD, Nova Scotia, Canada"
   },
+  "v2:ELLEN DR DARTMOUTH": {
+    "lat": 44.6864391,
+    "lon": -63.5067055,
+    "precision": "approximate_geocode",
+    "query": "ELLEN DR, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:ELLENVALE AVE DARTMOUTH": {
     "lat": 44.6769371,
     "lon": -63.5220775,
@@ -2189,6 +2195,12 @@
     "precision": "approximate_geocode",
     "query": "KINGS RD, WELLINGTON, Nova Scotia, Canada"
   },
+  "v2:KINGS WHARF PL DARTMOUTH": {
+    "lat": 44.6645346,
+    "lon": -63.5649924,
+    "precision": "approximate_geocode",
+    "query": "KINGS WHARF PL, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:KINGSMERE PL HAMMONDS PLAINS": {
     "lat": 44.7218383,
     "lon": -63.821771,
@@ -2854,6 +2866,12 @@
     "lon": -63.6236468,
     "precision": "approximate_geocode",
     "query": "MOUNTAIN RD, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:MOWAT CRES LOWER SACKVILLE": {
+    "lat": 44.763495,
+    "lon": -63.6562771,
+    "precision": "approximate_geocode",
+    "query": "MOWAT CRES, LOWER SACKVILLE, Nova Scotia, Canada"
   },
   "v2:MUMFORD RD HALIFAX": {
     "lat": 44.6458811,
@@ -4079,6 +4097,12 @@
     "precision": "approximate_geocode",
     "query": "TILLOCK CRT, LOWER SACKVILLE, Nova Scotia, Canada"
   },
+  "v2:TIMBERLANE TERR HAMMONDS PLAINS": {
+    "lat": 44.7219402,
+    "lon": -63.8293435,
+    "precision": "approximate_geocode",
+    "query": "TIMBERLANE TERR, HAMMONDS PLAINS, Nova Scotia, Canada"
+  },
   "v2:TITUS ST HALIFAX": {
     "lat": 44.6591734,
     "lon": -63.6336285,
@@ -4162,6 +4186,12 @@
     "lon": -63.5871817,
     "precision": "approximate_geocode",
     "query": "UNIACKE ST, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:UNITED AVE DARTMOUTH": {
+    "lat": 44.6845185,
+    "lon": -63.561474,
+    "precision": "approximate_geocode",
+    "query": "UNITED AVE, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:UNIVERSITY AVE HALIFAX": {
     "lat": 44.639559,
