@@ -257,6 +257,12 @@
     "precision": "approximate_geocode",
     "query": "BARRY CRES, HERRING COVE, Nova Scotia, Canada"
   },
+  "v2:BASINVIEW DR BEDFORD": {
+    "lat": 44.7234091,
+    "lon": -63.6803728,
+    "precision": "approximate_geocode",
+    "query": "BASINVIEW DR, BEDFORD, Nova Scotia, Canada"
+  },
   "v2:BAYERS RD HALIFAX": {
     "lat": 44.6556831,
     "lon": -63.6092353,
@@ -719,6 +725,12 @@
     "precision": "approximate_geocode",
     "query": "CHARLESWOOD DR, WINDSOR JUNCTION, Nova Scotia, Canada"
   },
+  "v2:CHARLOIS CRT DARTMOUTH": {
+    "lat": 44.6732748,
+    "lon": -63.5209384,
+    "precision": "approximate_geocode",
+    "query": "CHARLOIS CRT, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:CHEBUCTO RD HALIFAX": {
     "lat": 44.6461242,
     "lon": -63.6110454,
@@ -1162,6 +1174,12 @@
     "lon": -63.5992297,
     "precision": "approximate_geocode",
     "query": "DUNCAN ST, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:DUNVEGAN DR HALIFAX": {
+    "lat": 44.6394512,
+    "lon": -63.6056683,
+    "precision": "approximate_geocode",
+    "query": "DUNVEGAN DR, HALIFAX, Nova Scotia, Canada"
   },
   "v2:EAST CHEZZETCOOK RD EAST CHEZZETCOOK": {
     "lat": 44.7429951,
@@ -2399,6 +2417,12 @@
     "precision": "approximate_geocode",
     "query": "LESLIE RD, EAST LAWRENCETOWN, Nova Scotia, Canada"
   },
+  "v2:LEVY RD HACKETTS COVE": {
+    "lat": 44.5637023,
+    "lon": -63.9304825,
+    "precision": "approximate_geocode",
+    "query": "LEVY RD, HACKETTS COVE, Nova Scotia, Canada"
+  },
   "v2:LILAC ST DARTMOUTH": {
     "lat": 44.648445,
     "lon": -63.5377658,
@@ -3004,6 +3028,12 @@
     "lon": -63.438714,
     "precision": "approximate_geocode",
     "query": "OLD PRESTON RD, EAST PRESTON, Nova Scotia, Canada"
+  },
+  "v2:OLD SACKVILLE RD LOWER SACKVILLE": {
+    "lat": 44.7708446,
+    "lon": -63.6988773,
+    "precision": "approximate_geocode",
+    "query": "OLD SACKVILLE RD, LOWER SACKVILLE, Nova Scotia, Canada"
   },
   "v2:OLD SAMBRO RD HALIFAX": {
     "lat": 44.6172147,
