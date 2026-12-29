@@ -1001,6 +1001,12 @@
     "precision": "approximate_geocode",
     "query": "CROSSFIELD RG, MIDDLE SACKVILLE, Nova Scotia, Canada"
   },
+  "v2:CROWELL RD EAST LAWRENCETOWN": {
+    "lat": 44.6730051,
+    "lon": -63.3165401,
+    "precision": "approximate_geocode",
+    "query": "CROWELL RD, EAST LAWRENCETOWN, Nova Scotia, Canada"
+  },
   "v2:CRYSTALWOOD DR EAST PENNANT": {
     "lat": 44.4634244,
     "lon": -63.6345311,
@@ -1204,6 +1210,12 @@
     "lon": -63.3928838,
     "precision": "approximate_geocode",
     "query": "ECHO FOREST DR, LAKE ECHO, Nova Scotia, Canada"
+  },
+  "v2:EDGECOMBE CRES COLE HARBOUR": {
+    "lat": 44.6607833,
+    "lon": -63.4955555,
+    "precision": "approximate_geocode",
+    "query": "EDGECOMBE CRES, COLE HARBOUR, Nova Scotia, Canada"
   },
   "v2:EDGEWATER CL DARTMOUTH": {
     "lat": 44.6607603,
@@ -2999,6 +3011,12 @@
     "precision": "approximate_geocode",
     "query": "OAKHILL DR, LOWER SACKVILLE, Nova Scotia, Canada"
   },
+  "v2:OAKLAND RD HALIFAX": {
+    "lat": 44.6324395,
+    "lon": -63.5932978,
+    "precision": "approximate_geocode",
+    "query": "OAKLAND RD, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:OCHTERLONEY ST DARTMOUTH": {
     "lat": 44.6675452,
     "lon": -63.5673233,
@@ -3724,6 +3742,12 @@
     "lon": -63.4804155,
     "precision": "approximate_geocode",
     "query": "SHORE RD, EASTERN PASSAGE, Nova Scotia, Canada"
+  },
+  "v2:SHOREVIEW DR EASTERN PASSAGE": {
+    "lat": 44.6049006,
+    "lon": -63.4783514,
+    "precision": "approximate_geocode",
+    "query": "SHOREVIEW DR, EASTERN PASSAGE, Nova Scotia, Canada"
   },
   "v2:SILVER BIRCH DR HUBLEY": {
     "lat": 44.6629197,
