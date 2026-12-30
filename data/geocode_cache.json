@@ -2051,6 +2051,12 @@
     "precision": "approximate_geocode",
     "query": "JANDA CRES, TANTALLON, Nova Scotia, Canada"
   },
+  "v2:JAYBE DR DARTMOUTH": {
+    "lat": 44.7079539,
+    "lon": -63.5494747,
+    "precision": "approximate_geocode",
+    "query": "JAYBE DR, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:JEEP CRES EASTERN PASSAGE": {
     "lat": 44.6151943,
     "lon": -63.463654,
@@ -2080,6 +2086,12 @@
     "lon": -63.5618604,
     "precision": "approximate_geocode",
     "query": "JOE ST, WAVERLEY, Nova Scotia, Canada"
+  },
+  "v2:JOFFRE ST DARTMOUTH": {
+    "lat": 44.6715155,
+    "lon": -63.5507685,
+    "precision": "approximate_geocode",
+    "query": "JOFFRE ST, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:JOHN SAVAGE AVE DARTMOUTH": {
     "lat": 44.7162331,
@@ -2158,6 +2170,12 @@
     "lon": -63.6031949,
     "precision": "approximate_geocode",
     "query": "KEMPT RD, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:KENNEDY CRT LOWER SACKVILLE": {
+    "lat": 44.7635112,
+    "lon": -63.6991594,
+    "precision": "approximate_geocode",
+    "query": "KENNEDY CRT, LOWER SACKVILLE, Nova Scotia, Canada"
   },
   "v2:KENORA DR WESTPHAL": {
     "lat": 44.690804,
@@ -2566,6 +2584,12 @@
     "lon": -63.5123801,
     "precision": "approximate_geocode",
     "query": "LUCIEN DR, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:LUCY CRT MIDDLE SACKVILLE": {
+    "lat": 44.7769,
+    "lon": -63.707402,
+    "precision": "approximate_geocode",
+    "query": "LUCY CRT, MIDDLE SACKVILLE, Nova Scotia, Canada"
   },
   "v2:LUMBERMAN DR MIDDLE SACKVILLE": {
     "lat": 44.7880637,
@@ -3376,6 +3400,12 @@
     "lon": -63.542093,
     "precision": "approximate_geocode",
     "query": "PRATT AND WHITNEY DR, GOFFS, Nova Scotia, Canada"
+  },
+  "v2:PRESTON ST HALIFAX": {
+    "lat": 44.6428179,
+    "lon": -63.5965743,
+    "precision": "approximate_geocode",
+    "query": "PRESTON ST, HALIFAX, Nova Scotia, Canada"
   },
   "v2:PRIMROSE ST DARTMOUTH": {
     "lat": 44.684797,
