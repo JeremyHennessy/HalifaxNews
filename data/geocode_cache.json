@@ -179,6 +179,12 @@
     "precision": "approximate_geocode",
     "query": "ASHDALE CRES, TIMBERLEA, Nova Scotia, Canada"
   },
+  "v2:ASHWOOD CRT EASTERN PASSAGE": {
+    "lat": 44.6174609,
+    "lon": -63.4804156,
+    "precision": "approximate_geocode",
+    "query": "ASHWOOD CRT, EASTERN PASSAGE, Nova Scotia, Canada"
+  },
   "v2:ASPEN CRES LOWER SACKVILLE": {
     "lat": 44.7735198,
     "lon": -63.6831926,
@@ -2735,6 +2741,12 @@
     "precision": "approximate_geocode",
     "query": "MCCABE LAKE DR, MIDDLE SACKVILLE, Nova Scotia, Canada"
   },
+  "v2:MCDOUGALL AVE LOWER SACKVILLE": {
+    "lat": 44.7722959,
+    "lon": -63.6757108,
+    "precision": "approximate_geocode",
+    "query": "MCDOUGALL AVE, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
   "v2:MCMULLIN RD ANTRIM": {
     "lat": 44.9632313,
     "lon": -63.3410625,
@@ -3586,6 +3598,12 @@
     "lon": -63.68837,
     "precision": "approximate_geocode",
     "query": "ROSLEY RD, BEAVER BANK, Nova Scotia, Canada"
+  },
+  "v2:ROSLYN DR DARTMOUTH": {
+    "lat": 44.6827335,
+    "lon": -63.4966208,
+    "precision": "approximate_geocode",
+    "query": "ROSLYN DR, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:ROSS RD WESTPHAL": {
     "lat": 44.6958242,
