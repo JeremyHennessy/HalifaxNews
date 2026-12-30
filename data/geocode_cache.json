@@ -1001,6 +1001,12 @@
     "precision": "approximate_geocode",
     "query": "CROSSFIELD RG, MIDDLE SACKVILLE, Nova Scotia, Canada"
   },
+  "v2:CROUCHERS POINT RD GLEN HAVEN": {
+    "lat": 44.6364332,
+    "lon": -63.9153613,
+    "precision": "approximate_geocode",
+    "query": "CROUCHERS POINT RD, GLEN HAVEN, Nova Scotia, Canada"
+  },
   "v2:CROWELL RD EAST LAWRENCETOWN": {
     "lat": 44.6730051,
     "lon": -63.3165401,
@@ -3149,6 +3155,12 @@
     "precision": "approximate_geocode",
     "query": "OXFORD ST, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:PADDOCK LANE UPPER SACKVILLE": {
+    "lat": 44.8110681,
+    "lon": -63.7548011,
+    "precision": "approximate_geocode",
+    "query": "PADDOCK LANE, UPPER SACKVILLE, Nova Scotia, Canada"
+  },
   "v2:PANAVISTA DR WESTPHAL": {
     "lat": 44.6938146,
     "lon": -63.496216,
@@ -3214,6 +3226,12 @@
     "lon": -63.7094876,
     "precision": "approximate_geocode",
     "query": "PEPPERBUSH CRT, MIDDLE SACKVILLE, Nova Scotia, Canada"
+  },
+  "v2:PEPPERELL ST HALIFAX": {
+    "lat": 44.6455705,
+    "lon": -63.5938289,
+    "precision": "approximate_geocode",
+    "query": "PEPPERELL ST, HALIFAX, Nova Scotia, Canada"
   },
   "v2:PERRON DR COLE HARBOUR": {
     "lat": 44.6730724,
@@ -3730,6 +3748,12 @@
     "lon": -63.5893476,
     "precision": "approximate_geocode",
     "query": "SEYMOUR ST, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:SHAD POINT PKY BLIND BAY": {
+    "lat": 44.5042297,
+    "lon": -63.8204402,
+    "precision": "approximate_geocode",
+    "query": "SHAD POINT PKY, BLIND BAY, Nova Scotia, Canada"
   },
   "v2:SHEA ST LOWER SACKVILLE": {
     "lat": 44.767254,
