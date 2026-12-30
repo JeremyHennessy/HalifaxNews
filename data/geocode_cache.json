@@ -3365,6 +3365,12 @@
     "precision": "approximate_geocode",
     "query": "PORTLAND ST, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:POWERS RD WHITES LAKE": {
+    "lat": 44.5138093,
+    "lon": -63.76728,
+    "precision": "approximate_geocode",
+    "query": "POWERS RD, WHITES LAKE, Nova Scotia, Canada"
+  },
   "v2:PRATT AND WHITNEY DR GOFFS": {
     "lat": 44.8645219,
     "lon": -63.542093,
@@ -4108,6 +4114,12 @@
     "lon": -63.3968369,
     "precision": "approximate_geocode",
     "query": "THOMAS ST, LAKE ECHO, Nova Scotia, Canada"
+  },
+  "v2:THORNCREST CRT EASTERN PASSAGE": {
+    "lat": 44.6087817,
+    "lon": -63.4694757,
+    "precision": "approximate_geocode",
+    "query": "THORNCREST CRT, EASTERN PASSAGE, Nova Scotia, Canada"
   },
   "v2:THORNDALE TERR BEDFORD": {
     "lat": 44.7050162,
