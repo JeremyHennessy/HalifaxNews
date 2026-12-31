@@ -1403,6 +1403,12 @@
     "precision": "approximate_geocode",
     "query": "FORESTGLEN DR, TIMBERLEA, Nova Scotia, Canada"
   },
+  "v2:FOXWOOD TERR HALIFAX": {
+    "lat": 44.6052325,
+    "lon": -63.6111342,
+    "precision": "approximate_geocode",
+    "query": "FOXWOOD TERR, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:FRANCIS GRAY DR SAMBRO": {
     "lat": 44.4764203,
     "lon": -63.6070388,
@@ -1943,6 +1949,12 @@
     "precision": "approximate_geocode",
     "query": "HONEYDALE CRES, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:HONEYGOLD DR HALIFAX": {
+    "lat": 44.5983976,
+    "lon": -63.6005323,
+    "precision": "approximate_geocode",
+    "query": "HONEYGOLD DR, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:HORSESHOE LAKE DR BEECHVILLE": {
     "lat": 44.6445274,
     "lon": -63.6751417,
@@ -2092,6 +2104,12 @@
     "lon": -63.5507685,
     "precision": "approximate_geocode",
     "query": "JOFFRE ST, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:JOHN GRANT BACK RD MEAGHERS GRANT": {
+    "lat": 44.9635163,
+    "lon": -63.2163103,
+    "precision": "approximate_geocode",
+    "query": "JOHN GRANT BACK RD, MEAGHERS GRANT, Nova Scotia, Canada"
   },
   "v2:JOHN SAVAGE AVE DARTMOUTH": {
     "lat": 44.7162331,
@@ -4300,6 +4318,12 @@
     "lon": -63.5773141,
     "precision": "approximate_geocode",
     "query": "UPPER WATER ST, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:URQUHARTS LANE CHASWOOD": {
+    "lat": 45.0488965,
+    "lon": -63.2081338,
+    "precision": "approximate_geocode",
+    "query": "URQUHARTS LANE, CHASWOOD, Nova Scotia, Canada"
   },
   "v2:VICTORIA RD DARTMOUTH": {
     "lat": 44.6727945,
