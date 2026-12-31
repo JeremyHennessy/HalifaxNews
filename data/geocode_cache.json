@@ -29,6 +29,12 @@
     "precision": "approximate_geocode",
     "query": "ACRES RD, WILLIAMSWOOD, Nova Scotia, Canada"
   },
+  "v2:ADELE CRT EASTERN PASSAGE": {
+    "lat": 44.6036508,
+    "lon": -63.4715878,
+    "precision": "approximate_geocode",
+    "query": "ADELE CRT, EASTERN PASSAGE, Nova Scotia, Canada"
+  },
   "v2:AEROTECH DR GOFFS": {
     "lat": 44.8546767,
     "lon": -63.5565673,
@@ -1199,6 +1205,12 @@
     "precision": "approximate_geocode",
     "query": "DUNVEGAN DR, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:DUTCH VILLAGE RD HALIFAX": {
+    "lat": 44.658403,
+    "lon": -63.6323,
+    "precision": "approximate_geocode",
+    "query": "DUTCH VILLAGE RD, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:EAST CHEZZETCOOK RD EAST CHEZZETCOOK": {
     "lat": 44.7429951,
     "lon": -63.2356045,
@@ -1342,6 +1354,12 @@
     "lon": -63.7369486,
     "precision": "approximate_geocode",
     "query": "FIDDLE PKY, HATCHET LAKE, Nova Scotia, Canada"
+  },
+  "v2:FINDLAY RD CONROD SETTLEMENT": {
+    "lat": 44.7669566,
+    "lon": -63.2452748,
+    "precision": "approximate_geocode",
+    "query": "FINDLAY RD, CONROD SETTLEMENT, Nova Scotia, Canada"
   },
   "v2:FIRST LAKE DR LOWER SACKVILLE": {
     "lat": 44.7691107,
@@ -3191,6 +3209,12 @@
     "precision": "approximate_geocode",
     "query": "OSTREA LAKE RD, OSTREA LAKE, Nova Scotia, Canada"
   },
+  "v2:OTAGO DR COLE HARBOUR": {
+    "lat": 44.67207,
+    "lon": -63.4986141,
+    "precision": "approximate_geocode",
+    "query": "OTAGO DR, COLE HARBOUR, Nova Scotia, Canada"
+  },
   "v2:OUTRIGGER CRES HALIFAX": {
     "lat": 44.6967504,
     "lon": -63.6704139,
@@ -4558,6 +4582,12 @@
     "lon": -63.7037373,
     "precision": "approximate_geocode",
     "query": "YARDING CRT, MIDDLE SACKVILLE, Nova Scotia, Canada"
+  },
+  "v2:YORKSHIRE AVE EXT DARTMOUTH": {
+    "lat": 44.6861637,
+    "lon": -63.5973735,
+    "precision": "approximate_geocode",
+    "query": "YORKSHIRE AVE EXT, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:YOUNG ST HALIFAX": {
     "lat": 44.6589797,
