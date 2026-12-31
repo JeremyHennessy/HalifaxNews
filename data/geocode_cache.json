@@ -17,6 +17,12 @@
     "precision": "approximate_geocode",
     "query": "ABBEY RD, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:ACACIA ST DARTMOUTH": {
+    "lat": 44.6489813,
+    "lon": -63.5397777,
+    "precision": "approximate_geocode",
+    "query": "ACACIA ST, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:ACADIA ST DARTMOUTH": {
     "lat": 44.6559396,
     "lon": -63.544911,
@@ -41,6 +47,12 @@
     "precision": "approximate_geocode",
     "query": "AEROTECH DR, GOFFS, Nova Scotia, Canada"
   },
+  "v2:AHMADI CRES BEDFORD": {
+    "lat": 44.7114867,
+    "lon": -63.6914961,
+    "precision": "approximate_geocode",
+    "query": "AHMADI CRES, BEDFORD, Nova Scotia, Canada"
+  },
   "v2:AKERLEY BLVD DARTMOUTH": {
     "lat": 44.7242814,
     "lon": -63.5826365,
@@ -64,6 +76,12 @@
     "lon": -63.5775811,
     "precision": "approximate_geocode",
     "query": "ALBEMARLE ST, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:ALBION RD HALIFAX": {
+    "lat": 44.6244065,
+    "lon": -63.5977714,
+    "precision": "approximate_geocode",
+    "query": "ALBION RD, HALIFAX, Nova Scotia, Canada"
   },
   "v2:ALBRO LAKE RD DARTMOUTH": {
     "lat": 44.6778973,
@@ -1607,6 +1625,12 @@
     "precision": "approximate_geocode",
     "query": "HALFMILE LANE, TIMBERLEA, Nova Scotia, Canada"
   },
+  "v2:HAMMONDS PLAINS RD BEDFORD": {
+    "lat": 44.719601,
+    "lon": -63.6864574,
+    "precision": "approximate_geocode",
+    "query": "HAMMONDS PLAINS RD, BEDFORD, Nova Scotia, Canada"
+  },
   "v2:HAMMONDS PLAINS RD HAMMONDS PLAINS": {
     "lat": 44.7280436,
     "lon": -63.7476471,
@@ -1720,6 +1744,12 @@
     "lon": -63.5809392,
     "precision": "approximate_geocode",
     "query": "HIGHFIELD PARK DR, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:HIGHWAY 101 LOWER SACKVILLE": {
+    "lat": 44.7669986,
+    "lon": -63.7011053,
+    "precision": "approximate_geocode",
+    "query": "HIGHWAY 101, LOWER SACKVILLE, Nova Scotia, Canada"
   },
   "v2:HIGHWAY 101 MIDDLE SACKVILLE": {
     "lat": 44.7730946,
@@ -2194,6 +2224,12 @@
     "lon": -63.6909241,
     "precision": "approximate_geocode",
     "query": "KEARNEY LAKE RD, BEDFORD, Nova Scotia, Canada"
+  },
+  "v2:KEARNEY LAKE RD HALIFAX": {
+    "lat": 44.6845934,
+    "lon": -63.6765585,
+    "precision": "approximate_geocode",
+    "query": "KEARNEY LAKE RD, HALIFAX, Nova Scotia, Canada"
   },
   "v2:KEIZER DR PORTERS LAKE": {
     "lat": 44.7400202,
