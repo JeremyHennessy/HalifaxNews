@@ -569,6 +569,12 @@
     "precision": "approximate_geocode",
     "query": "BRUNSWICK ST, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:BUCHERON CRES MIDDLE SACKVILLE": {
+    "lat": 44.794666,
+    "lon": -63.6989297,
+    "precision": "approximate_geocode",
+    "query": "BUCHERON CRES, MIDDLE SACKVILLE, Nova Scotia, Canada"
+  },
   "v2:BUDDY DAYE ST HALIFAX": {
     "lat": 44.6540648,
     "lon": -63.5879123,
@@ -3527,6 +3533,12 @@
     "precision": "approximate_geocode",
     "query": "RALEIGH CRT, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:RAMSGATE LANE HALIFAX": {
+    "lat": 44.6320681,
+    "lon": -63.6118935,
+    "precision": "approximate_geocode",
+    "query": "RAMSGATE LANE, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:RANKIN DR LOWER SACKVILLE": {
     "lat": 44.7843564,
     "lon": -63.6849851,
@@ -4535,6 +4547,12 @@
     "precision": "approximate_geocode",
     "query": "WINDWOOD DR, MIDDLE SACKVILLE, Nova Scotia, Canada"
   },
+  "v2:WITTENBURG RD CHASWOOD": {
+    "lat": 45.0668694,
+    "lon": -63.2295384,
+    "precision": "approximate_geocode",
+    "query": "WITTENBURG RD, CHASWOOD, Nova Scotia, Canada"
+  },
   "v2:WOODLAWN RD DARTMOUTH": {
     "lat": 44.6819491,
     "lon": -63.5279059,
@@ -4552,6 +4570,12 @@
     "lon": -63.6045992,
     "precision": "approximate_geocode",
     "query": "WRIGHT AVE, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:WRIGHT AVE HALIFAX": {
+    "lat": 44.6397549,
+    "lon": -63.5768415,
+    "precision": "approximate_geocode",
+    "query": "WRIGHT AVE, HALIFAX, Nova Scotia, Canada"
   },
   "v2:WYNDENFOG LANE EAST LAWRENCETOWN": {
     "lat": 44.6438929,
