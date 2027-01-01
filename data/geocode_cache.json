@@ -89,6 +89,12 @@
     "precision": "approximate_geocode",
     "query": "ALBRO LAKE RD, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:ALDERNEY DR DARTMOUTH": {
+    "lat": 44.6654995,
+    "lon": -63.5647928,
+    "precision": "approximate_geocode",
+    "query": "ALDERNEY DR, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:ALMON ST HALIFAX": {
     "lat": 44.6596013,
     "lon": -63.5956856,
@@ -544,6 +550,12 @@
     "lon": -63.6033989,
     "precision": "approximate_geocode",
     "query": "BROOK ST, FLETCHERS LAKE, Nova Scotia, Canada"
+  },
+  "v2:BROOKS DR EAST PRESTON": {
+    "lat": 44.7237847,
+    "lon": -63.4307674,
+    "precision": "approximate_geocode",
+    "query": "BROOKS DR, EAST PRESTON, Nova Scotia, Canada"
   },
   "v2:BROOKSIDE RD BROOKSIDE": {
     "lat": 44.5528893,
@@ -2657,6 +2669,12 @@
     "precision": "approximate_geocode",
     "query": "LORIANN DR, PORTERS LAKE, Nova Scotia, Canada"
   },
+  "v2:LOST CREEK DR BEAVER BANK": {
+    "lat": 44.8359812,
+    "lon": -63.6688123,
+    "precision": "approximate_geocode",
+    "query": "LOST CREEK DR, BEAVER BANK, Nova Scotia, Canada"
+  },
   "v2:LOWER LAKEVILLE RD LAKE CHARLOTTE": {
     "lat": 44.7635917,
     "lon": -62.9408989,
@@ -3575,6 +3593,12 @@
     "precision": "approximate_geocode",
     "query": "PURCELLS COVE RD, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:QUEEN ST HALIFAX": {
+    "lat": 44.6427062,
+    "lon": -63.5756799,
+    "precision": "approximate_geocode",
+    "query": "QUEEN ST, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:QUINPOOL RD HALIFAX": {
     "lat": 44.6467659,
     "lon": -63.5922931,
@@ -3923,6 +3947,12 @@
     "precision": "approximate_geocode",
     "query": "SETON RD, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:SEVENTH ST LUCASVILLE": {
+    "lat": 44.7491828,
+    "lon": -63.7434549,
+    "precision": "approximate_geocode",
+    "query": "SEVENTH ST, LUCASVILLE, Nova Scotia, Canada"
+  },
   "v2:SEYMOUR ST HALIFAX": {
     "lat": 44.6382721,
     "lon": -63.5893476,
@@ -4174,6 +4204,12 @@
     "lon": -63.6200777,
     "precision": "approximate_geocode",
     "query": "STRAWBERRY HILL ST, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:STUART HARRIS DR DARTMOUTH": {
+    "lat": 44.683859,
+    "lon": -63.5074462,
+    "precision": "approximate_geocode",
+    "query": "STUART HARRIS DR, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:SUMMER ST HALIFAX": {
     "lat": 44.642409,
