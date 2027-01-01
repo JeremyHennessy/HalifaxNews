@@ -929,6 +929,12 @@
     "precision": "approximate_geocode",
     "query": "COLES RD, LOWER SACKVILLE, Nova Scotia, Canada"
   },
+  "v2:COLGROVE AVE UPPER SACKVILLE": {
+    "lat": 44.8221024,
+    "lon": -63.7583727,
+    "precision": "approximate_geocode",
+    "query": "COLGROVE AVE, UPPER SACKVILLE, Nova Scotia, Canada"
+  },
   "v2:COLLEGE ST HALIFAX": {
     "lat": 44.640608,
     "lon": -63.5815624,
@@ -976,6 +982,12 @@
     "lon": -63.6721648,
     "precision": "approximate_geocode",
     "query": "CONVOY RUN, BEDFORD, Nova Scotia, Canada"
+  },
+  "v2:COUNTRYVIEW DR DARTMOUTH": {
+    "lat": 44.706568,
+    "lon": -63.5633646,
+    "precision": "approximate_geocode",
+    "query": "COUNTRYVIEW DR, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:COVENTRY LANE COLE HARBOUR": {
     "lat": 44.6609651,
@@ -1564,6 +1576,12 @@
     "lon": -63.7425357,
     "precision": "approximate_geocode",
     "query": "GRANDVIEW CRT, HAMMONDS PLAINS, Nova Scotia, Canada"
+  },
+  "v2:GRANITE COVE DR HUBLEY": {
+    "lat": 44.6593653,
+    "lon": -63.813276,
+    "precision": "approximate_geocode",
+    "query": "GRANITE COVE DR, HUBLEY, Nova Scotia, Canada"
   },
   "v2:GREEN RD DARTMOUTH": {
     "lat": 44.6721361,
@@ -2453,6 +2471,12 @@
     "precision": "approximate_geocode",
     "query": "LANGBRAE DR, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:LANGDON DR DARTMOUTH": {
+    "lat": 44.6920289,
+    "lon": -63.5018664,
+    "precision": "approximate_geocode",
+    "query": "LANGDON DR, DARTMOUTH, Nova Scotia, Canada"
+  },
   "v2:LARCH ST HALIFAX": {
     "lat": 44.6389849,
     "lon": -63.5960258,
@@ -3287,6 +3311,12 @@
     "precision": "approximate_geocode",
     "query": "PANAVISTA DR, WESTPHAL, Nova Scotia, Canada"
   },
+  "v2:PARKHILL RD HALIFAX": {
+    "lat": 44.6260076,
+    "lon": -63.5993087,
+    "precision": "approximate_geocode",
+    "query": "PARKHILL RD, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:PARKLAND DR HALIFAX": {
     "lat": 44.6662625,
     "lon": -63.6734427,
@@ -3640,6 +3670,12 @@
     "lon": -63.6205576,
     "precision": "approximate_geocode",
     "query": "RIDGE VALLEY RD, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:RIVENDALE DR BEAVER BANK": {
+    "lat": 44.7948231,
+    "lon": -63.679585,
+    "precision": "approximate_geocode",
+    "query": "RIVENDALE DR, BEAVER BANK, Nova Scotia, Canada"
   },
   "v2:RIVER LANE BEDFORD": {
     "lat": 44.7386365,
