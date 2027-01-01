@@ -731,6 +731,12 @@
     "precision": "approximate_geocode",
     "query": "CHAIN ROCK DR, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:CHALAMONT DR HAMMONDS PLAINS": {
+    "lat": 44.7210019,
+    "lon": -63.8256446,
+    "precision": "approximate_geocode",
+    "query": "CHALAMONT DR, HAMMONDS PLAINS, Nova Scotia, Canada"
+  },
   "v2:CHAMEAU CRES COLE HARBOUR": {
     "lat": 44.6810562,
     "lon": -63.4902744,
@@ -838,6 +844,12 @@
     "lon": -63.3784483,
     "precision": "approximate_geocode",
     "query": "CHURCHLAKE DR, LAKE ECHO, Nova Scotia, Canada"
+  },
+  "v2:CIDER MAPLE DR TIMBERLEA": {
+    "lat": 44.6573964,
+    "lon": -63.7404709,
+    "precision": "approximate_geocode",
+    "query": "CIDER MAPLE DR, TIMBERLEA, Nova Scotia, Canada"
   },
   "v2:CIRCASSION DR COLE HARBOUR": {
     "lat": 44.6792692,
@@ -1583,6 +1595,12 @@
     "precision": "approximate_geocode",
     "query": "GOVERNMENT WHARF RD, EASTERN PASSAGE, Nova Scotia, Canada"
   },
+  "v2:GRAFTON ST HALIFAX": {
+    "lat": 44.647386,
+    "lon": -63.5756612,
+    "precision": "approximate_geocode",
+    "query": "GRAFTON ST, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:GRANDVIEW CRT HAMMONDS PLAINS": {
     "lat": 44.7093114,
     "lon": -63.7425357,
@@ -2026,6 +2044,12 @@
     "lon": -63.5318026,
     "precision": "approximate_geocode",
     "query": "HOLTWOOD CRT, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:HOLYROOD CL FALL RIVER": {
+    "lat": 44.8220414,
+    "lon": -63.6256011,
+    "precision": "approximate_geocode",
+    "query": "HOLYROOD CL, FALL RIVER, Nova Scotia, Canada"
   },
   "v2:HONEYDALE CRES HALIFAX": {
     "lat": 44.5968305,
@@ -4577,6 +4601,12 @@
     "precision": "approximate_geocode",
     "query": "WEST ST, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:WESTFIELD CRES COLE HARBOUR": {
+    "lat": 44.6522744,
+    "lon": -63.4873247,
+    "precision": "approximate_geocode",
+    "query": "WESTFIELD CRES, COLE HARBOUR, Nova Scotia, Canada"
+  },
   "v2:WESTGROVE PL HALIFAX": {
     "lat": 44.6569377,
     "lon": -63.6564738,
@@ -4612,6 +4642,12 @@
     "lon": -63.6427676,
     "precision": "approximate_geocode",
     "query": "WILLETT ST, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:WILLIAM BORRETT TERR BEDFORD": {
+    "lat": 44.7026248,
+    "lon": -63.6847557,
+    "precision": "approximate_geocode",
+    "query": "WILLIAM BORRETT TERR, BEDFORD, Nova Scotia, Canada"
   },
   "v2:WILLIAM ST EAST PRESTON": {
     "lat": 44.7316016,
