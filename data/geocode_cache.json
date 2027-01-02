@@ -1385,6 +1385,12 @@
     "precision": "approximate_geocode",
     "query": "ESSEX DR, HERRING COVE, Nova Scotia, Canada"
   },
+  "v2:EVANGELINE CRT LOWER SACKVILLE": {
+    "lat": 44.77339,
+    "lon": -63.7045104,
+    "precision": "approximate_geocode",
+    "query": "EVANGELINE CRT, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
   "v2:FADERS RD BAYSIDE": {
     "lat": 44.5235693,
     "lon": -63.8086902,
@@ -1438,6 +1444,12 @@
     "lon": -63.5458271,
     "precision": "approximate_geocode",
     "query": "FENWICK ST, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:FENWICK ST HALIFAX": {
+    "lat": 44.6375761,
+    "lon": -63.5753047,
+    "precision": "approximate_geocode",
+    "query": "FENWICK ST, HALIFAX, Nova Scotia, Canada"
   },
   "v2:FIDDLE PKY HATCHET LAKE": {
     "lat": 44.5631919,
@@ -1504,6 +1516,12 @@
     "lon": -63.4958921,
     "precision": "approximate_geocode",
     "query": "FOREST HILLS PKY, COLE HARBOUR, Nova Scotia, Canada"
+  },
+  "v2:FOREST RD DARTMOUTH": {
+    "lat": 44.6789711,
+    "lon": -63.5667766,
+    "precision": "approximate_geocode",
+    "query": "FOREST RD, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:FORESTGLEN DR TIMBERLEA": {
     "lat": 44.6603096,
@@ -2104,6 +2122,12 @@
     "lon": -63.6005323,
     "precision": "approximate_geocode",
     "query": "HONEYGOLD DR, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:HORIZON CRT DARTMOUTH": {
+    "lat": 44.6880341,
+    "lon": -63.5649636,
+    "precision": "approximate_geocode",
+    "query": "HORIZON CRT, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:HORSESHOE LAKE DR BEECHVILLE": {
     "lat": 44.6445274,
@@ -3797,6 +3821,12 @@
     "precision": "approximate_geocode",
     "query": "RIVENDALE DR, BEAVER BANK, Nova Scotia, Canada"
   },
+  "v2:RIVER DR LAKE ECHO": {
+    "lat": 44.7469387,
+    "lon": -63.3888082,
+    "precision": "approximate_geocode",
+    "query": "RIVER DR, LAKE ECHO, Nova Scotia, Canada"
+  },
   "v2:RIVER LANE BEDFORD": {
     "lat": 44.7386365,
     "lon": -63.6572593,
@@ -4012,6 +4042,12 @@
     "lon": -63.542703,
     "precision": "approximate_geocode",
     "query": "SECOND ST, DARTMOUTH, Nova Scotia, Canada"
+  },
+  "v2:SECOND ST HALIFAX": {
+    "lat": 44.6438584,
+    "lon": -63.6077683,
+    "precision": "approximate_geocode",
+    "query": "SECOND ST, HALIFAX, Nova Scotia, Canada"
   },
   "v2:SEROCCO CRES WESTPHAL": {
     "lat": 44.6894665,
