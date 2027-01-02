@@ -23,6 +23,12 @@
     "precision": "approximate_geocode",
     "query": "ACACIA ST, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:ACADIA MILL DR BEDFORD": {
+    "lat": 44.7128574,
+    "lon": -63.6853621,
+    "precision": "approximate_geocode",
+    "query": "ACADIA MILL DR, BEDFORD, Nova Scotia, Canada"
+  },
   "v2:ACADIA ST DARTMOUTH": {
     "lat": 44.6559396,
     "lon": -63.544911,
@@ -611,6 +617,12 @@
     "precision": "approximate_geocode",
     "query": "BUDDY DAYE ST, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:BURDEN BLVD BEAVER BANK": {
+    "lat": 44.8098696,
+    "lon": -63.6747504,
+    "precision": "approximate_geocode",
+    "query": "BURDEN BLVD, BEAVER BANK, Nova Scotia, Canada"
+  },
   "v2:BURLEY CRT DARTMOUTH": {
     "lat": 44.7024892,
     "lon": -63.5978958,
@@ -688,6 +700,12 @@
     "lon": -63.4870312,
     "precision": "approximate_geocode",
     "query": "CASTLEWOOD DR, COLE HARBOUR, Nova Scotia, Canada"
+  },
+  "v2:CAVALIER DR LOWER SACKVILLE": {
+    "lat": 44.7770168,
+    "lon": -63.6611448,
+    "precision": "approximate_geocode",
+    "query": "CAVALIER DR, LOWER SACKVILLE, Nova Scotia, Canada"
   },
   "v2:CAVENDISH DR LOWER SACKVILLE": {
     "lat": 44.7760526,
@@ -2705,6 +2723,12 @@
     "precision": "approximate_geocode",
     "query": "LOCKS RD, DARTMOUTH, Nova Scotia, Canada"
   },
+  "v2:LOGGEN RD MIDDLE SACKVILLE": {
+    "lat": 44.7873629,
+    "lon": -63.6996099,
+    "precision": "approximate_geocode",
+    "query": "LOGGEN RD, MIDDLE SACKVILLE, Nova Scotia, Canada"
+  },
   "v2:LONG LAKE DR HAMMONDS PLAINS": {
     "lat": 44.7057163,
     "lon": -63.7435857,
@@ -3599,6 +3623,12 @@
     "precision": "approximate_geocode",
     "query": "PRESTON ST, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:PRESTWICK CL HALIFAX": {
+    "lat": 44.6616996,
+    "lon": -63.6726914,
+    "precision": "approximate_geocode",
+    "query": "PRESTWICK CL, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:PRIMROSE ST DARTMOUTH": {
     "lat": 44.684797,
     "lon": -63.5830135,
@@ -3622,6 +3652,12 @@
     "lon": -63.6754715,
     "precision": "approximate_geocode",
     "query": "PRINCE ST, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
+  "v2:PROSPECT RD BAYSIDE": {
+    "lat": 44.5273925,
+    "lon": -63.807373,
+    "precision": "approximate_geocode",
+    "query": "PROSPECT RD, BAYSIDE, Nova Scotia, Canada"
   },
   "v2:PROSPECT RD GOODWOOD": {
     "lat": 44.5993398,
