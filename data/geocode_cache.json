@@ -1121,6 +1121,12 @@
     "precision": "approximate_geocode",
     "query": "DAVID PAUL DR, HAMMONDS PLAINS, Nova Scotia, Canada"
   },
+  "v2:DAWN ST HALIFAX": {
+    "lat": 44.6602421,
+    "lon": -63.6363408,
+    "precision": "approximate_geocode",
+    "query": "DAWN ST, HALIFAX, Nova Scotia, Canada"
+  },
   "v2:DAY HOLLOW DR FLETCHERS LAKE": {
     "lat": 44.8528188,
     "lon": -63.6044237,
@@ -1192,6 +1198,12 @@
     "lon": -63.5038037,
     "precision": "approximate_geocode",
     "query": "DONEGAL DR, COLE HARBOUR, Nova Scotia, Canada"
+  },
+  "v2:DOREY LANE QUEENSLAND": {
+    "lat": 44.6390831,
+    "lon": -64.0174556,
+    "precision": "approximate_geocode",
+    "query": "DOREY LANE, QUEENSLAND, Nova Scotia, Canada"
   },
   "v2:DOROTHEA DR DARTMOUTH": {
     "lat": 44.6787997,
@@ -1625,6 +1637,12 @@
     "precision": "approximate_geocode",
     "query": "GREENHEAD RD, LAKESIDE, Nova Scotia, Canada"
   },
+  "v2:GREENOUGH DR WEST PORTERS LAKE": {
+    "lat": 44.6854572,
+    "lon": -63.3101053,
+    "precision": "approximate_geocode",
+    "query": "GREENOUGH DR, WEST PORTERS LAKE, Nova Scotia, Canada"
+  },
   "v2:GREENPARK CL HALIFAX": {
     "lat": 44.6537474,
     "lon": -63.6666148,
@@ -1960,6 +1978,12 @@
     "lon": -62.9331195,
     "precision": "approximate_geocode",
     "query": "HIGHWAY 7, LAKE CHARLOTTE, Nova Scotia, Canada"
+  },
+  "v2:HIGHWAY 7 LAKE ECHO": {
+    "lat": 44.7257543,
+    "lon": -63.394789,
+    "precision": "approximate_geocode",
+    "query": "HIGHWAY 7, LAKE ECHO, Nova Scotia, Canada"
   },
   "v2:HIGHWAY 7 MUSQUODOBOIT HARBOUR": {
     "lat": 44.7905991,
@@ -2813,6 +2837,12 @@
     "precision": "approximate_geocode",
     "query": "MAITLAND ST, HALIFAX, Nova Scotia, Canada"
   },
+  "v2:MANOR DR LOWER SACKVILLE": {
+    "lat": 44.7629341,
+    "lon": -63.6971813,
+    "precision": "approximate_geocode",
+    "query": "MANOR DR, LOWER SACKVILLE, Nova Scotia, Canada"
+  },
   "v2:MAPLE LANE EASTERN PASSAGE": {
     "lat": 44.6211468,
     "lon": -63.4783482,
@@ -3046,6 +3076,12 @@
     "lon": -63.5766376,
     "precision": "approximate_geocode",
     "query": "MORRIS ST, HALIFAX, Nova Scotia, Canada"
+  },
+  "v2:MOUNT EDWARD RD DARTMOUTH": {
+    "lat": 44.6850153,
+    "lon": -63.5148007,
+    "precision": "approximate_geocode",
+    "query": "MOUNT EDWARD RD, DARTMOUTH, Nova Scotia, Canada"
   },
   "v2:MOUNTAIN RD HALIFAX": {
     "lat": 44.6310091,
